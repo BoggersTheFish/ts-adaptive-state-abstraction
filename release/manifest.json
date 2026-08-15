@@ -1,0 +1,322 @@
+{
+  "failed_parent_result_sha256": "c5e0c4bf3aedb8a305db293009c4aed27e67296b35313fb8044c23f75ed84865",
+  "file_count": 62,
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "sha256": "58989ae8f2eb79c7c7fd57f0afd5f9b97684f42310df8c8f0849054810aaea9b",
+      "size": 477
+    },
+    {
+      "path": "CLAIM.md",
+      "sha256": "4ab610ac89b2bbad8b8c619c265b51a441b853bb8d559081c445a8646737178a",
+      "size": 2192
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f39ceaad367e4b547fc49f974ffb265a138c33f2b9156c543944fe71eb9b4db4",
+      "size": 1069
+    },
+    {
+      "path": "README.md",
+      "sha256": "81db63af35c05b12f50a7ea4a0edbb6d613609bc9172b0a6bb3dfe32be0ab059",
+      "size": 4078
+    },
+    {
+      "path": "REPRODUCE.md",
+      "sha256": "6ff6ea731f266c50f31e9d196452ff079c6d68d1c8be31462b0b05ec801645c9",
+      "size": 2656
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "0eba1c93990fda1d7332d319afe8472a7b5d3f3e4a37a9c967e1a730fb41cde6",
+      "size": 2338
+    },
+    {
+      "path": "artifacts/development/tmaze-policy-matrix.json",
+      "sha256": "533dea64fcddb0dbd089a8c47cb3df6041d33d16fb58e1ca97b9af5c8c3b1470",
+      "size": 28215
+    },
+    {
+      "path": "artifacts/posthoc/tmaze-optimizer-diagnostic.json",
+      "sha256": "d8f2c91e9c873966ad400809f0b66f20e9af5748b791a7c4773fd2f28b2db54d",
+      "size": 7673
+    },
+    {
+      "path": "artifacts/sealed-correction/result.json",
+      "sha256": "b89e425745a4095211f5d2f3ad8427879aa68620f828dbdc5d7d1e4f588dff7d",
+      "size": 109610
+    },
+    {
+      "path": "artifacts/sealed/result.json",
+      "sha256": "c4887a4489b29bd4c2cb397832419dca1f281ccba2bf04b8ea269536d958b4fe",
+      "size": 125219
+    },
+    {
+      "path": "external/pobax-a5e1d62.bundle",
+      "sha256": "0a682c634bb3a273ec65c6b43862482f06c2ef7a09c141a45d8cc951e22940bd",
+      "size": 3600749
+    },
+    {
+      "path": "figures/rocksample-feasibility.pdf",
+      "sha256": "8b93b8257f331f59a7d8ac6274a30ee088ca17cfbc1cbc7eb8b9045a6aa2c8ed",
+      "size": 20241
+    },
+    {
+      "path": "figures/rocksample-feasibility.png",
+      "sha256": "18d7247910a76c11ac293b6af7f6477b61b1b933d56c9737f20ea4d1d7d62116",
+      "size": 100160
+    },
+    {
+      "path": "figures/sealed-parent-and-correction.pdf",
+      "sha256": "b07966ce297ce9c80719b3fcf17cd260a882aa583d6d27bb2799fe267a9a68e5",
+      "size": 23625
+    },
+    {
+      "path": "figures/sealed-parent-and-correction.png",
+      "sha256": "5b8d9152abbfbecb55d5e427b885d3a7d80e351e56e9d62ad2de5b8d7fca2a91",
+      "size": 78346
+    },
+    {
+      "path": "figures/tmaze-correction-success.pdf",
+      "sha256": "060274507985a2ab8f4b7219c8a37ad02afd1d016cf447b1677ec8d99e2d5a2c",
+      "size": 24691
+    },
+    {
+      "path": "figures/tmaze-correction-success.png",
+      "sha256": "992dbd33069dee3abc57478300956592315d699541576dacfa0fbab93d9ad5e3",
+      "size": 91982
+    },
+    {
+      "path": "output/pdf/TSASA_paper_v0.2.0.pdf",
+      "sha256": "2a5abfec1e1b5133d4acd6e5fc45007f8504b663be5a8f5c237c336e9892e714",
+      "size": 271759
+    },
+    {
+      "path": "paper/episode_regeneration_theorem.md",
+      "sha256": "60a3c63e305add688f371e0cc4febde8c4410e927e579655a73c4da0688907cc",
+      "size": 2492
+    },
+    {
+      "path": "paper/main.tex",
+      "sha256": "8135bbae4d5f7c7bd1656b595407b19375f49bacbed98b05663eb9860dbbb408",
+      "size": 17673
+    },
+    {
+      "path": "paper/novelty_matrix.md",
+      "sha256": "3500dedffb2c821cb49cf4131ef6b9ad1d8a69ab05badce31134c2ab23458642",
+      "size": 3810
+    },
+    {
+      "path": "protocol/AMENDMENT_001.md",
+      "sha256": "390429558d87957c1b3e45453e504a00b527b8f79aa4ba063ab26a40d097481e",
+      "size": 793
+    },
+    {
+      "path": "protocol/CORRECTION_V0_2.md",
+      "sha256": "8a028a90e2dd0f50e601b16347a4bd54686b41ded888cf2668242d2058d6a419",
+      "size": 1341
+    },
+    {
+      "path": "protocol/DEVELOPMENT_PROTOCOL.md",
+      "sha256": "02d171367664ad7c47df7acd4cf606fac40077f88d1c996ba3ed0c42663fa3ae",
+      "size": 1175
+    },
+    {
+      "path": "protocol/EVALUATION_PROTOCOL.md",
+      "sha256": "512001b2d764aa9e9d67b4025dddf4a426a97004868ccbd85931dad5ff902a87",
+      "size": 2439
+    },
+    {
+      "path": "protocol/correction_v0_2.json",
+      "sha256": "84c17054dd9712834df5c69de06bf3ee35ad4889f60477cc11ac2818d7492898",
+      "size": 1189
+    },
+    {
+      "path": "protocol/development.json",
+      "sha256": "b90ae2f7b7133f321ca65c510d2cdff079949e625d2ae98c6491f92310af8af4",
+      "size": 778
+    },
+    {
+      "path": "protocol/evaluation.json",
+      "sha256": "556ac6eb3ce7992cf7989d3e0a59c4bc6281cb2e3649c49023f142781f6638c9",
+      "size": 1584
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "634effd14b957ef68e74d03b51c5cc1eeac5b60a0b627c30afc8c1ed9adb32c9",
+      "size": 500
+    },
+    {
+      "path": "release/REPRODUCTION_REPORT.md",
+      "sha256": "8c9fe22251e63aeead3d5d18e2442bd1c676f530d2a28f8c42ac2ccb57b9134b",
+      "size": 2243
+    },
+    {
+      "path": "requirements-pobax-lock.txt",
+      "sha256": "cab7ab6b49dd3acb6efd65582a243ecfa45940bdc243fb3c8d368eda2a648331",
+      "size": 2186
+    },
+    {
+      "path": "scripts/make_archive.py",
+      "sha256": "7f26a36964dd3fd7bc4d74885aae47738e80ea024d99c9636cdea49477bb7f11",
+      "size": 1675
+    },
+    {
+      "path": "scripts/make_figures.py",
+      "sha256": "78246aebd4a9aa64e71549a05394aaa7933b9fea0814fda2b9c0f49910db38a8",
+      "size": 6351
+    },
+    {
+      "path": "scripts/release_manifest.py",
+      "sha256": "0d4da5b72a2a92c413c3049898ad74dba428c66ba905255b14b700198ece84db",
+      "size": 3956
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "sha256": "e1d1b52e8f113d38822f491277020bd21ce7e93ba6dfff77a1d9771d019795ad",
+      "size": 3300
+    },
+    {
+      "path": "scripts/run_correction.py",
+      "sha256": "b04925aaed662ad0cfdc1f4f8a5ba0812fa9aec50ade27c41ab0ca0d91b8531c",
+      "size": 593
+    },
+    {
+      "path": "scripts/run_development.py",
+      "sha256": "f9946b41e13d8bc8e1d71da3ea1a95f765529fb10628b8020540c2909713498a",
+      "size": 543
+    },
+    {
+      "path": "scripts/run_sealed.py",
+      "sha256": "3179feff6ad6ff25a5e288455bc50e6fcaf8b530e8b50c26c03ed75fdce050b9",
+      "size": 565
+    },
+    {
+      "path": "scripts/tamper_test.py",
+      "sha256": "c8b27f4fff90468629db35b491f1f4d5779c37ed594bd2dc9d7699c86c4a4590",
+      "size": 1055
+    },
+    {
+      "path": "src/tsasa/__init__.py",
+      "sha256": "42debb44f7aac0a7f475b9a0373cb1d1362b9dd3293bd1d17361211a7194c6ae",
+      "size": 77
+    },
+    {
+      "path": "src/tsasa/ablations.py",
+      "sha256": "eeb219ed889f008c5e3d809404099bf674d149f86cd1cbb8783e1ca22991d33b",
+      "size": 5561
+    },
+    {
+      "path": "src/tsasa/benchmark.py",
+      "sha256": "088b4f607d633e94cc17dd23a903638fe13d755279e12a86298dce1263b5f86b",
+      "size": 8195
+    },
+    {
+      "path": "src/tsasa/canonical.py",
+      "sha256": "1f72f84116e7cc0407aa98d711d0291bff68d18c8975a54e9d0d9296637a3223",
+      "size": 1439
+    },
+    {
+      "path": "src/tsasa/cli.py",
+      "sha256": "99f7dc71e1efdc33fec4fff77c08799d64a2421820ec2a825adc2e843eb3e980",
+      "size": 497
+    },
+    {
+      "path": "src/tsasa/correction.py",
+      "sha256": "4a3076858395d2a7f3eaaf725d8e129671faec581e3bdf14e4475bb12d396afc",
+      "size": 4367
+    },
+    {
+      "path": "src/tsasa/episode_cs.py",
+      "sha256": "6f1fae83164bbce3b9d12d66dc1abeb96d59e9b97b841b709d9418fcd8c93046",
+      "size": 5810
+    },
+    {
+      "path": "src/tsasa/lifecycle.py",
+      "sha256": "9722ce14c1c882b0db69eb5aa9415a067217b6531ac98ede205c943db120c447",
+      "size": 4967
+    },
+    {
+      "path": "src/tsasa/pobax_envs.py",
+      "sha256": "630de2e8cc9a1d05aef813183052a6f0e7ddde02924d1a77b038ffa85d3c4b9c",
+      "size": 9921
+    },
+    {
+      "path": "src/tsasa/ppo_runner.py",
+      "sha256": "4f2af902b2c500f3f8468e4fa9868d2b5f0071cdef8de9267e83136e77366dd7",
+      "size": 5004
+    },
+    {
+      "path": "src/tsasa/programs.py",
+      "sha256": "910f336815de7c6d07cfe2fd54d066915571efc984dd2061a73c2fd91a024af9",
+      "size": 3831
+    },
+    {
+      "path": "src/tsasa/receipts.py",
+      "sha256": "048ff059aef2927874d989eac55f2eec93d3d508053df65583a16bd70e9f4957",
+      "size": 2655
+    },
+    {
+      "path": "src/tsasa/rocksample.py",
+      "sha256": "eade42070032629e8183049312072ffcf7ef1a445b658cfa9c27fd114160b8e1",
+      "size": 11971
+    },
+    {
+      "path": "src/tsasa/sealed.py",
+      "sha256": "f14287911a96185b23902e35a8c6b151df8961f3287d239ce7579651bc4b85a7",
+      "size": 7551
+    },
+    {
+      "path": "src/tsasa/simple_chain.py",
+      "sha256": "cf2ed2760001b76f7074ca03e3b6138e62bba52cb32ba5600b8719b89688f75e",
+      "size": 5187
+    },
+    {
+      "path": "src/tsasa/tmaze_verifier.py",
+      "sha256": "05414ee26199bef5c8a200c10838f57d326ef1a92a4e8b785d2f53bdf0bcad3f",
+      "size": 11305
+    },
+    {
+      "path": "src/tsasa/verify.py",
+      "sha256": "3db3982b65950990e6068b05cde0f442cf1285de9d72d01ad02e56bd1d559682",
+      "size": 4999
+    },
+    {
+      "path": "tests/test_ablations.py",
+      "sha256": "c20ec79131f13b25fbabf34012f6a0ccefb77b8cd055ab53a344c320e8bda62e",
+      "size": 523
+    },
+    {
+      "path": "tests/test_core.py",
+      "sha256": "bbf760f9270cc3d64be2c33d67758099d77ab57e0e1615dead8fa86aa0753f6c",
+      "size": 1591
+    },
+    {
+      "path": "tests/test_lifecycle.py",
+      "sha256": "9c8bc46fe289ea46e88fea55aaeff45dee5bcdaeee310d3e0e669116220c8da6",
+      "size": 562
+    },
+    {
+      "path": "tests/test_rocksample.py",
+      "sha256": "310756ae82892e197744721d70f4c096ba14500b37bbf858087c1b7f32c11f00",
+      "size": 525
+    },
+    {
+      "path": "tests/test_simple_chain.py",
+      "sha256": "3345a0f6389a5f068a9735bace4dada15b07b8e76075e7fb5409df820446bdd1",
+      "size": 588
+    },
+    {
+      "path": "tests/test_tmaze_verifier.py",
+      "sha256": "2ad4a409f08ea3e50d8da531d977e8e99a7d86f188f7defa4de205486157fd01",
+      "size": 582
+    }
+  ],
+  "inventory_sha256": "3cbdfa5d5ba75ef6aa84a35a674d44735598f0c277e20ba74ab407983f29d8ca",
+  "passing_correction_result_sha256": "5874d873c562a0c051efb02c48e8189bfc577a7f009c38f1bd1612a20daed517",
+  "passing_correction_scientific_sha256": "91268e5b847845d7698a182a9e9067afaa08d941387cb5d77cbb8ddf66e2c27d",
+  "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+  "release": "0.2.0",
+  "schema": "tsasa-release-manifest-v1"
+}

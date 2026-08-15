@@ -1,0 +1,383 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{placeins}
+
+\definecolor{tsblue}{HTML}{1976D2}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=tsblue,
+  citecolor=tsblue,
+  urlcolor=tsblue,
+  pdftitle={Anytime-Valid Adaptive State Abstraction under Partial Observability},
+  pdfauthor={Ben Michalek}
+}
+\newtheorem{theorem}{Theorem}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\F}{\mathcal{F}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title{Anytime-Valid Adaptive State Abstraction\\under Partial Observability}
+\author{Ben Michalek\\Independent Research}
+\date{Research artifact v0.2.0 - 14 August 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study a narrow representation-lifecycle question: can a partially observed
+agent install memory only when held-out sequential evidence certifies that its
+current abstraction is inadequate, prefer the cheapest satisfactory repair,
+and later retire and restore that repair as constraints change? We define an
+episode-regeneration confidence contract for a finite prefix-coded family of
+history programs. The resulting authority has three outcomes - repair, retain,
+or wait - and remains valid under optional stopping over independently reset
+episodes while allowing arbitrary within-episode dependence. We implement the
+contract against a pinned external benchmark, POBAX. On Simple Chain it
+distinguishes observation prediction from reward-inclusive dynamic closure. On
+T-Maze it selects a logical one-bit persistent-cue carrier from nineteen
+programs without access to hidden simulator state. A first five-seed sealed PPO
+evaluation failed its primary gate because the policy learned on only three
+seeds. We preserve that negative result, diagnose optimizer instability, and
+run a separately preregistered twenty-seed correction. In that confirmation,
+the same certified carrier with a memoryless 5,861-parameter policy attains
+99.998\% mean success, versus 50.195\% for current observation, 99.998\% for a
+public perfect-memory oracle, and 91.326\% for an 8,837-parameter GRU. A
+standard-to-null-to-standard fixture certifies repair, retirement, and
+receipt-backed restoration. RockSample provides positive but high-variance
+secondary evidence. The result supports verifier-governed finite state
+construction, not unrestricted representation discovery or general POMDP
+learning.
+\end{abstract}
+
+\section{Introduction}
+
+Predictive state representations, causal-state constructions, bisimulation,
+belief filters, recurrent policies, and self-predictive representation learning
+already establish that useful state can be constructed from observable
+history. Our question is therefore not whether history can encode state. It is
+who is allowed to change the representation, on what evidence, and at what
+complexity cost.
+
+We test the following lifecycle:
+\[
+\text{observe} \rightarrow \text{propose} \rightarrow \text{verify}
+\rightarrow \text{authorise} \rightarrow \text{retire or restore}.
+\]
+A proposal heuristic has no authority. A candidate is frozen on proposal data,
+scored on regenerated held-out episodes, and installed only when an
+anytime-valid lower confidence bound exceeds a declared repair tolerance.
+Uncertain evidence leaves the representation untouched. Prefix lengths price
+both statistical multiplicity and carrier complexity. Every structural event
+is bound into a domain-separated receipt chain.
+
+The empirical contribution is an executable bridge from finite fixtures to
+standard partially observable control. We use the upstream POBAX implementation
+at commit
+\code{a5e1d62d14e4efe783885b9d4f19cffa2a568eec}, leave its source unmodified,
+and train its PPO ActorCritic implementation on full action spaces. The primary
+claim is deliberately limited to T-Maze.
+
+\section{Relation to prior work}
+
+Predictive state representations ground state in action-conditional future
+predictions \cite{littman2001psr}; recurrent predictive-state policies combine
+such filters with reactive control \cite{hefny2018rpsp}. Bisimulation metrics
+and approximate abstractions connect behavioral similarity to value
+preservation \cite{ferns2012metrics,abel2016near}. Abstraction selection has
+also been treated directly as finite-sample model selection
+\cite{jiang2015selection}. Recent analysis connects state and history
+representations through self-predictive objectives \cite{ni2024bridging}.
+
+The closest novelty claim is thus combinatorial rather than foundational: a
+prefix-priced finite proposal family, held-out anytime authority, explicit
+abstention, changing-regime retirement, hash-bound restoration, and a downstream
+partially observed agent are implemented as one auditable lifecycle. We do not
+claim to introduce predictive representation or statistical abstraction
+selection. Time-uniform martingale methods provide the relevant sequential
+statistical foundation \cite{howard2020timeuniform}.
+
+\section{Finite state programs and authority}
+
+Let an episode expose observations, actions, and outcomes but not latent state.
+A state program $h$ maps public history to a finite carrier. Programs belong to
+a declared family $\mathcal H$ and receive integer prefix lengths $L(h)$ with
+\[
+\sum_{h\in\mathcal H}2^{-L(h)}\leq 1.
+\]
+Proposal episodes fit and freeze a small outcome head for every $h$.
+Verification episode $i$ yields a paired baseline-minus-candidate loss score
+$Z_i(h,c)\in[a,b]$ for declared probe $c$. In the experiments the loss is a
+Brier score, hence $[a,b]=[-1,1]$ for paired gains.
+
+For global error budget $\delta$, candidate-specific probe count $C_h$, and
+episode count $n$, define
+\begin{align}
+\alpha(h,c,n) &= \frac{\delta 2^{-L(h)}}{C_h n(n+1)},\\
+r(n,h,c) &= (b-a)\sqrt{\frac{\log(2/\alpha(h,c,n))}{2n}}.
+\end{align}
+The gate returns repair if the lower bound exceeds $\tau_{\rm repair}$,
+retain if the upper bound is at most $\tau_{\rm retain}$, and wait otherwise.
+Among certified repairs, authority chooses minimum code length, then minimum
+carrier dimension, then a fixed lexical tie-break.
+
+\begin{theorem}[Episode-regeneration authority]
+Let $\F_{i-1}$ contain all information available before episode $i$. Suppose a
+declared candidate, probe, bounded scoring rule, and score range are chosen
+predictably and frozen before their verification outcome. Define
+$\mu_i(h,c)=\E[Z_i(h,c)\mid\F_{i-1}]$. If the prefix lengths obey Kraft's
+inequality, then with probability at least $1-\delta$, simultaneously for all
+declared candidates, probes, episode counts, predictable sampling choices, and
+stopping times,
+\[
+\left|\frac1n\sum_{i=1}^n Z_i(h,c)-
+\frac1n\sum_{i=1}^n\mu_i(h,c)\right|\leq r(n,h,c).
+\]
+\end{theorem}
+
+\paragraph{Proof.}
+For fixed $(h,c,n)$, conditional Hoeffding gives the two-sided bound at failure
+probability $\alpha(h,c,n)$. Union over all $n$ uses
+$\sum_{n\geq1}1/(n(n+1))=1$. Union over $C_h$ probes cancels $1/C_h$, and union
+over candidates costs at most $\sum_h2^{-L(h)}\leq1$. The resulting event is
+simultaneous in $n$, so it survives optional stopping and predictable selection
+between regenerated episodes. \hfill$\square$
+
+This theorem certifies average conditional episode-level gain. It does not
+identify a latent POMDP state or assert stationarity inside an aggregated cell.
+
+\section{Experimental design}
+
+\subsection{Named tasks and state programs}
+
+We use three POBAX tasks \cite{tao2025pobax}.
+
+\paragraph{Simple Chain.}
+The public observation is always one and there is one action. A current-state
+model and an elapsed-clock program both predict the next observation perfectly,
+but only the clock predicts the terminal reward. This is a diagnostic of the
+difference between observation prediction and reward-inclusive closure.
+
+\paragraph{T-Maze.}
+The environment has four actions. A public cue appears initially, ten hallway
+steps hide it, and the correct north/south junction choice depends on that cue.
+The nineteen-program verifier family contains current observation, persistent
+initial cue, a flipped-cue reparameterisation, and lags 1 through 16. A declared
+EAST diagnostic probe generates proposal and verification episodes. The
+downstream policy receives no navigation scaffold and must learn all four
+actions end-to-end.
+
+Every explicit compact program uses the same padded 12-value input and the same
+memoryless POBAX ActorCritic class. Current observation, fixed lag, TS, and
+oracle each have 5,861 parameters. The 12-frame stack has 7,269 because its
+input is wider. The GRU has 8,837. All methods receive one million environment
+steps.
+
+\paragraph{RockSample 5x5.}
+A public diagnostic probe checks a target rock, navigates from public position,
+and samples it. Programs are current observation, last nonzero rock observation,
+and a bounded public-history Bayes log-odds filter. The three-seed policy matrix
+is explicitly secondary.
+
+\subsection{Protocols and audit sequence}
+
+Development used seeds 11, 23, and 47. The first sealed T-Maze protocol fixed
+five new seeds and success gates before execution. It failed. Post-sealed
+diagnostics changed only PPO learning rate and GAE lambda on the two failures.
+A separate correction protocol then fixed that change and twenty new seeds
+before execution. The parent artifact, post-hoc diagnostic, correction protocol,
+and child artifact have distinct hashes and are linked by receipts. No failed
+seed is replaced.
+
+The initial draft RockSample protocol mistakenly listed a seed before its
+budget was fixed. The repository records and invalidates that draft in
+\code{AMENDMENT\_001.md}; new untouched RockSample seeds were frozen before the
+secondary matrix. This bookkeeping error does not involve any primary T-Maze
+seed.
+
+\section{Results}
+
+\subsection{Verifier diagnostics}
+
+On Simple Chain, both programs have zero next-observation Brier loss. Current
+observation has next-reward Brier loss 0.0900, versus $1.49\times10^{-8}$ for
+the clock. The episode gain is 0.0900 with a 32,768-episode lower confidence
+bound of 0.0485, certifying repair above the 0.02 threshold.
+
+On T-Maze, the verifier selects persistent initial cue after 2,048 held-out
+episodes. Its empirical gain is 0.24995 and lower bound 0.10130, above the 0.10
+repair threshold. Persistent cue, flipped cue, and lag 11 have identical full
+verification gain. Pricing resolves this predictive equivalence class in favor
+of the 3-bit, logical one-bit carrier; an unpriced lexical tie-break selects the
+7-bit lag instead.
+
+On a 200-trial null ablation, a greedy in-sample rule makes 199 false repairs
+(99.5\%); the held-out anytime gate makes zero. This is a controlled null
+fixture, not a universal empirical error-rate estimate.
+
+\subsection{Failed parent and confirmatory correction}
+
+The first sealed result must be read as a failure: TS mean success is 79.786\%
+and only three of five seeds exceed 0.90. The frozen requirement was at least
+90\% mean and four of five good seeds. Current observation is 51.028\%, fixed
+lag 90.184\%, frame stack 49.371\%, oracle 100\%, and GRU 100\%. The
+representation verifier succeeds, but the downstream TS PPO optimizer is
+unstable.
+
+The two failed TS seeds both reach 100\% in a labeled post-hoc diagnostic using
+the lower POBAX memoryless learning rate. The separately sealed correction tests
+that explanation on twenty new seeds.
+
+\begin{table}[h]
+\centering
+\caption{Confirmatory T-Maze correction over 20 untouched seeds. Standard
+deviation is across training seeds.}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Parameters & Mean success & Seed SD & Seeds $\geq0.90$\\
+\midrule
+Current observation PPO & 5,861 & 50.195\% & 1.051\% & 0/20\\
+TS certified one-bit memory & 5,861 & 99.998\% & 0.008\% & 20/20\\
+Oracle public memory PPO & 5,861 & 99.998\% & 0.008\% & 20/20\\
+GRU PPO & 8,837 & 91.326\% & 24.338\% & 17/20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.88\linewidth]{../figures/tmaze-correction-success.pdf}
+\caption{Bars show seed means and dots show all twenty sealed training seeds.}
+\end{figure}
+
+TS exceeds current observation by 0.49803 mean success, matches the oracle mean,
+and exceeds the GRU mean by 0.08672. All preregistered correction gates pass.
+The correction does not retroactively make the parent pass.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.72\linewidth]{../figures/sealed-parent-and-correction.pdf}
+\caption{The failed five-seed parent and passing twenty-seed correction remain
+separate, hash-bound experiments.}
+\end{figure}
+\FloatBarrier
+
+\subsection{Changing constraints and RockSample}
+
+The lifecycle fixture applies standard cue reward, a null cue reward, and the
+returning standard reward. Fresh evidence first installs persistent cue, then
+rules out its material gain in the null epoch and retires it, then certifies the
+exact prior program before restoration. Four chained receipts end at
+\code{86b400f2...e049bd1}. A mutation to the first receipt is rejected.
+
+In RockSample, last-observation memory reduces verifier Brier loss from 0.2500
+to 0.0355; Bayes log-odds reaches 0.00468. Price-first authority chooses the
+simpler last-observation program. Across three policy seeds, current observation
+returns 9.98, selected memory 14.54, Bayes memory 18.69, oracle 18.30, and GRU
+27.52. Variance is large: selected memory is near the safe exit policy on two
+seeds. This is feasibility evidence and also an obstruction: a price-first
+predictive criterion need not select the best downstream control state.
+
+\section{Limitations and falsifiable next steps}
+
+\begin{enumerate}[leftmargin=1.4em]
+\item The program families are finite and hand-declared. Persistent initial cue
+is not unrestricted memory discovery.
+\item The T-Maze verifier uses a scaffolded diagnostic probe, while policy
+training is full-action and separate. Joint online repair during PPO remains
+unimplemented.
+\item Regenerated episodes provide the theorem's dependence boundary. Arbitrary
+continuing hidden-state trajectories require a stronger martingale, mixing, or
+regeneration construction.
+\item The implemented radius is conservative alpha-spending, not a tight modern
+mixture confidence sequence.
+\item The first sealed policy gate failed, and the correction optimizer was
+motivated by post-hoc diagnosis. Its twenty seeds are independent confirmation,
+but broader tasks and independent reproduction are still required.
+\item RockSample shows that complexity price, predictive sufficiency, and
+control value can disagree. A downstream-aware satisfactory set or explicit
+rate-distortion objective is needed.
+\item Restoration is demonstrated in a controlled reward-regime fixture, not a
+nonstationary deployed agent.
+\end{enumerate}
+
+High-value next work is therefore not another T-Maze success run. It is (i) a
+continuing-trajectory contract under mixing or identifiable regeneration, (ii)
+joint online verifier-policy interaction, (iii) downstream-aware complexity
+selection, and (iv) hostile reproduction by an independent researcher.
+
+\section{Conclusion}
+
+The result is smaller than a general intelligence claim and stronger than a
+synthetic quotient fixture. A finite history program can be proposed, priced,
+certified from held-out dependent episodes, supplied to an otherwise memoryless
+agent, retired when its value disappears, and restored from a receipt when the
+constraint returns. On T-Maze, the confirmed one-bit carrier matches a public
+memory oracle across twenty seeds. The failed parent run is equally important:
+it shows that certified representation sufficiency does not guarantee stable
+policy optimization. The executable audit trail makes both facts visible.
+
+\section*{Artifact availability}
+
+The release contains source, tests, pinned upstream Git bundle, protocols,
+sealed evidence, figures, verification tools, and a fail-closed manifest. The
+parent sealed result hash is
+\code{c5e0c4bf...ed84865}; the correction hash is
+\code{5874d873...aed517}; the correction receipt head is
+\code{38fac157...f26e}.
+
+\section*{Acknowledgment}
+OpenAI Codex assisted with implementation, execution, and document production.
+All claims are limited to the checked artifacts and protocols in the release.
+
+\begin{thebibliography}{9}
+\bibitem{littman2001psr}
+M. L. Littman and R. S. Sutton.
+Predictive representations of state.
+\emph{NeurIPS 14}, 2001.
+
+\bibitem{ferns2012metrics}
+N. Ferns, P. Panangaden, and D. Precup.
+Metrics for finite Markov decision processes.
+arXiv:1207.4114, 2012.
+
+\bibitem{jiang2015selection}
+N. Jiang, A. Kulesza, and S. Singh.
+Abstraction selection in model-based reinforcement learning.
+\emph{ICML}, 2015.
+
+\bibitem{abel2016near}
+D. Abel, D. Hershkowitz, and M. Littman.
+Near optimal behavior via approximate state abstraction.
+\emph{ICML}, 2016.
+
+\bibitem{hefny2018rpsp}
+A. Hefny, Z. Marinho, W. Sun, S. Srinivasa, and G. Gordon.
+Recurrent predictive state policy networks.
+\emph{ICML}, 2018.
+
+\bibitem{howard2020timeuniform}
+S. R. Howard, A. Ramdas, J. McAuliffe, and J. Sekhon.
+Time-uniform Chernoff bounds via nonnegative supermartingales.
+\emph{Probability Surveys}, 17:257--317, 2020.
+
+\bibitem{ni2024bridging}
+T. Ni, B. Eysenbach, E. Seyedsalehi, M. Ma, C. Gehring, A. Mahajan, and others.
+Bridging state and history representations: Understanding self-predictive RL.
+arXiv:2401.08898, 2024.
+
+\bibitem{tao2025pobax}
+R. Y. Tao, K. Guo, C. Allen, and G. Konidaris.
+Benchmarking partial observability in reinforcement learning with a suite of
+memory-improvable domains.
+arXiv:2508.00046, 2025.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,265 @@
+{
+  "reason": "v0.1 PPO instability on seeds 101 and 131",
+  "rows": [
+    {
+      "lambda": 0.5,
+      "lr": 0.00025,
+      "run": {
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.5,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "env": "tmaze_10",
+        "evaluation": {
+          "episodes": 2656,
+          "mean_episode_length": 12.001506024096386,
+          "mean_return": 4.0,
+          "return_standard_error": 0.0,
+          "success_rate": 1.0
+        },
+        "network_parameter_count": 5861,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "recurrent": false,
+        "representation": "persistent-initial-cue",
+        "schema": "tsasa-ppo-run-v1",
+        "seed": 101,
+        "wall_seconds": 7.1624166239998885
+      },
+      "seed": 101
+    },
+    {
+      "lambda": 0.5,
+      "lr": 0.00025,
+      "run": {
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.5,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "env": "tmaze_10",
+        "evaluation": {
+          "episodes": 2656,
+          "mean_episode_length": 12.003765060240964,
+          "mean_return": 4.0,
+          "return_standard_error": 0.0,
+          "success_rate": 1.0
+        },
+        "network_parameter_count": 5861,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "recurrent": false,
+        "representation": "persistent-initial-cue",
+        "schema": "tsasa-ppo-run-v1",
+        "seed": 131,
+        "wall_seconds": 6.608782606999739
+      },
+      "seed": 131
+    },
+    {
+      "lambda": 0.3,
+      "lr": 0.0025,
+      "run": {
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.0025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "env": "tmaze_10",
+        "evaluation": {
+          "episodes": 2656,
+          "mean_episode_length": 12.0,
+          "mean_return": 4.0,
+          "return_standard_error": 0.0,
+          "success_rate": 1.0
+        },
+        "network_parameter_count": 5861,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "recurrent": false,
+        "representation": "persistent-initial-cue",
+        "schema": "tsasa-ppo-run-v1",
+        "seed": 101,
+        "wall_seconds": 6.8400147360007395
+      },
+      "seed": 101
+    },
+    {
+      "lambda": 0.3,
+      "lr": 0.0025,
+      "run": {
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.0025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "env": "tmaze_10",
+        "evaluation": {
+          "episodes": 2656,
+          "mean_episode_length": 12.0,
+          "mean_return": 4.0,
+          "return_standard_error": 0.0,
+          "success_rate": 1.0
+        },
+        "network_parameter_count": 5861,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "recurrent": false,
+        "representation": "persistent-initial-cue",
+        "schema": "tsasa-ppo-run-v1",
+        "seed": 131,
+        "wall_seconds": 6.800627159000214
+      },
+      "seed": 131
+    },
+    {
+      "lambda": 0.3,
+      "lr": 0.00025,
+      "run": {
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "env": "tmaze_10",
+        "evaluation": {
+          "episodes": 2555,
+          "mean_episode_length": 12.443835616438356,
+          "mean_return": 3.717573385415945,
+          "return_standard_error": 0.02054641523882059,
+          "success_rate": 0.9311154598825832
+        },
+        "network_parameter_count": 5861,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "recurrent": false,
+        "representation": "persistent-initial-cue",
+        "schema": "tsasa-ppo-run-v1",
+        "seed": 101,
+        "wall_seconds": 6.9441197750002175
+      },
+      "seed": 101
+    },
+    {
+      "lambda": 0.3,
+      "lr": 0.00025,
+      "run": {
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "env": "tmaze_10",
+        "evaluation": {
+          "episodes": 2656,
+          "mean_episode_length": 12.004894578313253,
+          "mean_return": 4.0,
+          "return_standard_error": 0.0,
+          "success_rate": 1.0
+        },
+        "network_parameter_count": 5861,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "recurrent": false,
+        "representation": "persistent-initial-cue",
+        "schema": "tsasa-ppo-run-v1",
+        "seed": 131,
+        "wall_seconds": 7.573707159999685
+      },
+      "seed": 131
+    }
+  ],
+  "schema": "tsasa-post-sealed-optimizer-diagnostic-v1",
+  "status": "post-hoc-not-primary"
+}

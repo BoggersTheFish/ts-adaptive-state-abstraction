@@ -1,0 +1,27 @@
+{
+  "schema": "tsasa-development-protocol-v1",
+  "date_frozen": "2026-08-14",
+  "status": "development",
+  "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+  "tasks": ["simple_chain", "tmaze_10", "rocksample_5_5"],
+  "development_seeds": [11, 23, 47],
+  "prohibited_evaluation_use": true,
+  "primary_task": "tmaze_10",
+  "primary_metric": "mean_undiscounted_episode_return",
+  "secondary_metrics": [
+    "success_rate",
+    "predictive_brier_loss",
+    "carrier_code_length_bits",
+    "verification_episodes",
+    "abstention_rate",
+    "wall_seconds"
+  ],
+  "candidate_family_is_finite": true,
+  "same_head_applies_to": [
+    "current_observation",
+    "fixed_lag",
+    "persistent_cue",
+    "oracle_public_perfect_memory"
+  ],
+  "named_recurrent_baseline": "gru"
+}

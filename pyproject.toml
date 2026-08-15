@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ts-adaptive-state-abstraction"
+version = "0.2.0"
+description = "Anytime-valid adaptive state abstraction under partial observability"
+requires-python = ">=3.11"
+authors = [{name = "Ben Michalek"}]
+license = {text = "MIT"}
+
+[project.scripts]
+tsasa = "tsasa.cli:main"
+tsasa-verify = "tsasa.verify:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

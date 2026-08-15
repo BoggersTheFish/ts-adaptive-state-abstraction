@@ -1,0 +1,8 @@
+.venv/
+.repro-venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+external/pobax/
+tmp/
+output/pdf/main.*

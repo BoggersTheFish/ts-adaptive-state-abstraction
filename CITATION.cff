@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this artifact, cite the paper and the exact release hash."
+title: "Anytime-Valid Adaptive State Abstraction under Partial Observability"
+version: 0.2.0
+date-released: 2026-08-14
+authors:
+  - family-names: Michalek
+    given-names: Ben
+license: MIT
+abstract: >-
+  A verifier-governed finite state-program lifecycle with episode-level
+  anytime-valid evidence, complexity pricing, retirement, restoration, and
+  POBAX control experiments.

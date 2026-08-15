@@ -1,0 +1,3612 @@
+{
+  "ablations": {
+    "confidence": {
+      "anytime_certified_false_repair_rate": 0.0,
+      "anytime_certified_false_repairs": 0,
+      "greedy_in_sample_false_repair_rate": 0.995,
+      "greedy_in_sample_false_repairs": 199,
+      "mean_greedy_in_sample_gain": 0.006797509915349109,
+      "null_trials": 200,
+      "proposal_episodes_per_trial": 64,
+      "schema": "tsasa-confidence-ablation-v1",
+      "verification_episodes_per_trial": 32768
+    },
+    "pricing": {
+      "certified_candidate_count": 3,
+      "interpretation": "pricing resolves a predictive equivalence class; evidence alone does not",
+      "predictively_tied_best_candidates": [
+        "persistent-initial-cue",
+        "persistent-initial-cue-flipped",
+        "fixed-lag-11"
+      ],
+      "priced_selection": {
+        "carrier_dimension": 1,
+        "code_length_bits": 3,
+        "description": "retain the first public cue bit until episode end",
+        "kind": "persistent_initial",
+        "lag": 0,
+        "name": "persistent-initial-cue"
+      },
+      "schema": "tsasa-pricing-ablation-v1",
+      "unpriced_lexical_selection": {
+        "carrier_dimension": 4,
+        "code_length_bits": 7,
+        "description": "public observation exactly 11 steps ago",
+        "kind": "lag",
+        "lag": 11,
+        "name": "fixed-lag-11"
+      }
+    },
+    "retirement": {
+      "avoidable_carrier_bit_epochs": 3,
+      "epochs": 3,
+      "restoration_requires_fresh_certificate": true,
+      "schema": "tsasa-retirement-ablation-v1",
+      "with_retirement_carrier_bit_epochs": 6,
+      "with_retirement_memory_active_epochs": 2,
+      "without_retirement_carrier_bit_epochs": 9,
+      "without_retirement_memory_active_epochs": 3
+    },
+    "schema": "tsasa-ablation-suite-v1"
+  },
+  "primary_gates": {
+    "checks": {
+      "individual_ts_seeds": {
+        "passed": false,
+        "threshold": 4,
+        "value": 3
+      },
+      "restoration": {
+        "passed": true,
+        "threshold": true,
+        "value": true
+      },
+      "retirement": {
+        "passed": true,
+        "threshold": "retain-baseline / retire-memory",
+        "value": "retain"
+      },
+      "selected_program": {
+        "passed": true,
+        "threshold": "persistent-initial-cue",
+        "value": "persistent-initial-cue"
+      },
+      "tamper_rejection": {
+        "passed": true,
+        "threshold": true,
+        "value": true
+      },
+      "ts_gru_gap": {
+        "passed": false,
+        "threshold": 0.1,
+        "value": 0.20213681140015305
+      },
+      "ts_mean_success": {
+        "passed": false,
+        "threshold": 0.9,
+        "value": 0.797863188599847
+      },
+      "ts_minus_current": {
+        "passed": false,
+        "threshold": 0.35,
+        "value": 0.2875789799223142
+      },
+      "ts_oracle_gap": {
+        "passed": false,
+        "threshold": 0.1,
+        "value": 0.20213681140015305
+      }
+    },
+    "passed": false,
+    "schema": "tsasa-primary-gates-v1"
+  },
+  "protocol": {
+    "amendment": "AMENDMENT_001.md",
+    "date_frozen": "2026-08-14",
+    "development_result_sha256": "6a691d5832e9e012c276bc0f6c8f779cfd104cb30f057813e1339aea59b3538c",
+    "evaluation_seeds": [
+      101,
+      131,
+      173,
+      211,
+      257
+    ],
+    "forbidden_after_freeze": [
+      "candidate-family edits",
+      "threshold edits",
+      "objective edits",
+      "policy hyperparameter edits",
+      "seed replacement",
+      "evaluation-driven retry selection"
+    ],
+    "lifecycle_seed": 42424243,
+    "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+    "policy_total_steps": 1000000,
+    "primary_gates": {
+      "lifecycle_restoration_required": true,
+      "lifecycle_retirement_required": true,
+      "selected_program": "persistent-initial-cue",
+      "tamper_rejection_required": true,
+      "ts_gru_gap_at_most": 0.1,
+      "ts_individual_seeds_at_or_above_0_90_at_least": 4,
+      "ts_mean_success_at_least": 0.9,
+      "ts_minus_current_success_at_least": 0.35,
+      "ts_oracle_gap_at_most": 0.1
+    },
+    "primary_task": "tmaze_10",
+    "rocksample_budget": {
+      "action_concat": true,
+      "entropy_coefficient": 0.2,
+      "gae_lambda": 0.7,
+      "hidden_size": 128,
+      "learning_rate": 0.0025,
+      "num_envs": 16,
+      "num_steps": 128,
+      "total_steps": 500000
+    },
+    "rocksample_seeds": [
+      379,
+      401,
+      431
+    ],
+    "schema": "tsasa-sealed-evaluation-protocol-v2",
+    "secondary_only": [
+      "fixed-lag-11-ppo",
+      "fixed-frame-stack-12-ppo",
+      "rocksample_5_5"
+    ],
+    "status": "sealed-evaluation",
+    "supersedes_protocol_file_sha256": "ecb92a47458a33e8ca38e2befef872de8f75b6e9b8412d5a7f2641e7320beb0c",
+    "verifier_seed": 8675309
+  },
+  "protocol_file_sha256": "556ac6eb3ce7992cf7989d3e0a59c4bc6281cb2e3649c49023f142781f6638c9",
+  "receipt_chain": {
+    "count": 9,
+    "head": "58b261f3f483bd925c49d9e9659d002c19bc7d08d7cff253ce57c9ef04801479",
+    "receipts": [
+      {
+        "hash": "6654876fd3db14a7077a0abc254ed477edf039380b050d92c8605f7320c6109c",
+        "kind": "protocol-frozen",
+        "payload": {
+          "file_sha256": "556ac6eb3ce7992cf7989d3e0a59c4bc6281cb2e3649c49023f142781f6638c9",
+          "schema": "tsasa-sealed-evaluation-protocol-v2"
+        },
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 0
+      },
+      {
+        "hash": "40e7cb6cbe15dc676c48c0a2237cb4c601f49fa4d59a273efb033c1e60ba3ecd",
+        "kind": "simple-chain-diagnostic",
+        "payload": {
+          "evidence_sha256": "055fa5105a1f10f6e646f3c24c4d5b263ad890bbd5ac92041ae8c287a766f6b3"
+        },
+        "previous_hash": "6654876fd3db14a7077a0abc254ed477edf039380b050d92c8605f7320c6109c",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 1
+      },
+      {
+        "hash": "b252b1737117cb83fabd6c2083d1c51f2a2cc6389d02dc33695c5bf4afa31c41",
+        "kind": "tmaze-representation-authority",
+        "payload": {
+          "evidence_sha256": "db1f7e45800df62a82a6e1affa3231573edc690ea46e5ecb694025bcd83d41c7"
+        },
+        "previous_hash": "40e7cb6cbe15dc676c48c0a2237cb4c601f49fa4d59a273efb033c1e60ba3ecd",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 2
+      },
+      {
+        "hash": "12196c6f5c22f87bf95a8be28aa68201a38e14de5342342042ffeeea35115432",
+        "kind": "tmaze-policy-evaluation",
+        "payload": {
+          "evidence_sha256": "e739ba4f130f6f7639cbc04e8e1b93e9535833ee60e4cd4def2f427306319c30"
+        },
+        "previous_hash": "b252b1737117cb83fabd6c2083d1c51f2a2cc6389d02dc33695c5bf4afa31c41",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 3
+      },
+      {
+        "hash": "04147fe7bb07e9b14ad3b975906d65eb99020452724cc66bace0aaf18a3aa44d",
+        "kind": "switching-lifecycle",
+        "payload": {
+          "evidence_sha256": "3ca55853be1b6536f57941ff2831d0ff3d7e7fb48a3845255657f28f59e3188d"
+        },
+        "previous_hash": "12196c6f5c22f87bf95a8be28aa68201a38e14de5342342042ffeeea35115432",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 4
+      },
+      {
+        "hash": "09f588c9ceb9c5e2e1eeaf891df0e814971432297fb6af7cf226c667e0f6461b",
+        "kind": "rocksample-representation-authority",
+        "payload": {
+          "evidence_sha256": "8dd12de4ac65ec1298219187b5efe59076a2cf7fa660dfba6c9dcc1d81b63f24"
+        },
+        "previous_hash": "04147fe7bb07e9b14ad3b975906d65eb99020452724cc66bace0aaf18a3aa44d",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 5
+      },
+      {
+        "hash": "06fcde86007547fc8a7dad12aeac9f1352d27c956cb0ce89eb44678a362a7951",
+        "kind": "rocksample-policy-evaluation",
+        "payload": {
+          "evidence_sha256": "50dbc2ae8612c7e469b09ebf41d5efb5b73bf97b955cd862ce68452d8cfc3037"
+        },
+        "previous_hash": "09f588c9ceb9c5e2e1eeaf891df0e814971432297fb6af7cf226c667e0f6461b",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 6
+      },
+      {
+        "hash": "4b706ce0718362a2df84c892e817331dea55443d894256526d5d0c5a8ac6329a",
+        "kind": "mechanism-ablations",
+        "payload": {
+          "evidence_sha256": "088e04c9f1da075fd6dde4d250c6a1da74a3725f41c46148a2d79103444eaef3"
+        },
+        "previous_hash": "06fcde86007547fc8a7dad12aeac9f1352d27c956cb0ce89eb44678a362a7951",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 7
+      },
+      {
+        "hash": "58b261f3f483bd925c49d9e9659d002c19bc7d08d7cff253ce57c9ef04801479",
+        "kind": "primary-gates",
+        "payload": {
+          "evidence_sha256": "48acfd432719d702b690c3fad05510cd46bbec3a4975af8da9aeac9d31b8ae14"
+        },
+        "previous_hash": "4b706ce0718362a2df84c892e817331dea55443d894256526d5d0c5a8ac6329a",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 8
+      }
+    ],
+    "schema": "tsasa-quotient-receipt-chain-v1",
+    "verified": true
+  },
+  "result_sha256": "c5e0c4bf3aedb8a305db293009c4aed27e67296b35313fb8044c23f75ed84865",
+  "rocksample_policy_matrix": {
+    "budget": {
+      "action_concat": true,
+      "entropy_coefficient": 0.2,
+      "gae_lambda": 0.7,
+      "gamma": 0.99,
+      "hidden_size": 128,
+      "learning_rate": 0.0025,
+      "num_envs": 16,
+      "num_minibatches": 4,
+      "num_steps": 128,
+      "total_steps": 500000,
+      "update_epochs": 4,
+      "value_coefficient": 0.5
+    },
+    "methods": [
+      {
+        "aggregate": {
+          "mean_return": 9.982923497267759,
+          "network_parameter_count": 89227,
+          "seed_standard_deviation_return": 0.029577370347829205,
+          "seeds": 3,
+          "total_wall_seconds": 63.096888080997815
+        },
+        "method": "current-observation-ppo",
+        "program": {
+          "carrier_dimension": 0,
+          "code_length_bits": 1,
+          "description": "",
+          "kind": "current",
+          "lag": 0,
+          "name": "current-observation"
+        },
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 1952,
+              "mean_episode_length": 8.162397540983607,
+              "mean_return": 9.948770491803279,
+              "return_standard_error": 0.07025078849886465,
+              "success_rate": 0.9590163934426229
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 379,
+            "wall_seconds": 21.756867922998936
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 6404,
+              "mean_episode_length": 2.496096189881324,
+              "mean_return": 10.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 401,
+            "wall_seconds": 20.323890112998924
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 6338,
+              "mean_episode_length": 2.5219312085831493,
+              "mean_return": 10.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 431,
+            "wall_seconds": 21.016130044999954
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 14.543229850665439,
+          "network_parameter_count": 89227,
+          "seed_standard_deviation_return": 7.785625587167674,
+          "seeds": 3,
+          "total_wall_seconds": 64.95586531300069
+        },
+        "method": "ts-last-rock-observation-ppo",
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 3,
+          "description": "retain the last nonzero public observation for each rock",
+          "kind": "last_nonzero_per_feature",
+          "lag": 0,
+          "name": "last-rock-observation"
+        },
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 317,
+              "mean_episode_length": 49.10725552050473,
+              "mean_return": 23.533123028391167,
+              "return_standard_error": 0.6881964874255713,
+              "success_rate": 0.9652996845425867
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 3,
+              "description": "retain the last nonzero public observation for each rock",
+              "kind": "last_nonzero_per_feature",
+              "lag": 0,
+              "name": "last-rock-observation"
+            },
+            "recurrent": false,
+            "representation": "last-rock-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 379,
+            "wall_seconds": 22.305708963000143
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 1864,
+              "mean_episode_length": 8.542381974248928,
+              "mean_return": 10.09656652360515,
+              "return_standard_error": 0.06951851293649415,
+              "success_rate": 0.9645922746781116
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 3,
+              "description": "retain the last nonzero public observation for each rock",
+              "kind": "last_nonzero_per_feature",
+              "lag": 0,
+              "name": "last-rock-observation"
+            },
+            "recurrent": false,
+            "representation": "last-rock-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 401,
+            "wall_seconds": 21.05192584699944
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 6338,
+              "mean_episode_length": 2.5219312085831493,
+              "mean_return": 10.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 3,
+              "description": "retain the last nonzero public observation for each rock",
+              "kind": "last_nonzero_per_feature",
+              "lag": 0,
+              "name": "last-rock-observation"
+            },
+            "recurrent": false,
+            "representation": "last-rock-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 431,
+            "wall_seconds": 21.598230503001105
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 18.68535426193257,
+          "network_parameter_count": 89227,
+          "seed_standard_deviation_return": 1.127304056614581,
+          "seeds": 3,
+          "total_wall_seconds": 80.76891694400001
+        },
+        "method": "bayesian-rock-log-odds-ppo",
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 4,
+          "description": "bounded public-history Bayes filter over declared sensor law",
+          "kind": "bayes_rock",
+          "lag": 0,
+          "name": "bayesian-rock-log-odds"
+        },
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 540,
+              "mean_episode_length": 29.06851851851852,
+              "mean_return": 18.98148148148148,
+              "return_standard_error": 0.39987206267933145,
+              "success_rate": 0.9666666666666667
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 4,
+              "description": "bounded public-history Bayes filter over declared sensor law",
+              "kind": "bayes_rock",
+              "lag": 0,
+              "name": "bayesian-rock-log-odds"
+            },
+            "recurrent": false,
+            "representation": "bayesian-rock-log-odds",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 379,
+            "wall_seconds": 21.833792237001035
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 548,
+              "mean_episode_length": 28.607664233576642,
+              "mean_return": 19.635036496350367,
+              "return_standard_error": 0.3739925832135845,
+              "success_rate": 0.9762773722627737
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 4,
+              "description": "bounded public-history Bayes filter over declared sensor law",
+              "kind": "bayes_rock",
+              "lag": 0,
+              "name": "bayesian-rock-log-odds"
+            },
+            "recurrent": false,
+            "representation": "bayesian-rock-log-odds",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 401,
+            "wall_seconds": 37.80041419999907
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 703,
+              "mean_episode_length": 22.38406827880512,
+              "mean_return": 17.43954480796586,
+              "return_standard_error": 0.30593792228543665,
+              "success_rate": 0.9928876244665719
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 4,
+              "description": "bounded public-history Bayes filter over declared sensor law",
+              "kind": "bayes_rock",
+              "lag": 0,
+              "name": "bayesian-rock-log-odds"
+            },
+            "recurrent": false,
+            "representation": "bayesian-rock-log-odds",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 431,
+            "wall_seconds": 21.13471050699991
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 18.299632352941178,
+          "network_parameter_count": 89227,
+          "seed_standard_deviation_return": 14.375384919436545,
+          "seeds": 3,
+          "total_wall_seconds": 64.79618856200068
+        },
+        "method": "oracle-public-full-state-ppo",
+        "program": {
+          "carrier_dimension": 5,
+          "code_length_bits": 8,
+          "description": "",
+          "kind": "oracle",
+          "lag": 0,
+          "name": "oracle-public-full-state"
+        },
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 1088,
+              "mean_episode_length": 14.590992647058824,
+              "mean_return": 34.89889705882353,
+              "return_standard_error": 0.34722709517890277,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 5,
+              "code_length_bits": 8,
+              "description": "",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-full-state"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-full-state",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 379,
+            "wall_seconds": 24.511209869000595
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 6404,
+              "mean_episode_length": 2.496096189881324,
+              "mean_return": 10.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 5,
+              "code_length_bits": 8,
+              "description": "",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-full-state"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-full-state",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 401,
+            "wall_seconds": 20.169756256000255
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 6337,
+              "mean_episode_length": 2.522329177844406,
+              "mean_return": 10.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 89227,
+            "program": {
+              "carrier_dimension": 5,
+              "code_length_bits": 8,
+              "description": "",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-full-state"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-full-state",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 431,
+            "wall_seconds": 20.11522243699983
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 27.519026114274496,
+          "network_parameter_count": 136587,
+          "seed_standard_deviation_return": 2.0794390506550946,
+          "seeds": 3,
+          "total_wall_seconds": 167.57112489599967
+        },
+        "method": "gru-ppo",
+        "program": null,
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 550,
+              "mean_episode_length": 28.572727272727274,
+              "mean_return": 25.12727272727273,
+              "return_standard_error": 0.3909096685493485,
+              "success_rate": 0.9872727272727273
+            },
+            "network_parameter_count": 136587,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 379,
+            "wall_seconds": 56.21774990800077
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 463,
+              "mean_episode_length": 33.99568034557235,
+              "mean_return": 28.898488120950326,
+              "return_standard_error": 0.49841609071753623,
+              "success_rate": 0.9848812095032398
+            },
+            "network_parameter_count": 136587,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 401,
+            "wall_seconds": 53.55484545299987
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.2,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 128,
+              "learning_rate": 0.0025,
+              "num_envs": 16,
+              "num_minibatches": 4,
+              "num_steps": 128,
+              "total_steps": 500000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "rocksample_5_5",
+            "evaluation": {
+              "episodes": 463,
+              "mean_episode_length": 33.704103671706264,
+              "mean_return": 28.531317494600433,
+              "return_standard_error": 0.48154294921972307,
+              "success_rate": 0.9956803455723542
+            },
+            "network_parameter_count": 136587,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 431,
+            "wall_seconds": 57.798529534999034
+          }
+        ]
+      }
+    ],
+    "pobax_task": "rocksample_5_5",
+    "result_sha256": "9b5de6303fe1a102ff3b2645467fe1d75bbf0046a765932a0c00ce6486135602",
+    "schema": "tsasa-rocksample-policy-matrix-v1",
+    "scientific_sha256": "0a5493e9aceb206b7ddda8d5a4f7ceaaeff6054bbf9cd84fdbe2749829e555c8",
+    "seeds": [
+      379,
+      401,
+      431
+    ],
+    "status": "sealed-evaluation"
+  },
+  "rocksample_verifier": {
+    "baseline_brier_loss": 0.250031473724285,
+    "candidates": [
+      {
+        "brier_loss": 0.035537897653653665,
+        "decision": {
+          "decision": "repair",
+          "estimate": {
+            "code_length_bits": 3,
+            "empirical_gain": 0.21449357607063138,
+            "episode_count": 32768,
+            "lower_confidence_bound": 0.17302678303756766,
+            "pointwise_alpha_spend": 1.1641176922167292e-12,
+            "prior_weight": 0.125,
+            "radius": 0.04146679303306373,
+            "upper_confidence_bound": 0.25596036910369513
+          },
+          "reason": "held_out_episode_gain_certified"
+        },
+        "mean_brier_gain": 0.21449357607063138,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 3,
+          "description": "retain the last nonzero public observation for each rock",
+          "kind": "last_nonzero_per_feature",
+          "lag": 0,
+          "name": "last-rock-observation"
+        }
+      },
+      {
+        "brier_loss": 0.004679127213881797,
+        "decision": {
+          "decision": "repair",
+          "estimate": {
+            "code_length_bits": 4,
+            "empirical_gain": 0.24535234651040325,
+            "episode_count": 32768,
+            "lower_confidence_bound": 0.20337853001825346,
+            "pointwise_alpha_spend": 5.820588461083646e-13,
+            "prior_weight": 0.0625,
+            "radius": 0.04197381649214979,
+            "upper_confidence_bound": 0.28732616300255304
+          },
+          "reason": "held_out_episode_gain_certified"
+        },
+        "mean_brier_gain": 0.24535234651040327,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 4,
+          "description": "bounded public-history Bayes filter over declared sensor law",
+          "kind": "bayes_rock",
+          "lag": 0,
+          "name": "bayesian-rock-log-odds"
+        }
+      }
+    ],
+    "map_agreement": true,
+    "map_sha256": "c127ec1d648db444104a24333855e118b3061de4b0c3026b86fab26a6b3c6cad",
+    "pobax_task": "rocksample_5_5",
+    "proposal_episodes": 8192,
+    "proposal_public_sha256": "6dca49b498dfade50ef6cb6e3201f67c4dde1287f1ecb16f2946017b1de924e9",
+    "schema": "tsasa-rocksample-verifier-v1",
+    "selected_program": {
+      "carrier_dimension": 4,
+      "code_length_bits": 3,
+      "description": "retain the last nonzero public observation for each rock",
+      "kind": "last_nonzero_per_feature",
+      "lag": 0,
+      "name": "last-rock-observation"
+    },
+    "verification_episodes": 32768,
+    "verification_public_sha256": "ba001e0b9cc483e26f674a884243f3f42c09627561be79eb12b9daf89a37d4bb"
+  },
+  "schema": "tsasa-sealed-result-v1",
+  "simple_chain": {
+    "clock_program": {
+      "carrier_dimension": 1,
+      "code_length_bits": 3,
+      "description": "bounded elapsed-step clock capped at 10",
+      "kind": "elapsed_clock",
+      "lag": 0,
+      "name": "elapsed-clock"
+    },
+    "decision": {
+      "decision": "repair",
+      "estimate": {
+        "code_length_bits": 3,
+        "empirical_gain": 0.08999998520147487,
+        "episode_count": 32768,
+        "lower_confidence_bound": 0.04853319216841114,
+        "pointwise_alpha_spend": 1.1641176922167292e-12,
+        "prior_weight": 0.125,
+        "radius": 0.04146679303306373,
+        "upper_confidence_bound": 0.1314667782345386
+      },
+      "reason": "held_out_episode_gain_certified"
+    },
+    "interpretation": "observation prediction is sufficient but reward-inclusive dynamic closure requires a clock",
+    "mean_episode_gain": 0.08999998520147486,
+    "next_observation_brier_loss": {
+      "current_observation": 0.0,
+      "elapsed_clock": 0.0
+    },
+    "next_reward_brier_loss": {
+      "current_observation": 0.0900000000953628,
+      "elapsed_clock": 1.4893887899901625e-08
+    },
+    "pobax_task": "simple_chain",
+    "proposal_episodes": 4096,
+    "proposal_public_sha256": "6f34cc9c061c3c929d73c8b56863e700b38c6a0da5bb937f9bd0ec94b9ff9653",
+    "public_observation_alphabet_size": 1,
+    "schema": "tsasa-simple-chain-v1",
+    "verification_episodes": 32768,
+    "verification_public_sha256": "e450adc85124d81b1d4cc9e7935ed3705044947d731269a738340420775c02ea"
+  },
+  "switching_lifecycle": {
+    "epochs": {
+      "A_standard": {
+        "candidates": [
+          {
+            "decision": {
+              "decision": "repair",
+              "estimate": {
+                "code_length_bits": 3,
+                "empirical_gain": 0.25035269786642445,
+                "episode_count": 2048,
+                "lower_confidence_bound": 0.10170158498145604,
+                "pointwise_alpha_spend": 2.978777757442655e-10,
+                "prior_weight": 0.125,
+                "radius": 0.1486511128849684,
+                "upper_confidence_bound": 0.39900381075139285
+              },
+              "reason": "held_out_episode_gain_certified"
+            },
+            "full_verification_mean_gain": 0.2502175473531487,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            }
+          },
+          {
+            "decision": {
+              "decision": "repair",
+              "estimate": {
+                "code_length_bits": 4,
+                "empirical_gain": 0.2503099072678933,
+                "episode_count": 4096,
+                "lower_confidence_bound": 0.14047453122450376,
+                "pointwise_alpha_spend": 3.7243810257505494e-11,
+                "prior_weight": 0.0625,
+                "radius": 0.10983537604338954,
+                "upper_confidence_bound": 0.36014528331128287
+              },
+              "reason": "held_out_episode_gain_certified"
+            },
+            "full_verification_mean_gain": 0.2502175473531487,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 4,
+              "description": "negative-control reparameterisation of the cue",
+              "kind": "persistent_initial_flipped",
+              "lag": 0,
+              "name": "persistent-initial-cue-flipped"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 1 steps ago",
+              "kind": "lag",
+              "lag": 1,
+              "name": "fixed-lag-1"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 2 steps ago",
+              "kind": "lag",
+              "lag": 2,
+              "name": "fixed-lag-2"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 3 steps ago",
+              "kind": "lag",
+              "lag": 3,
+              "name": "fixed-lag-3"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 4 steps ago",
+              "kind": "lag",
+              "lag": 4,
+              "name": "fixed-lag-4"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 5 steps ago",
+              "kind": "lag",
+              "lag": 5,
+              "name": "fixed-lag-5"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 6 steps ago",
+              "kind": "lag",
+              "lag": 6,
+              "name": "fixed-lag-6"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 7 steps ago",
+              "kind": "lag",
+              "lag": 7,
+              "name": "fixed-lag-7"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 8 steps ago",
+              "kind": "lag",
+              "lag": 8,
+              "name": "fixed-lag-8"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 9 steps ago",
+              "kind": "lag",
+              "lag": 9,
+              "name": "fixed-lag-9"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 10 steps ago",
+              "kind": "lag",
+              "lag": 10,
+              "name": "fixed-lag-10"
+            }
+          },
+          {
+            "decision": {
+              "decision": "repair",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.2503099072678933,
+                "episode_count": 4096,
+                "lower_confidence_bound": 0.1359457426626021,
+                "pointwise_alpha_spend": 4.655476282188187e-12,
+                "prior_weight": 0.0078125,
+                "radius": 0.11436416460529122,
+                "upper_confidence_bound": 0.36467407187318457
+              },
+              "reason": "held_out_episode_gain_certified"
+            },
+            "full_verification_mean_gain": 0.2502175473531487,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 11 steps ago",
+              "kind": "lag",
+              "lag": 11,
+              "name": "fixed-lag-11"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 12 steps ago",
+              "kind": "lag",
+              "lag": 12,
+              "name": "fixed-lag-12"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 13 steps ago",
+              "kind": "lag",
+              "lag": 13,
+              "name": "fixed-lag-13"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 14 steps ago",
+              "kind": "lag",
+              "lag": 14,
+              "name": "fixed-lag-14"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 15 steps ago",
+              "kind": "lag",
+              "lag": 15,
+              "name": "fixed-lag-15"
+            }
+          },
+          {
+            "decision": {
+              "decision": "wait",
+              "estimate": {
+                "code_length_bits": 7,
+                "empirical_gain": 0.0,
+                "episode_count": 32768,
+                "lower_confidence_bound": -0.04345940991690793,
+                "pointwise_alpha_spend": 7.275735576354558e-14,
+                "prior_weight": 0.0078125,
+                "radius": 0.04345940991690793,
+                "upper_confidence_bound": 0.04345940991690793
+              },
+              "reason": "confidence_interval_intersects_decision_gap"
+            },
+            "full_verification_mean_gain": 0.0,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 16 steps ago",
+              "kind": "lag",
+              "lag": 16,
+              "name": "fixed-lag-16"
+            }
+          }
+        ],
+        "delta": 0.01,
+        "proposal": {
+          "episodes": 8192,
+          "public_sha256": "0782d3edf99e95e19b980236a290d01d70aebbf9d8638bb7c72f091656a65c51",
+          "regime": "standard"
+        },
+        "repair_tolerance": 0.1,
+        "retain_tolerance": 0.02,
+        "schema": "tsasa-tmaze-verifier-v1",
+        "selected_decision": {
+          "decision": "repair",
+          "estimate": {
+            "code_length_bits": 3,
+            "empirical_gain": 0.25035269786642445,
+            "episode_count": 2048,
+            "lower_confidence_bound": 0.10170158498145604,
+            "pointwise_alpha_spend": 2.978777757442655e-10,
+            "prior_weight": 0.125,
+            "radius": 0.1486511128849684,
+            "upper_confidence_bound": 0.39900381075139285
+          },
+          "reason": "held_out_episode_gain_certified"
+        },
+        "selected_program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "verification": {
+          "episodes": 32768,
+          "public_sha256": "c47fbceb0b2a8a730d8fb7a0f564f55c1eb027bb8b8db2bd7a64c5179efb7f7d",
+          "regime": "standard"
+        }
+      },
+      "B_null": {
+        "candidates": [
+          {
+            "decision": {
+              "decision": "retain",
+              "estimate": {
+                "code_length_bits": 3,
+                "empirical_gain": -1.981143870818809e-06,
+                "episode_count": 262144,
+                "lower_confidence_bound": -0.01570759866388079,
+                "pointwise_alpha_spend": 1.8189824646784222e-14,
+                "prior_weight": 0.125,
+                "radius": 0.01570561752000997,
+                "upper_confidence_bound": 0.01570363637613915
+              },
+              "reason": "material_episode_gain_ruled_out"
+            },
+            "full_verification_mean_gain": -1.981143870818809e-06,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            }
+          }
+        ],
+        "delta": 0.01,
+        "proposal": {
+          "episodes": 8192,
+          "public_sha256": "9135287eb7832c47c70275cec4269698f0cf8e266f588a8c9d3217384554c03f",
+          "regime": "null"
+        },
+        "repair_tolerance": 0.1,
+        "retain_tolerance": 0.02,
+        "schema": "tsasa-tmaze-verifier-v1",
+        "selected_decision": null,
+        "selected_program": null,
+        "verification": {
+          "episodes": 262144,
+          "public_sha256": "da8e91371f268d83ecbffcca2269c6da6a36b67da33eafc079c6f652e41278d0",
+          "regime": "null"
+        }
+      },
+      "C_return": {
+        "candidates": [
+          {
+            "decision": {
+              "decision": "repair",
+              "estimate": {
+                "code_length_bits": 3,
+                "empirical_gain": 0.2500157737633159,
+                "episode_count": 2048,
+                "lower_confidence_bound": 0.1013646608783475,
+                "pointwise_alpha_spend": 2.978777757442655e-10,
+                "prior_weight": 0.125,
+                "radius": 0.1486511128849684,
+                "upper_confidence_bound": 0.3986668866482843
+              },
+              "reason": "held_out_episode_gain_certified"
+            },
+            "full_verification_mean_gain": 0.2500267869607508,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            }
+          }
+        ],
+        "delta": 0.01,
+        "proposal": {
+          "episodes": 8192,
+          "public_sha256": "2c6bd76b0d93cbc499e74b962567595d8983c15524758f06aa61def59be1837e",
+          "regime": "standard"
+        },
+        "repair_tolerance": 0.1,
+        "retain_tolerance": 0.02,
+        "schema": "tsasa-tmaze-verifier-v1",
+        "selected_decision": {
+          "decision": "repair",
+          "estimate": {
+            "code_length_bits": 3,
+            "empirical_gain": 0.2500157737633159,
+            "episode_count": 2048,
+            "lower_confidence_bound": 0.1013646608783475,
+            "pointwise_alpha_spend": 2.978777757442655e-10,
+            "prior_weight": 0.125,
+            "radius": 0.1486511128849684,
+            "upper_confidence_bound": 0.3986668866482843
+          },
+          "reason": "held_out_episode_gain_certified"
+        },
+        "selected_program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "verification": {
+          "episodes": 32768,
+          "public_sha256": "930291a037cfee571eec867554594b44f2e1041b2f96be4c93d5ebf274b24c8a",
+          "regime": "standard"
+        }
+      }
+    },
+    "final_program": {
+      "carrier_dimension": 1,
+      "code_length_bits": 3,
+      "description": "retain the first public cue bit until episode end",
+      "kind": "persistent_initial",
+      "lag": 0,
+      "name": "persistent-initial-cue"
+    },
+    "receipt_chain": {
+      "count": 4,
+      "head": "86b400f2f574d4f1bb723554a8d7e01b85de957575a9c503d54c657e7e049bd1",
+      "receipts": [
+        {
+          "hash": "ed15bd082e4ac4d86cb0a7b96757a43383392cf33916b996893a11d1bdc76c03",
+          "kind": "lifecycle-genesis",
+          "payload": {
+            "active_program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "declared_regimes": [
+              "standard",
+              "null",
+              "standard-return"
+            ]
+          },
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "schema": "tsasa-quotient-receipt-v1",
+          "sequence": 0
+        },
+        {
+          "hash": "40ad4096f44a51a6a69f05a9d667b584f16f9f245581fab2394d96475dd2ebb0",
+          "kind": "repair-authorised",
+          "payload": {
+            "epoch": "A",
+            "evidence_sha256": "e7023aca14ab9adc73dfdbdf88e67055be0fbd04260f6f479c235cf1c0958b6b",
+            "new_program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "old_program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            }
+          },
+          "previous_hash": "ed15bd082e4ac4d86cb0a7b96757a43383392cf33916b996893a11d1bdc76c03",
+          "schema": "tsasa-quotient-receipt-v1",
+          "sequence": 1
+        },
+        {
+          "hash": "460434d78a5e83c7b2b5407c19a9d6ab1769df93bb0d769f7d2176387bf49b66",
+          "kind": "distinction-retired",
+          "payload": {
+            "epoch": "B",
+            "evidence_sha256": "1f17a7a57c26bfcc11dda957adf1edf6830236c62c65c0c827eb0cd3659a095c",
+            "new_program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "old_program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "prior_repair_receipt": "40ad4096f44a51a6a69f05a9d667b584f16f9f245581fab2394d96475dd2ebb0",
+            "reason": "material_episode_gain_ruled_out"
+          },
+          "previous_hash": "40ad4096f44a51a6a69f05a9d667b584f16f9f245581fab2394d96475dd2ebb0",
+          "schema": "tsasa-quotient-receipt-v1",
+          "sequence": 2
+        },
+        {
+          "hash": "86b400f2f574d4f1bb723554a8d7e01b85de957575a9c503d54c657e7e049bd1",
+          "kind": "program-restored",
+          "payload": {
+            "epoch": "C",
+            "fresh_evidence_sha256": "3f3166daf404eee4156f23350df3e33f2ebbf21751f988fa07a352b76b5b657f",
+            "new_program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "old_program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "source_repair_receipt": "40ad4096f44a51a6a69f05a9d667b584f16f9f245581fab2394d96475dd2ebb0"
+          },
+          "previous_hash": "460434d78a5e83c7b2b5407c19a9d6ab1769df93bb0d769f7d2176387bf49b66",
+          "schema": "tsasa-quotient-receipt-v1",
+          "sequence": 3
+        }
+      ],
+      "schema": "tsasa-quotient-receipt-chain-v1",
+      "verified": true
+    },
+    "schema": "tsasa-switching-lifecycle-v1",
+    "transitions": [
+      "current-observation -> persistent-initial-cue",
+      "persistent-initial-cue -> current-observation",
+      "current-observation -> persistent-initial-cue (receipt-backed)"
+    ]
+  },
+  "tamper_test": {
+    "mutation": "first lifecycle receipt program name",
+    "rejected": true
+  },
+  "tmaze_policy_matrix": {
+    "created_utc": "2026-08-14T20:48:41.632080+00:00",
+    "methods": [
+      {
+        "aggregate": {
+          "mean_return": 1.9921652548481508,
+          "mean_success_rate": 0.5102842086775328,
+          "network_parameter_count": 5861,
+          "seed_standard_deviation_return": 0.024378602355645363,
+          "seed_standard_deviation_success": 0.005946000572386647,
+          "seeds": 5,
+          "total_wall_seconds": 34.64562410200051
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "current-observation-ppo",
+        "program": {
+          "carrier_dimension": 0,
+          "code_length_bits": 1,
+          "description": "",
+          "kind": "current",
+          "lag": 0,
+          "name": "current-observation"
+        },
+        "role": "memoryless baseline; POBAX-recommended T-Maze optimizer setting",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2556,
+              "mean_episode_length": 12.4518779342723,
+              "mean_return": 1.9917057895674393,
+              "return_standard_error": 0.040547913867733154,
+              "success_rate": 0.5101721439749609
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 101,
+            "wall_seconds": 6.963875556000858
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2545,
+              "mean_episode_length": 12.49901768172888,
+              "mean_return": 2.0039685650898806,
+              "return_standard_error": 0.04062980690940412,
+              "success_rate": 0.5131630648330059
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 131,
+            "wall_seconds": 6.554622286999802
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2568,
+              "mean_episode_length": 12.388629283489097,
+              "mean_return": 2.026635513301486,
+              "return_standard_error": 0.04043311964726967,
+              "success_rate": 0.5186915887850467
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 173,
+            "wall_seconds": 6.845754989999477
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2530,
+              "mean_episode_length": 12.558893280632411,
+              "mean_return": 1.9694466395782153,
+              "return_standard_error": 0.040762414902180695,
+              "success_rate": 0.5047430830039525
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 211,
+            "wall_seconds": 7.444756928000061
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2580,
+              "mean_episode_length": 12.337209302325581,
+              "mean_return": 1.9690697667037331,
+              "return_standard_error": 0.040365412863627444,
+              "success_rate": 0.5046511627906977
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 257,
+            "wall_seconds": 6.836614341000313
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 3.597528248441295,
+          "mean_success_rate": 0.9018361581920904,
+          "network_parameter_count": 5861,
+          "seed_standard_deviation_return": 0.8999541955086711,
+          "seed_standard_deviation_success": 0.2195010232150217,
+          "seeds": 5,
+          "total_wall_seconds": 46.901185546001216
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.0025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "fixed-lag-11-ppo",
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 11 steps ago",
+          "kind": "lag",
+          "lag": 11,
+          "name": "fixed-lag-11"
+        },
+        "role": "development-tuned fixed-history predictive-state baseline",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 11 steps ago",
+              "kind": "lag",
+              "lag": 11,
+              "name": "fixed-lag-11"
+            },
+            "recurrent": false,
+            "representation": "fixed-lag-11",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 101,
+            "wall_seconds": 6.839373689999775
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 1416,
+              "mean_episode_length": 22.33262711864407,
+              "mean_return": 1.9876412422064755,
+              "return_standard_error": 0.05448819459058267,
+              "success_rate": 0.509180790960452
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 11 steps ago",
+              "kind": "lag",
+              "lag": 11,
+              "name": "fixed-lag-11"
+            },
+            "recurrent": false,
+            "representation": "fixed-lag-11",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 131,
+            "wall_seconds": 6.658045072999812
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 11 steps ago",
+              "kind": "lag",
+              "lag": 11,
+              "name": "fixed-lag-11"
+            },
+            "recurrent": false,
+            "representation": "fixed-lag-11",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 173,
+            "wall_seconds": 12.297500378999757
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002635542168674,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 11 steps ago",
+              "kind": "lag",
+              "lag": 11,
+              "name": "fixed-lag-11"
+            },
+            "recurrent": false,
+            "representation": "fixed-lag-11",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 211,
+            "wall_seconds": 14.12296321500071
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 4,
+              "code_length_bits": 7,
+              "description": "public observation exactly 11 steps ago",
+              "kind": "lag",
+              "lag": 11,
+              "name": "fixed-lag-11"
+            },
+            "recurrent": false,
+            "representation": "fixed-lag-11",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 257,
+            "wall_seconds": 6.9833031890011625
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 1.944204815091698,
+          "mean_success_rate": 0.4937084915970995,
+          "network_parameter_count": 7269,
+          "seed_standard_deviation_return": 1.4164545306339564,
+          "seed_standard_deviation_success": 0.3539152708239774,
+          "seeds": 5,
+          "total_wall_seconds": 43.75755978000052
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.0025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "fixed-frame-stack-12-ppo",
+        "program": {
+          "carrier_dimension": 48,
+          "code_length_bits": 8,
+          "description": "the previous twelve four-value public observations",
+          "kind": "frame_stack",
+          "lag": 12,
+          "name": "fixed-frame-stack-12"
+        },
+        "role": "development-tuned fixed-frame baseline",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 686,
+              "mean_episode_length": 45.383381924198254,
+              "mean_return": 1.842419824288729,
+              "return_standard_error": 0.0782185456849218,
+              "success_rate": 0.4737609329446064
+            },
+            "network_parameter_count": 7269,
+            "program": {
+              "carrier_dimension": 48,
+              "code_length_bits": 8,
+              "description": "the previous twelve four-value public observations",
+              "kind": "frame_stack",
+              "lag": 12,
+              "name": "fixed-frame-stack-12"
+            },
+            "recurrent": false,
+            "representation": "fixed-frame-stack-12",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 101,
+            "wall_seconds": 8.353695407999112
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 7269,
+            "program": {
+              "carrier_dimension": 48,
+              "code_length_bits": 8,
+              "description": "the previous twelve four-value public observations",
+              "kind": "frame_stack",
+              "lag": 12,
+              "name": "fixed-frame-stack-12"
+            },
+            "recurrent": false,
+            "representation": "fixed-frame-stack-12",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 131,
+            "wall_seconds": 7.99938651299999
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 1739,
+              "mean_episode_length": 18.231167337550318,
+              "mean_return": 2.005405404680484,
+              "return_standard_error": 0.04915529420394503,
+              "success_rate": 0.5135135135135135
+            },
+            "network_parameter_count": 7269,
+            "program": {
+              "carrier_dimension": 48,
+              "code_length_bits": 8,
+              "description": "the previous twelve four-value public observations",
+              "kind": "frame_stack",
+              "lag": 12,
+              "name": "fixed-frame-stack-12"
+            },
+            "recurrent": false,
+            "representation": "fixed-frame-stack-12",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 173,
+            "wall_seconds": 8.274422344000413
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 694,
+              "mean_episode_length": 44.935158501440924,
+              "mean_return": 1.873198846489277,
+              "return_standard_error": 0.07781839206950819,
+              "success_rate": 0.4812680115273775
+            },
+            "network_parameter_count": 7269,
+            "program": {
+              "carrier_dimension": 48,
+              "code_length_bits": 8,
+              "description": "the previous twelve four-value public observations",
+              "kind": "frame_stack",
+              "lag": 12,
+              "name": "fixed-frame-stack-12"
+            },
+            "recurrent": false,
+            "representation": "fixed-frame-stack-12",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 211,
+            "wall_seconds": 10.39398010700097
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 32,
+              "mean_episode_length": 1000.0,
+              "mean_return": 0.0,
+              "return_standard_error": 0.0,
+              "success_rate": 0.0
+            },
+            "network_parameter_count": 7269,
+            "program": {
+              "carrier_dimension": 48,
+              "code_length_bits": 8,
+              "description": "the previous twelve four-value public observations",
+              "kind": "frame_stack",
+              "lag": 12,
+              "name": "fixed-frame-stack-12"
+            },
+            "recurrent": false,
+            "representation": "fixed-frame-stack-12",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 257,
+            "wall_seconds": 8.736075408000033
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 3.171239072958165,
+          "mean_success_rate": 0.797863188599847,
+          "network_parameter_count": 5861,
+          "seed_standard_deviation_return": 1.1353471334018574,
+          "seed_standard_deviation_success": 0.2769139348754204,
+          "seeds": 5,
+          "total_wall_seconds": 36.54276772200501
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.7,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.0025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "ts-certified-persistent-cue-ppo",
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "role": "verifier-selected finite state program",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 1307,
+              "mean_episode_length": 24.212700841622034,
+              "mean_return": 1.976664115561496,
+              "return_standard_error": 0.05672121601360029,
+              "success_rate": 0.5065034429992349
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 101,
+            "wall_seconds": 7.106691753000632
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 1280,
+              "mean_episode_length": 24.621875,
+              "mean_return": 1.8795312492293306,
+              "return_standard_error": 0.05728776078560265,
+              "success_rate": 0.4828125
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 131,
+            "wall_seconds": 7.259239001001333
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 173,
+            "wall_seconds": 8.009312633001173
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000376506024097,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 211,
+            "wall_seconds": 6.818642993001049
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 257,
+            "wall_seconds": 7.348881342000823
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 4.0,
+          "mean_success_rate": 1.0,
+          "network_parameter_count": 5861,
+          "seed_standard_deviation_return": 0.0,
+          "seed_standard_deviation_success": 0.0,
+          "seeds": 5,
+          "total_wall_seconds": 34.74835778099987
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.5,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "oracle-public-perfect-memory-ppo",
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 8,
+          "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+          "kind": "oracle",
+          "lag": 0,
+          "name": "oracle-public-perfect-memory"
+        },
+        "role": "unavailable information upper control; POBAX-documented optimizer setting",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002635542168674,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 101,
+            "wall_seconds": 6.873917409999194
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 131,
+            "wall_seconds": 7.235889973000667
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 173,
+            "wall_seconds": 6.830122045999815
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002259036144578,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 211,
+            "wall_seconds": 6.662649296000382
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002259036144578,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 257,
+            "wall_seconds": 7.14577905599981
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 4.0,
+          "mean_success_rate": 1.0,
+          "network_parameter_count": 8837,
+          "seed_standard_deviation_return": 0.0,
+          "seed_standard_deviation_success": 0.0,
+          "seeds": 5,
+          "total_wall_seconds": 76.23776858500241
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.7,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.0025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "gru-ppo",
+        "program": null,
+        "role": "POBAX recurrent baseline",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 101,
+            "wall_seconds": 15.335295270000643
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 131,
+            "wall_seconds": 15.133309189999636
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 173,
+            "wall_seconds": 15.161742617001437
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2544,
+              "mean_episode_length": 12.50432389937107,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 211,
+            "wall_seconds": 14.77899602800062
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 257,
+            "wall_seconds": 15.828425480000078
+          }
+        ]
+      }
+    ],
+    "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+    "pobax_task": "tmaze_10",
+    "result_sha256": "b42707ad9fa8ea75249e0ccb120d79d37b5c87f77eaf8504a2ce9760554e3f98",
+    "schema": "tsasa-tmaze-policy-matrix-v1",
+    "scientific_sha256": "984935bf40d3665e1625e4a05259984b3dd0411d18362138f33ef2ba9c172fbe",
+    "seeds": [
+      101,
+      131,
+      173,
+      211,
+      257
+    ],
+    "status": "sealed-evaluation"
+  },
+  "tmaze_verifier": {
+    "candidates": [
+      {
+        "decision": {
+          "decision": "repair",
+          "estimate": {
+            "code_length_bits": 3,
+            "empirical_gain": 0.2499491341796127,
+            "episode_count": 2048,
+            "lower_confidence_bound": 0.1012980212946443,
+            "pointwise_alpha_spend": 2.978777757442655e-10,
+            "prior_weight": 0.125,
+            "radius": 0.1486511128849684,
+            "upper_confidence_bound": 0.3986002470645811
+          },
+          "reason": "held_out_episode_gain_certified"
+        },
+        "full_verification_mean_gain": 0.25001872513892587,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        }
+      },
+      {
+        "decision": {
+          "decision": "repair",
+          "estimate": {
+            "code_length_bits": 4,
+            "empirical_gain": 0.24998817949148838,
+            "episode_count": 4096,
+            "lower_confidence_bound": 0.14015280344809883,
+            "pointwise_alpha_spend": 3.7243810257505494e-11,
+            "prior_weight": 0.0625,
+            "radius": 0.10983537604338954,
+            "upper_confidence_bound": 0.35982355553487794
+          },
+          "reason": "held_out_episode_gain_certified"
+        },
+        "full_verification_mean_gain": 0.25001872513892587,
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 4,
+          "description": "negative-control reparameterisation of the cue",
+          "kind": "persistent_initial_flipped",
+          "lag": 0,
+          "name": "persistent-initial-cue-flipped"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 1 steps ago",
+          "kind": "lag",
+          "lag": 1,
+          "name": "fixed-lag-1"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 2 steps ago",
+          "kind": "lag",
+          "lag": 2,
+          "name": "fixed-lag-2"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 3 steps ago",
+          "kind": "lag",
+          "lag": 3,
+          "name": "fixed-lag-3"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 4 steps ago",
+          "kind": "lag",
+          "lag": 4,
+          "name": "fixed-lag-4"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 5 steps ago",
+          "kind": "lag",
+          "lag": 5,
+          "name": "fixed-lag-5"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 6 steps ago",
+          "kind": "lag",
+          "lag": 6,
+          "name": "fixed-lag-6"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 7 steps ago",
+          "kind": "lag",
+          "lag": 7,
+          "name": "fixed-lag-7"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 8 steps ago",
+          "kind": "lag",
+          "lag": 8,
+          "name": "fixed-lag-8"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 9 steps ago",
+          "kind": "lag",
+          "lag": 9,
+          "name": "fixed-lag-9"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 10 steps ago",
+          "kind": "lag",
+          "lag": 10,
+          "name": "fixed-lag-10"
+        }
+      },
+      {
+        "decision": {
+          "decision": "repair",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.24998817949148838,
+            "episode_count": 4096,
+            "lower_confidence_bound": 0.13562401488619716,
+            "pointwise_alpha_spend": 4.655476282188187e-12,
+            "prior_weight": 0.0078125,
+            "radius": 0.11436416460529122,
+            "upper_confidence_bound": 0.36435234409677963
+          },
+          "reason": "held_out_episode_gain_certified"
+        },
+        "full_verification_mean_gain": 0.25001872513892587,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 11 steps ago",
+          "kind": "lag",
+          "lag": 11,
+          "name": "fixed-lag-11"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 12 steps ago",
+          "kind": "lag",
+          "lag": 12,
+          "name": "fixed-lag-12"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 13 steps ago",
+          "kind": "lag",
+          "lag": 13,
+          "name": "fixed-lag-13"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 14 steps ago",
+          "kind": "lag",
+          "lag": 14,
+          "name": "fixed-lag-14"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 15 steps ago",
+          "kind": "lag",
+          "lag": 15,
+          "name": "fixed-lag-15"
+        }
+      },
+      {
+        "decision": {
+          "decision": "wait",
+          "estimate": {
+            "code_length_bits": 7,
+            "empirical_gain": 0.0,
+            "episode_count": 32768,
+            "lower_confidence_bound": -0.04345940991690793,
+            "pointwise_alpha_spend": 7.275735576354558e-14,
+            "prior_weight": 0.0078125,
+            "radius": 0.04345940991690793,
+            "upper_confidence_bound": 0.04345940991690793
+          },
+          "reason": "confidence_interval_intersects_decision_gap"
+        },
+        "full_verification_mean_gain": 0.0,
+        "program": {
+          "carrier_dimension": 4,
+          "code_length_bits": 7,
+          "description": "public observation exactly 16 steps ago",
+          "kind": "lag",
+          "lag": 16,
+          "name": "fixed-lag-16"
+        }
+      }
+    ],
+    "delta": 0.01,
+    "proposal": {
+      "episodes": 8192,
+      "public_sha256": "f7222fd1c327ff28707cbcd93c5f294b3f0946e42e26827726d84ff46d8c5c7d",
+      "regime": "standard"
+    },
+    "repair_tolerance": 0.1,
+    "retain_tolerance": 0.02,
+    "schema": "tsasa-tmaze-verifier-v1",
+    "selected_decision": {
+      "decision": "repair",
+      "estimate": {
+        "code_length_bits": 3,
+        "empirical_gain": 0.2499491341796127,
+        "episode_count": 2048,
+        "lower_confidence_bound": 0.1012980212946443,
+        "pointwise_alpha_spend": 2.978777757442655e-10,
+        "prior_weight": 0.125,
+        "radius": 0.1486511128849684,
+        "upper_confidence_bound": 0.3986002470645811
+      },
+      "reason": "held_out_episode_gain_certified"
+    },
+    "selected_program": {
+      "carrier_dimension": 1,
+      "code_length_bits": 3,
+      "description": "retain the first public cue bit until episode end",
+      "kind": "persistent_initial",
+      "lag": 0,
+      "name": "persistent-initial-cue"
+    },
+    "verification": {
+      "episodes": 32768,
+      "public_sha256": "c88a40ad5d1f73ec61d3906306104d8d700abe32a4418b3515f6353c5ba61c2e",
+      "regime": "standard"
+    }
+  }
+}

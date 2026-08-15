@@ -1,0 +1,49 @@
+{
+  "schema": "tsasa-sealed-evaluation-protocol-v2",
+  "date_frozen": "2026-08-14",
+  "status": "sealed-evaluation",
+  "development_result_sha256": "6a691d5832e9e012c276bc0f6c8f779cfd104cb30f057813e1339aea59b3538c",
+  "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+  "evaluation_seeds": [101, 131, 173, 211, 257],
+  "verifier_seed": 8675309,
+  "lifecycle_seed": 42424243,
+  "supersedes_protocol_file_sha256": "ecb92a47458a33e8ca38e2befef872de8f75b6e9b8412d5a7f2641e7320beb0c",
+  "amendment": "AMENDMENT_001.md",
+  "rocksample_seeds": [379, 401, 431],
+  "rocksample_budget": {
+    "total_steps": 500000,
+    "num_envs": 16,
+    "num_steps": 128,
+    "hidden_size": 128,
+    "learning_rate": 0.0025,
+    "gae_lambda": 0.7,
+    "entropy_coefficient": 0.2,
+    "action_concat": true
+  },
+  "policy_total_steps": 1000000,
+  "primary_task": "tmaze_10",
+  "primary_gates": {
+    "ts_mean_success_at_least": 0.90,
+    "ts_minus_current_success_at_least": 0.35,
+    "ts_oracle_gap_at_most": 0.10,
+    "ts_gru_gap_at_most": 0.10,
+    "ts_individual_seeds_at_or_above_0_90_at_least": 4,
+    "selected_program": "persistent-initial-cue",
+    "lifecycle_retirement_required": true,
+    "lifecycle_restoration_required": true,
+    "tamper_rejection_required": true
+  },
+  "secondary_only": [
+    "fixed-lag-11-ppo",
+    "fixed-frame-stack-12-ppo",
+    "rocksample_5_5"
+  ],
+  "forbidden_after_freeze": [
+    "candidate-family edits",
+    "threshold edits",
+    "objective edits",
+    "policy hyperparameter edits",
+    "seed replacement",
+    "evaluation-driven retry selection"
+  ]
+}

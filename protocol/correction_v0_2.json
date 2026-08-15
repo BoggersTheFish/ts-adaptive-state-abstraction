@@ -1,0 +1,24 @@
+{
+  "schema": "tsasa-confirmatory-correction-protocol-v1",
+  "date_frozen": "2026-08-14",
+  "status": "sealed-confirmatory-correction",
+  "parent_sealed_result_sha256": "c5e0c4bf3aedb8a305db293009c4aed27e67296b35313fb8044c23f75ed84865",
+  "posthoc_diagnostic": "artifacts/posthoc/tmaze-optimizer-diagnostic.json",
+  "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+  "evaluation_seeds": [503, 521, 547, 569, 601, 619, 647, 673, 701, 727, 751, 773, 809, 827, 853, 877, 907, 929, 953, 977],
+  "total_steps": 1000000,
+  "methods": {
+    "current-observation-ppo": {"learning_rate": 0.00025, "gae_lambda": 0.3},
+    "ts-certified-persistent-cue-ppo": {"learning_rate": 0.00025, "gae_lambda": 0.5},
+    "oracle-public-perfect-memory-ppo": {"learning_rate": 0.00025, "gae_lambda": 0.5},
+    "gru-ppo": {"learning_rate": 0.0025, "gae_lambda": 0.7}
+  },
+  "primary_gates": {
+    "ts_mean_success_at_least": 0.90,
+    "ts_minus_current_success_at_least": 0.35,
+    "ts_oracle_gap_at_most": 0.10,
+    "ts_gru_gap_at_most": 0.10,
+    "ts_individual_seeds_at_or_above_0_90_at_least": 17
+  },
+  "forbidden": ["seed retry", "seed replacement", "optimizer edit", "budget edit", "gate edit"]
+}

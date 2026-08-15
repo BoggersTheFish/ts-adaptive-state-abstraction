@@ -1,0 +1,3224 @@
+{
+  "parent_sealed_result_sha256": "c5e0c4bf3aedb8a305db293009c4aed27e67296b35313fb8044c23f75ed84865",
+  "policy_matrix": {
+    "methods": [
+      {
+        "aggregate": {
+          "mean_return": 1.9579799777752354,
+          "mean_success_rate": 0.5019463362237544,
+          "network_parameter_count": 5861,
+          "seed_standard_deviation_return": 0.04309072329380499,
+          "seed_standard_deviation_success": 0.010509932506864383,
+          "seeds": 20,
+          "total_wall_seconds": 143.22706069700507
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.3,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "current-observation-ppo",
+        "program": {
+          "carrier_dimension": 0,
+          "code_length_bits": 1,
+          "description": "",
+          "kind": "current",
+          "lag": 0,
+          "name": "current-observation"
+        },
+        "role": "unchanged memoryless control",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2592,
+              "mean_episode_length": 12.27199074074074,
+              "mean_return": 1.9737268511154171,
+              "return_standard_error": 0.04027087480556358,
+              "success_rate": 0.5057870370370371
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 503,
+            "wall_seconds": 7.050427060999937
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2606,
+              "mean_episode_length": 12.200306983883346,
+              "mean_return": 1.9122409815896455,
+              "return_standard_error": 0.04015839205990117,
+              "success_rate": 0.4907904834996163
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 521,
+            "wall_seconds": 6.471261406999474
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 1566,
+              "mean_episode_length": 20.243933588761173,
+              "mean_return": 2.0259259252084627,
+              "return_standard_error": 0.05178436030705371,
+              "success_rate": 0.5185185185185185
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 547,
+            "wall_seconds": 6.877657194001586
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2607,
+              "mean_episode_length": 12.20675105485232,
+              "mean_return": 1.9806674330980787,
+              "return_standard_error": 0.04015300510185029,
+              "success_rate": 0.5074798619102416
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 569,
+            "wall_seconds": 7.174530881000464
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2587,
+              "mean_episode_length": 12.293003478933127,
+              "mean_return": 1.914340934688445,
+              "return_standard_error": 0.04030638861201006,
+              "success_rate": 0.49130266718206417
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 601,
+            "wall_seconds": 8.55719398400106
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 1583,
+              "mean_episode_length": 20.003790271636134,
+              "mean_return": 2.0471257099661733,
+              "return_standard_error": 0.05148285710884247,
+              "success_rate": 0.523689197725837
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 619,
+            "wall_seconds": 7.738362083999164
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2560,
+              "mean_episode_length": 12.434375,
+              "mean_return": 1.9980468742724042,
+              "return_standard_error": 0.04051346632703606,
+              "success_rate": 0.51171875
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 647,
+            "wall_seconds": 7.337231855999562
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2563,
+              "mean_episode_length": 12.414358174014826,
+              "mean_return": 1.923605149459941,
+              "return_standard_error": 0.04049750772951976,
+              "success_rate": 0.49356223175965663
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 673,
+            "wall_seconds": 7.180356721000862
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2568,
+              "mean_episode_length": 12.406542056074766,
+              "mean_return": 1.9531931456735478,
+              "return_standard_error": 0.04046135289213133,
+              "success_rate": 0.5007788161993769
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 701,
+            "wall_seconds": 7.6145433340007
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2513,
+              "mean_episode_length": 12.66892160764027,
+              "mean_return": 1.9230799833279277,
+              "return_standard_error": 0.040898426085715145,
+              "success_rate": 0.4934341424592121
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 727,
+            "wall_seconds": 6.713156494000941
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2544,
+              "mean_episode_length": 12.50746855345912,
+              "mean_return": 1.9596698105792112,
+              "return_standard_error": 0.04065143207235755,
+              "success_rate": 0.5023584905660378
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 751,
+            "wall_seconds": 6.756398466999599
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2456,
+              "mean_episode_length": 12.958876221498372,
+              "mean_return": 1.918281758201069,
+              "return_standard_error": 0.04136910481867659,
+              "success_rate": 0.49226384364820847
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 773,
+            "wall_seconds": 6.653645840000536
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2487,
+              "mean_episode_length": 12.780860474467229,
+              "mean_return": 2.011821470930004,
+              "return_standard_error": 0.04109658437464771,
+              "success_rate": 0.5150784077201448
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 809,
+            "wall_seconds": 6.62840252100068
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2602,
+              "mean_episode_length": 12.240584166026133,
+              "mean_return": 1.9169100684204714,
+              "return_standard_error": 0.04019084164611426,
+              "success_rate": 0.49192928516525747
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 827,
+            "wall_seconds": 7.722396082001069
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2523,
+              "mean_episode_length": 12.617122473246136,
+              "mean_return": 1.9800634158334465,
+              "return_standard_error": 0.04081639220140317,
+              "success_rate": 0.5073325406262386
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 853,
+            "wall_seconds": 7.321538808000696
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2526,
+              "mean_episode_length": 12.593032462391132,
+              "mean_return": 1.9840855099561663,
+              "return_standard_error": 0.0407908851253912,
+              "success_rate": 0.5083135391923991
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 877,
+            "wall_seconds": 6.8945973820009385
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2587,
+              "mean_episode_length": 12.299574797062235,
+              "mean_return": 1.9856590638214389,
+              "return_standard_error": 0.04030638861201006,
+              "success_rate": 0.5086973328179358
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 907,
+            "wall_seconds": 6.712410181999076
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 1549,
+              "mean_episode_length": 20.463524854744996,
+              "mean_return": 1.9380890889859261,
+              "return_standard_error": 0.05210279873941676,
+              "success_rate": 0.4970948999354422
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 929,
+            "wall_seconds": 7.087914503999855
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2571,
+              "mean_episode_length": 12.38195254764683,
+              "mean_return": 1.8981719167779179,
+              "return_standard_error": 0.040424853918923934,
+              "success_rate": 0.4873590042784909
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 953,
+            "wall_seconds": 6.844813446999979
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.3,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2511,
+              "mean_episode_length": 12.655913978494624,
+              "mean_return": 1.914894463599013,
+              "return_standard_error": 0.04091224504460809,
+              "success_rate": 0.49143767423337315
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 0,
+              "code_length_bits": 1,
+              "description": "",
+              "kind": "current",
+              "lag": 0,
+              "name": "current-observation"
+            },
+            "recurrent": false,
+            "representation": "current-observation",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 977,
+            "wall_seconds": 7.8902224479988945
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 3.999922816265032,
+          "mean_success_rate": 0.9999811746987952,
+          "network_parameter_count": 5861,
+          "seed_standard_deviation_return": 0.0003451761562907091,
+          "seed_standard_deviation_success": 8.418930638175783e-05,
+          "seeds": 20,
+          "total_wall_seconds": 143.1425098269974
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.5,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "ts-certified-persistent-cue-ppo",
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 3,
+          "description": "retain the first public cue bit until episode end",
+          "kind": "persistent_initial",
+          "lag": 0,
+          "name": "persistent-initial-cue"
+        },
+        "role": "v0.2 optimizer-aligned certified state program",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000753012048193,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 503,
+            "wall_seconds": 6.883253559000877
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000753012048193,
+              "mean_return": 3.9984563253006438,
+              "return_standard_error": 0.0015436746993562182,
+              "success_rate": 0.9996234939759037
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 521,
+            "wall_seconds": 6.981312881000122
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001882530120483,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 547,
+            "wall_seconds": 6.691773814000044
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.006024096385541,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 569,
+            "wall_seconds": 7.062216690999776
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.006777108433734,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 601,
+            "wall_seconds": 7.55570592299955
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.004894578313253,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 619,
+            "wall_seconds": 7.672550940998917
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000753012048193,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 647,
+            "wall_seconds": 6.484654931999103
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 673,
+            "wall_seconds": 7.367288871999335
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001506024096386,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 701,
+            "wall_seconds": 7.624149657000089
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 727,
+            "wall_seconds": 7.042508806000114
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000376506024097,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 751,
+            "wall_seconds": 7.0670798320006725
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001882530120483,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 773,
+            "wall_seconds": 6.948200278999138
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002259036144578,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 809,
+            "wall_seconds": 8.374982952998835
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002635542168674,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 827,
+            "wall_seconds": 7.443110976999378
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001882530120483,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 853,
+            "wall_seconds": 7.5314627419993485
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.006400602409638,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 877,
+            "wall_seconds": 6.669220105999557
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000753012048193,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 907,
+            "wall_seconds": 6.636939904999963
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.007906626506024,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 929,
+            "wall_seconds": 6.787624037000569
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.004894578313253,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 953,
+            "wall_seconds": 6.711524047001149
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002259036144578,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 3,
+              "description": "retain the first public cue bit until episode end",
+              "kind": "persistent_initial",
+              "lag": 0,
+              "name": "persistent-initial-cue"
+            },
+            "recurrent": false,
+            "representation": "persistent-initial-cue",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 977,
+            "wall_seconds": 7.606948873000874
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 3.999922816265032,
+          "mean_success_rate": 0.9999811746987952,
+          "network_parameter_count": 5861,
+          "seed_standard_deviation_return": 0.0003451761562907091,
+          "seed_standard_deviation_success": 8.418930638175783e-05,
+          "seeds": 20,
+          "total_wall_seconds": 145.80864554299842
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.5,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.00025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "oracle-public-perfect-memory-ppo",
+        "program": {
+          "carrier_dimension": 1,
+          "code_length_bits": 8,
+          "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+          "kind": "oracle",
+          "lag": 0,
+          "name": "oracle-public-perfect-memory"
+        },
+        "role": "unchanged public perfect-memory control",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 503,
+            "wall_seconds": 6.994859238000572
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002259036144578,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 521,
+            "wall_seconds": 6.888959832000182
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.003388554216867,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 547,
+            "wall_seconds": 7.161418767998839
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.004894578313253,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 569,
+            "wall_seconds": 7.6905186339990905
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002635542168674,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 601,
+            "wall_seconds": 7.473994285001027
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001882530120483,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 619,
+            "wall_seconds": 7.0976549579991115
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 647,
+            "wall_seconds": 6.807856056000674
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001882530120483,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 673,
+            "wall_seconds": 6.754122158999962
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001506024096386,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 701,
+            "wall_seconds": 6.750472022000395
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000753012048193,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 727,
+            "wall_seconds": 6.631558039000083
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.001506024096386,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 751,
+            "wall_seconds": 7.26844286800042
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00301204819277,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 773,
+            "wall_seconds": 7.043821617999129
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.002259036144578,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 809,
+            "wall_seconds": 8.485231081000165
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.006024096385541,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 827,
+            "wall_seconds": 9.124294758999895
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.006777108433734,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 853,
+            "wall_seconds": 8.562761669998508
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 877,
+            "wall_seconds": 7.155197301000953
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 907,
+            "wall_seconds": 6.947976937999556
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00112951807229,
+              "mean_return": 3.9984563253006438,
+              "return_standard_error": 0.0015436746993562182,
+              "success_rate": 0.9996234939759037
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 929,
+            "wall_seconds": 7.117426316999627
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00414156626506,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 953,
+            "wall_seconds": 6.705413503999807
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.5,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.00025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.00301204819277,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 5861,
+            "program": {
+              "carrier_dimension": 1,
+              "code_length_bits": 8,
+              "description": "POBAX public perfect-memory control; unavailable to the TS learner",
+              "kind": "oracle",
+              "lag": 0,
+              "name": "oracle-public-perfect-memory"
+            },
+            "recurrent": false,
+            "representation": "oracle-public-perfect-memory",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 977,
+            "wall_seconds": 7.1466654960004234
+          }
+        ]
+      },
+      {
+        "aggregate": {
+          "mean_return": 3.6530555555555555,
+          "mean_success_rate": 0.9132638888888889,
+          "network_parameter_count": 8837,
+          "seed_standard_deviation_return": 0.9735295721293044,
+          "seed_standard_deviation_success": 0.2433823930323261,
+          "seeds": 20,
+          "total_wall_seconds": 314.13417590099925
+        },
+        "budget": {
+          "action_concat": true,
+          "entropy_coefficient": 0.01,
+          "gae_lambda": 0.7,
+          "gamma": 0.99,
+          "hidden_size": 32,
+          "learning_rate": 0.0025,
+          "num_envs": 32,
+          "num_minibatches": 4,
+          "num_steps": 64,
+          "total_steps": 1000000,
+          "update_epochs": 4,
+          "value_coefficient": 0.5
+        },
+        "method": "gru-ppo",
+        "program": null,
+        "role": "unchanged recurrent control",
+        "runs": [
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 503,
+            "wall_seconds": 15.484019935000106
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 521,
+            "wall_seconds": 15.648046637999869
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 547,
+            "wall_seconds": 15.127103340999383
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2432,
+              "mean_episode_length": 13.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 569,
+            "wall_seconds": 14.731166352999935
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 601,
+            "wall_seconds": 14.789174192001155
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 48,
+              "mean_episode_length": 321.7916666666667,
+              "mean_return": 2.75,
+              "return_standard_error": 0.27044093231672683,
+              "success_rate": 0.6875
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 619,
+            "wall_seconds": 15.566623708000407
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 647,
+            "wall_seconds": 21.35234199899969
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 673,
+            "wall_seconds": 15.231059198000366
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000376506024097,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 701,
+            "wall_seconds": 14.961087923000377
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 32,
+              "mean_episode_length": 1000.0,
+              "mean_return": 0.0,
+              "return_standard_error": 0.0,
+              "success_rate": 0.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 727,
+            "wall_seconds": 15.507422097000017
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000376506024097,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 751,
+            "wall_seconds": 15.761337421999997
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000753012048193,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 773,
+            "wall_seconds": 16.34177273000023
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 809,
+            "wall_seconds": 15.21172855199984
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 827,
+            "wall_seconds": 15.802129843999865
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 853,
+            "wall_seconds": 15.215951032998419
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.000376506024097,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 877,
+            "wall_seconds": 15.450916136998785
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2360,
+              "mean_episode_length": 13.480508474576272,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 907,
+            "wall_seconds": 15.680532109001433
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2656,
+              "mean_episode_length": 12.0,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 929,
+            "wall_seconds": 15.43603133400029
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 2541,
+              "mean_episode_length": 12.521054702872885,
+              "mean_return": 4.0,
+              "return_standard_error": 0.0,
+              "success_rate": 1.0
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 953,
+            "wall_seconds": 15.34779081799934
+          },
+          {
+            "budget": {
+              "action_concat": true,
+              "entropy_coefficient": 0.01,
+              "gae_lambda": 0.7,
+              "gamma": 0.99,
+              "hidden_size": 32,
+              "learning_rate": 0.0025,
+              "num_envs": 32,
+              "num_minibatches": 4,
+              "num_steps": 64,
+              "total_steps": 1000000,
+              "update_epochs": 4,
+              "value_coefficient": 0.5
+            },
+            "env": "tmaze_10",
+            "evaluation": {
+              "episodes": 45,
+              "mean_episode_length": 430.2888888888889,
+              "mean_return": 2.311111111111111,
+              "return_standard_error": 0.2978410908118322,
+              "success_rate": 0.5777777777777777
+            },
+            "network_parameter_count": 8837,
+            "program": null,
+            "recurrent": true,
+            "representation": "gru-native-history",
+            "schema": "tsasa-ppo-run-v1",
+            "seed": 977,
+            "wall_seconds": 15.487940537999748
+          }
+        ]
+      }
+    ],
+    "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+    "pobax_task": "tmaze_10",
+    "result_sha256": "3db4f30642361804a3657c7cf37226dbe983196c6f1b558e2be3d6c2c11b9c92",
+    "schema": "tsasa-tmaze-correction-matrix-v1",
+    "scientific_sha256": "91268e5b847845d7698a182a9e9067afaa08d941387cb5d77cbb8ddf66e2c27d",
+    "seeds": [
+      503,
+      521,
+      547,
+      569,
+      601,
+      619,
+      647,
+      673,
+      701,
+      727,
+      751,
+      773,
+      809,
+      827,
+      853,
+      877,
+      907,
+      929,
+      953,
+      977
+    ],
+    "status": "sealed-confirmatory-correction"
+  },
+  "primary_gates": {
+    "checks": {
+      "individual_ts_seeds": {
+        "passed": true,
+        "threshold": 17,
+        "value": 20
+      },
+      "ts_gru_gap": {
+        "passed": true,
+        "threshold": 0.1,
+        "value": -0.08671728580990634
+      },
+      "ts_mean_success": {
+        "passed": true,
+        "threshold": 0.9,
+        "value": 0.9999811746987952
+      },
+      "ts_minus_current": {
+        "passed": true,
+        "threshold": 0.35,
+        "value": 0.4980348384750408
+      },
+      "ts_oracle_gap": {
+        "passed": true,
+        "threshold": 0.1,
+        "value": 0.0
+      }
+    },
+    "passed": true,
+    "schema": "tsasa-correction-gates-v1"
+  },
+  "protocol": {
+    "date_frozen": "2026-08-14",
+    "evaluation_seeds": [
+      503,
+      521,
+      547,
+      569,
+      601,
+      619,
+      647,
+      673,
+      701,
+      727,
+      751,
+      773,
+      809,
+      827,
+      853,
+      877,
+      907,
+      929,
+      953,
+      977
+    ],
+    "forbidden": [
+      "seed retry",
+      "seed replacement",
+      "optimizer edit",
+      "budget edit",
+      "gate edit"
+    ],
+    "methods": {
+      "current-observation-ppo": {
+        "gae_lambda": 0.3,
+        "learning_rate": 0.00025
+      },
+      "gru-ppo": {
+        "gae_lambda": 0.7,
+        "learning_rate": 0.0025
+      },
+      "oracle-public-perfect-memory-ppo": {
+        "gae_lambda": 0.5,
+        "learning_rate": 0.00025
+      },
+      "ts-certified-persistent-cue-ppo": {
+        "gae_lambda": 0.5,
+        "learning_rate": 0.00025
+      }
+    },
+    "parent_sealed_result_sha256": "c5e0c4bf3aedb8a305db293009c4aed27e67296b35313fb8044c23f75ed84865",
+    "pobax_commit": "a5e1d62d14e4efe783885b9d4f19cffa2a568eec",
+    "posthoc_diagnostic": "artifacts/posthoc/tmaze-optimizer-diagnostic.json",
+    "primary_gates": {
+      "ts_gru_gap_at_most": 0.1,
+      "ts_individual_seeds_at_or_above_0_90_at_least": 17,
+      "ts_mean_success_at_least": 0.9,
+      "ts_minus_current_success_at_least": 0.35,
+      "ts_oracle_gap_at_most": 0.1
+    },
+    "schema": "tsasa-confirmatory-correction-protocol-v1",
+    "status": "sealed-confirmatory-correction",
+    "total_steps": 1000000
+  },
+  "protocol_file_sha256": "84c17054dd9712834df5c69de06bf3ee35ad4889f60477cc11ac2818d7492898",
+  "receipt_chain": {
+    "count": 4,
+    "head": "38fac157200a4f900f9cc34ccb8e5145b1d40aeb47ad5dc92df4ac287deff26e",
+    "receipts": [
+      {
+        "hash": "886c3f14d8e9c8e01200c9e4cb0dd1a66bb04d38a246b91450626079acbd242e",
+        "kind": "failed-parent-bound",
+        "payload": {
+          "parent_sealed_result_sha256": "c5e0c4bf3aedb8a305db293009c4aed27e67296b35313fb8044c23f75ed84865",
+          "parent_status": "primary-gates-failed"
+        },
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 0
+      },
+      {
+        "hash": "e5310f5b3921b7ee60beb69534ffe0bba9f293871a76e16993da1bb789f8417b",
+        "kind": "correction-protocol-frozen",
+        "payload": {
+          "protocol_file_sha256": "84c17054dd9712834df5c69de06bf3ee35ad4889f60477cc11ac2818d7492898"
+        },
+        "previous_hash": "886c3f14d8e9c8e01200c9e4cb0dd1a66bb04d38a246b91450626079acbd242e",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 1
+      },
+      {
+        "hash": "5e0b48bf79b650a7c48fc91fc9b5ccb122423b20840eb375781550eb55afd42f",
+        "kind": "correction-policy-evaluation",
+        "payload": {
+          "matrix_result_sha256": "3db4f30642361804a3657c7cf37226dbe983196c6f1b558e2be3d6c2c11b9c92",
+          "matrix_scientific_sha256": "91268e5b847845d7698a182a9e9067afaa08d941387cb5d77cbb8ddf66e2c27d"
+        },
+        "previous_hash": "e5310f5b3921b7ee60beb69534ffe0bba9f293871a76e16993da1bb789f8417b",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 2
+      },
+      {
+        "hash": "38fac157200a4f900f9cc34ccb8e5145b1d40aeb47ad5dc92df4ac287deff26e",
+        "kind": "correction-gates",
+        "payload": {
+          "evidence_sha256": "8ad640b02586d38da8050197d7c6c7c1c4d3835d9f923bdd57fd9e41282a68d2",
+          "passed": true
+        },
+        "previous_hash": "5e0b48bf79b650a7c48fc91fc9b5ccb122423b20840eb375781550eb55afd42f",
+        "schema": "tsasa-quotient-receipt-v1",
+        "sequence": 3
+      }
+    ],
+    "schema": "tsasa-quotient-receipt-chain-v1",
+    "verified": true
+  },
+  "result_sha256": "5874d873c562a0c051efb02c48e8189bfc577a7f009c38f1bd1612a20daed517",
+  "schema": "tsasa-confirmatory-correction-result-v1"
+}
