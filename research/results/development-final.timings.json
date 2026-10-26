@@ -1,0 +1,92 @@
+[
+  {
+    "seed": 20011,
+    "scenario": "initial",
+    "wall_seconds": 0.2351737960000264
+  },
+  {
+    "seed": 20011,
+    "scenario": "last",
+    "wall_seconds": 0.2467023799999879
+  },
+  {
+    "seed": 20011,
+    "scenario": "parity",
+    "wall_seconds": 0.3668015000000082
+  },
+  {
+    "seed": 20011,
+    "scenario": "xor",
+    "wall_seconds": 0.42604825099999744
+  },
+  {
+    "seed": 20011,
+    "scenario": "noisy",
+    "wall_seconds": 0.3175295479999818
+  },
+  {
+    "seed": 20011,
+    "scenario": "null",
+    "wall_seconds": 0.35111513100002867
+  },
+  {
+    "seed": 20011,
+    "scenario": "misleading",
+    "wall_seconds": 0.3297677679999538
+  },
+  {
+    "seed": 20011,
+    "scenario": "scarce",
+    "wall_seconds": 0.2606353570000124
+  },
+  {
+    "seed": 20011,
+    "scenario": "count2",
+    "wall_seconds": 0.28389342599996326
+  },
+  {
+    "seed": 20012,
+    "scenario": "initial",
+    "wall_seconds": 0.24955784399998038
+  },
+  {
+    "seed": 20012,
+    "scenario": "last",
+    "wall_seconds": 0.27345487200000207
+  },
+  {
+    "seed": 20012,
+    "scenario": "parity",
+    "wall_seconds": 0.24668854000003648
+  },
+  {
+    "seed": 20012,
+    "scenario": "xor",
+    "wall_seconds": 0.2536026689999744
+  },
+  {
+    "seed": 20012,
+    "scenario": "noisy",
+    "wall_seconds": 0.24918922099999463
+  },
+  {
+    "seed": 20012,
+    "scenario": "null",
+    "wall_seconds": 0.24840717999995832
+  },
+  {
+    "seed": 20012,
+    "scenario": "misleading",
+    "wall_seconds": 0.23605540400001246
+  },
+  {
+    "seed": 20012,
+    "scenario": "scarce",
+    "wall_seconds": 0.20939464100001715
+  },
+  {
+    "seed": 20012,
+    "scenario": "count2",
+    "wall_seconds": 0.27591674200004945
+  }
+]

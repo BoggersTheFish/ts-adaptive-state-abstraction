@@ -43,17 +43,17 @@ no publication; no neural architecture; bounded fixed compute.
 Review focus: zero-event histories, misleading features, insufficient evidence,
 noise destroying identifiability, and tampered evidence/configurations.
 
-- [ ] Task 1: audit original source and integrity; reproduce all 8 baseline tests,
+- [x] Task 1: audit original source and integrity; reproduce all 8 baseline tests,
   deterministic core, and attempt the 80-run PPO correction. Record exact exits.
-- [ ] Task 2: test-first `research/construction.py`: `Program`, `grammar`,
+- [x] Task 2: test-first `research/construction.py`: `Program`, `grammar`,
   `encode`, `sample`, `fit`, `evaluate`, `run_trial`; test streaming semantics,
   prefix mass, information boundary, independent seeds, null and small budgets.
-- [ ] Task 3: `research/run.py`: development execution, then freeze JSON protocol
+- [x] Task 3: `research/run.py`: development execution, then freeze JSON protocol
   plus SHA-256 and commit before confirmatory runs. Save rows, seed-level metrics,
   shortlist receipts, confidence estimates, sample costs and manifest.
-- [ ] Task 4: aggregate paired effects with seed-level uncertainty and exact
+- [x] Task 4: aggregate paired effects with seed-level uncertainty and exact
   sign tests, render figures/tables; independently verify hashes and tamper tests.
-- [ ] Task 5: audit, novelty, results, readiness, reproduction README, manuscript
+- [x] Task 5: audit, novelty, results, readiness, reproduction README, manuscript
   source/PDF and proposed Zenodo metadata. Review and commit research branch.
 
 ## Compute and stopping
@@ -71,3 +71,11 @@ Ruling: all new files live under research/ — keeps inherited release inventory
 valid and original manuscript, protocol, results and hashes untouched.
 Ruling: no additional design approval round — explicit autonomous execution
 instruction supplies authorization. No subagents for implementation.
+
+Completion: 8 inherited tests, 16 extension tests, 4 original deterministic core
+replays, full 80-job PPO scientific replay, full 180-trial construction replay,
+original/research inventory checks, semantic tamper tests and manuscript PDF
+build completed. Primary gates passed; noisy prediction-based selection failed
+to certify, while separate control authority succeeded. All findings retained.
+Independent code review addressed; no inherited file was modified. External
+Zenodo/citation verification and author/scientific review remain blockers.

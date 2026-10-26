@@ -1,0 +1,250 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\E}{\mathbb{E}}
+\title{From Certified Selection to Bounded State-Program Construction\\in Controlled Memory Tasks}
+\author{TSASA research artifact\\Prepared for author review; AI-assisted implementation and analysis}
+\date{Research draft v0.3 --- 26 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We audit TS Adaptive State Abstraction (TSASA) v0.2 and extend its named
+history-program family to bounded enumeration of 300 interpretable memory
+programs. Proposal episodes fit and rank programs; independent regenerated
+episodes separately certify predictive and terminal-control gains. A further
+held-out stream evaluates selected policies. A frozen 20-seed, nine-scenario
+experiment finds that generated parity and two-register composed programs attain
+100\% terminal success, versus approximately 50\% for a declared initial-vector
+and lag family. Both preregistered direction tests pass. A noisy fixture reveals
+an informative negative result: prediction-based authority abstains on every
+seed, while separately certified control selection attains 80.12\% success.
+The inherited failed sealed experiment remains a failure. We report code,
+protocol, seed-level outputs and provenance without claiming unrestricted program
+induction, general POMDP control, or a new concentration theorem.
+\end{abstract}
+
+\section{Question and scope}
+Can proposal-only bounded program construction produce useful compact memory
+beyond initial-cue and fixed-lag representations without invalidating a held-out
+sequential verifier? A second question is whether prediction-based certification
+can abstain despite certifiable control benefit. These are distinct: construction
+produces a candidate, whereas fresh evidence authorizes installation.
+
+We preserve the complete original release, including its protocols, results,
+receipt chains, manuscript and release inventory. All new files are under
+\texttt{research/}. The new tasks are deliberately controlled memory fixtures,
+not additional external benchmark successes. Their terminal decision structure
+isolates representation expressivity and verifier behavior from policy optimizer
+instability. This choice enables inexpensive, independently runnable experiments
+but materially narrows any empirical claim.
+
+\section{Inherited artifact and independent audit}
+The original artifact contains Simple Chain, full-action T-Maze PPO, RockSample,
+and a repair/retire/restore fixture. Its failed five-seed sealed experiment
+achieved 79.786\% TS success, below the frozen gate. A separately frozen
+20-seed optimizer correction reports 99.998\% TS success. Those outcomes must
+remain separate.
+
+We installed the complete pinned dependency lock, materialized bundled POBAX
+commit \texttt{a5e1d62}, verified all 62 release files, ran the eight inherited
+tests and tamper tests, and matched four deterministic core replay hashes.
+We independently recomputed original policy aggregates and numeric gates from
+seed-level records. All 80 correction PPO jobs also completed, reproducing the original scientific
+hash exactly. The accompanying results ledger and training log distinguish
+stored-hash checks from full retraining. Python is 3.12.14 rather than the original 3.12.13; JAX/JAXLIB are
+0.11.0 and NumPy is 2.5.2.
+
+The audit identified a semantic weakness: inherited verification trusts a
+recorded gate boolean after checking hash/chain integrity. An in-memory failed
+parent with a flipped pass flag and recomputed outer digest is accepted. This
+does not imply corruption of the original evidence: independent numeric
+recomputation confirms its failure. Our separate auditor checks summaries,
+inventories, budgets, receipt links and, with full replay, all trial outputs.
+Hashes detect corruption relative to trusted expected digests; they do not
+authenticate authorship or prove preregistration chronology.
+
+\section{Programs, heads and discovery}
+Each public episode is a 24-by-3 signed observation history, ending in a common
+zero decision observation. Programs have no access to a latent simulator state.
+Eight atomic operations applied to three features give 24 atoms: initial value,
+last nonzero value, parity of positive events, a bounded count indicating at
+least two positive events, and binary lags 1, 2, 4 and 11. Pairwise XOR of distinct
+atoms adds 276 composite programs. The bounded counter needs two logical bits;
+initial, last and parity need one; XOR uses at most the sum of operand registers.
+Lag and vector storage costs are accounted separately from program code length.
+The interpreter evaluates complete public histories for auditability; an optimized
+online streaming wrapper and its actual resident-memory cost are not measured.
+
+For every program, proposal episodes fit a tabular Bernoulli reward head using
+pseudocount 0.5 per outcome. A deterministic policy chooses the action with
+highest fitted success probability, breaking ties toward action zero. Only
+proposal Brier loss ranks the grammar; the five best candidates are frozen,
+with price, register count and lexical tie-breaks. Unseen cells default to 0.5.
+Seventeen adapted declared-family controls comprise initial full vector and
+full-vector lags 1 through 16. They share the same proposal samples, fitting
+rule, verification episodes and final evaluation stream. A current-observation
+head is the common comparator and fallback. This is an adapted representation
+baseline, not a new comparison with original PPO or a complete literature suite.
+
+\section{Conditional certification contract}
+Condition on proposal data $D$. The entire finite grammar and prefix lengths
+are declared before $D$. Each program $h$ receives at most one frozen head and
+policy from $D$, and the shortlist is fixed before independent verification.
+For each candidate, two probes measure paired Brier-loss gain and paired
+terminal-success gain against the frozen comparator. Both scores lie in
+$[-1,1]$. Assign 8 code bits to each atom and declared control, and 17 to each
+composition. The Kraft mass is
+\[
+41/256+276/131072 < 1.
+\]
+These are assignable prefix lengths, not measurements of Python source length.
+
+There are $R=180$ seed/scenario runs. Set $\delta_r=.01/R$ and
+\[
+\alpha(h,c,n)=\frac{\delta_r 2^{-L(h)}}{2n(n+1)},\qquad
+r_n=2\sqrt{\frac{\log(2/\alpha(h,c,n))}{2n}}.
+\]
+The implemented radius is capped at the full score width. The original gate
+returns repair when the lower confidence bound exceeds .05, retain when the
+upper bound is at most .02, and wait otherwise. At least 512 episodes are needed.
+Among certified programs in each family and probe, choose minimum code length,
+then register cost, then name. Prediction-based and control-based choices are
+reported separately; no theorem equates them.
+
+\paragraph{Conditional corollary.}
+Given $D$, independence of regenerated episodes and bounded scores permit the
+original conditional Hoeffding argument. Union over both probes, all programs
+and all $n$ uses Kraft's inequality and $\sum_n1/[n(n+1)]=1$. Integrating the
+conditional bound over $D$, then unioning over $R$ runs, yields an experiment-wide
+false-certification bound of .01 under the specified assumptions. Data-dependent
+shortlisting does not require reducing code prices because allocation covers
+the entire grammar. This elementary corollary is not a new concentration result.
+Refitting on verification, reusing evaluation for discovery, adding unallocated
+probes, or repeatedly restarting experiments would invalidate this accounting.
+
+\paragraph{Control-specific assumption.}
+Each episode fixes a binary goal before the terminal action, including any noise.
+Reward is $1[a=\text{goal}]$. Thus the alternate action's reward is exactly the
+complement of observed reward, allowing both frozen policies to be evaluated on
+the same regenerated episode. This is simulator-specific paired replay, not a
+generic off-policy estimator or a multi-step policy-value guarantee. Retain
+rules out material gain for a particular frozen head or policy under the tested
+law, not all possible uses of its representation or all future regimes.
+
+\section{Frozen experiment}
+Development used seeds 20001, 20002, 20011 and 20012. Before any confirmatory
+execution, protocol and implementation hashes were committed as
+\texttt{47eaa18}; the protocol digest is
+\texttt{2b4c209d...a2f686}.
+Confirmation uses seeds 30001--30020 and nine scenarios, all run once without
+seed replacement. Every run uses 2,048 proposal and 8,192 final-evaluation
+episodes. Verification uses 32,768 episodes, except scarce-evidence runs with 64.
+Data streams use distinct SeedSequence keys for phase, scenario and seed.
+
+Scenarios are initial cue; last event; positive-event parity; XOR of last event
+on one feature and parity on another; parity with 20\% goal flips; independent
+null goals; a misleading feature correlated with the goal only on proposal
+episodes; scarce parity evidence; and a bounded event-count task. Irrelevant
+features are present. The tasks intentionally lie in the grammar's expressive
+scope. This establishes neither task-distribution independence nor generalization
+to unknown memory mechanisms. The misleading-feature condition shifts a feature
+correlation, not a fully online adaptive environment.
+
+The two primary tests concern parity and XOR. Each requires observed mean
+constructed-minus-declared terminal success of at least .20 and a one-sided
+paired sign-test $p\leq .025$, Bonferroni-adjusted for two tests. The sign test
+assesses positive seed direction, not a population mean margin of .20. Seed-level
+$t$ intervals are descriptive and secondary outcomes are not promoted to
+confirmatory claims. Checkpoints are fixed at 512, 1024, 2048, 4096, 8192, 16384
+and the maximum budget. Physical generation still consumes the full verification
+budget even when a prefix suffices for a certificate.
+
+\section{Results}
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Scenario & Constructed/P & Declared/P & Constructed/C & Declared/C\\
+\midrule
+\input{research/paper/results-table.tex}
+\end{tabular}
+\caption{Mean terminal success over 20 seeds. P and C denote separately
+certified prediction and control probes. No certificate means fallback to the
+frozen current-observation policy.}
+\end{table}
+
+Both primary frozen gates pass. Parity's paired improvement is .499683
+(seed SD .005576; descriptive 95\% interval [.497073,.502292]); XOR's is .501660
+(SD .005199; [.499227,.504093]). Every paired difference is positive in both
+tasks, giving one-sided sign $p=2^{-20}=9.5367\times10^{-7}$ each. These support
+positive improvement on the declared fixtures and seed panel, not a proven
+population margin or general POMDP advantage.
+
+Initial-cue performance ties the adapted baseline. Last-event and count tasks
+improve, showing that the result is not exclusively an XOR fixture. On the
+noisy task, prediction-based certification fails on all 20 seeds and falls back
+to 49.89\% success, while the separately certified control probe reaches
+80.12\%. This is a secondary but substantive negative result for predictive
+authority at the declared conservative budget. Null and scarce conditions
+produce no constructed repairs under either probe. Null abstention cannot
+justify retirement of existing memory. Misleading proposal correlations do not
+force installation of an uncertified shortcut on these seeds, but shortlist
+search can still lose valid candidates in other distributions.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{research/results/construction-results.pdf}
+\caption{Mean terminal success with descriptive seed-level intervals (left),
+and all seed differences for selected scenarios (right).}
+\end{figure}
+
+\section{Prior work, novelty and limitations}
+Predictive representations of state \cite{psr} and finite-state controller search
+\cite{hansen} long predate this work. Program induction systems such as DreamCoder
+\cite{dreamcoder} are vastly more general than this bounded enumerator.
+Statistical abstraction selection \cite{jiang} is especially close prior work;
+this artifact contributes an explicit conditional evidence boundary and executable
+construction fixture, not the invention of abstraction selection. POBAX
+\cite{pobax} supplies the inherited external benchmark bridge, not validation
+of the new grammar on an external control suite.
+
+All candidates remain members of a finite investigator-declared family. XOR
+composition is new relative to the original artifact but enumerating it is not
+a foundational induction algorithm. Atom/XOR rows in the joint shortlist are
+descriptive comparisons, not an intervention removing composition. There is no
+new GRU, belief-filter or neural-state benchmark. No new online repair,
+retirement, restoration delay or continuing-trajectory guarantee is implemented;
+the original lifecycle is reproduced separately. Code prices are experiment
+specific. Fitted terminal policy comparisons cannot resolve multi-step
+prediction/control mismatch in RockSample. Full machine-runtime register cost,
+search scaling, tighter sequential bounds and broader held-out tasks remain open.
+
+The referenced Zenodo record and remote bibliographic metadata were inaccessible
+under current network policy, so byte identity with that publication and an
+exhaustive novelty search remain unverified. Local freeze commits and receipts
+are inspectable chronology, not authenticated external preregistration.
+
+\section{Reproduction and release status}
+\texttt{research/README.md} contains exact commands. Machine-readable trial data,
+frozen heads, seed streams, protocol/implementation hashes, receipt cross-links,
+unit tests, tamper tests and replay tooling accompany the manuscript.
+\texttt{python -m research.verify --replay} regenerates every trial and checks
+exact hashes; \texttt{--manifest} checks the separate research inventory.
+The inherited release inventory remains valid. All outputs distinguish inherited
+from new findings. This is a research release candidate for author and scientific
+review. No Zenodo deposit, final release, merge or publication is authorized here.
+
+\begin{thebibliography}{9}
+\bibitem{psr} M. L. Littman, R. S. Sutton, and S. Singh.
+Predictive representations of state. NeurIPS, 2001.
+\bibitem{hansen} E. A. Hansen. Solving POMDPs by searching in policy space.
+AAAI, 1998.
+\bibitem{dreamcoder} K. Ellis et al. DreamCoder: Bootstrapping inductive program
+synthesis with wake-sleep library learning. PLDI, 2021.
+\bibitem{jiang} N. Jiang, A. Kulesza, and S. Singh. Abstraction selection in
+model-based reinforcement learning. ICML, 2015.
+\bibitem{pobax} R. Y. Tao et al. Benchmarking partial observability in reinforcement
+learning with a suite of memory-improvable domains. arXiv:2508.00046, 2025.
+\end{thebibliography}
+\end{document}

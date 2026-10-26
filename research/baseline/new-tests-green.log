@@ -1,0 +1,12 @@
+test_discovery_never_consumes_verification_data (test_construction.ConstructionTests.test_discovery_never_consumes_verification_data) ... ok
+test_frozen_head_handles_unseen_cells (test_construction.ConstructionTests.test_frozen_head_handles_unseen_cells) ... ok
+test_grammar_is_bounded_and_prefix_affordable (test_construction.ConstructionTests.test_grammar_is_bounded_and_prefix_affordable) ... ok
+test_null_never_repaired_on_deterministic_smoke_seed (test_construction.ConstructionTests.test_null_never_repaired_on_deterministic_smoke_seed) ... ok
+test_real_history_semantics_and_composition (test_construction.ConstructionTests.test_real_history_semantics_and_composition) ... ok
+test_sample_streams_are_reproducible_and_distinct (test_construction.ConstructionTests.test_sample_streams_are_reproducible_and_distinct) ... ok
+test_small_budget_abstains_and_evidence_detects_tampering (test_construction.ConstructionTests.test_small_budget_abstains_and_evidence_detects_tampering) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.748s
+
+OK

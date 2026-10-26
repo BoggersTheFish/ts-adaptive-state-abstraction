@@ -1,0 +1,88 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+simple_chain: bf147efdc89dfaf11fbc92467ae3c5e63d65489c7050d4bfeb3b9bbd00c9c151
+tmaze_verifier: ad55630252b3bb5891111ef5a15fba3b051de8adcb410ce2a0dc68010754174f
+switching_lifecycle: 04567bfaf26e7272a33f62cdbd81ecee36cbdadeabcc0f75210110d8c67eaf4e
+rocksample_verifier: 78ed77ff6a358ea31636691eb2dc987020ee992e0b3cc8787f7cc98138085414
+[sealed-correction] current-observation-ppo seed=503
+[sealed-correction] current-observation-ppo seed=521
+[sealed-correction] current-observation-ppo seed=547
+[sealed-correction] current-observation-ppo seed=569
+[sealed-correction] current-observation-ppo seed=601
+[sealed-correction] current-observation-ppo seed=619
+[sealed-correction] current-observation-ppo seed=647
+[sealed-correction] current-observation-ppo seed=673
+[sealed-correction] current-observation-ppo seed=701
+[sealed-correction] current-observation-ppo seed=727
+[sealed-correction] current-observation-ppo seed=751
+[sealed-correction] current-observation-ppo seed=773
+[sealed-correction] current-observation-ppo seed=809
+[sealed-correction] current-observation-ppo seed=827
+[sealed-correction] current-observation-ppo seed=853
+[sealed-correction] current-observation-ppo seed=877
+[sealed-correction] current-observation-ppo seed=907
+[sealed-correction] current-observation-ppo seed=929
+[sealed-correction] current-observation-ppo seed=953
+[sealed-correction] current-observation-ppo seed=977
+[sealed-correction] ts-certified-persistent-cue-ppo seed=503
+[sealed-correction] ts-certified-persistent-cue-ppo seed=521
+[sealed-correction] ts-certified-persistent-cue-ppo seed=547
+[sealed-correction] ts-certified-persistent-cue-ppo seed=569
+[sealed-correction] ts-certified-persistent-cue-ppo seed=601
+[sealed-correction] ts-certified-persistent-cue-ppo seed=619
+[sealed-correction] ts-certified-persistent-cue-ppo seed=647
+[sealed-correction] ts-certified-persistent-cue-ppo seed=673
+[sealed-correction] ts-certified-persistent-cue-ppo seed=701
+[sealed-correction] ts-certified-persistent-cue-ppo seed=727
+[sealed-correction] ts-certified-persistent-cue-ppo seed=751
+[sealed-correction] ts-certified-persistent-cue-ppo seed=773
+[sealed-correction] ts-certified-persistent-cue-ppo seed=809
+[sealed-correction] ts-certified-persistent-cue-ppo seed=827
+[sealed-correction] ts-certified-persistent-cue-ppo seed=853
+[sealed-correction] ts-certified-persistent-cue-ppo seed=877
+[sealed-correction] ts-certified-persistent-cue-ppo seed=907
+[sealed-correction] ts-certified-persistent-cue-ppo seed=929
+[sealed-correction] ts-certified-persistent-cue-ppo seed=953
+[sealed-correction] ts-certified-persistent-cue-ppo seed=977
+[sealed-correction] oracle-public-perfect-memory-ppo seed=503
+[sealed-correction] oracle-public-perfect-memory-ppo seed=521
+[sealed-correction] oracle-public-perfect-memory-ppo seed=547
+[sealed-correction] oracle-public-perfect-memory-ppo seed=569
+[sealed-correction] oracle-public-perfect-memory-ppo seed=601
+[sealed-correction] oracle-public-perfect-memory-ppo seed=619
+[sealed-correction] oracle-public-perfect-memory-ppo seed=647
+[sealed-correction] oracle-public-perfect-memory-ppo seed=673
+[sealed-correction] oracle-public-perfect-memory-ppo seed=701
+[sealed-correction] oracle-public-perfect-memory-ppo seed=727
+[sealed-correction] oracle-public-perfect-memory-ppo seed=751
+[sealed-correction] oracle-public-perfect-memory-ppo seed=773
+[sealed-correction] oracle-public-perfect-memory-ppo seed=809
+[sealed-correction] oracle-public-perfect-memory-ppo seed=827
+[sealed-correction] oracle-public-perfect-memory-ppo seed=853
+[sealed-correction] oracle-public-perfect-memory-ppo seed=877
+[sealed-correction] oracle-public-perfect-memory-ppo seed=907
+[sealed-correction] oracle-public-perfect-memory-ppo seed=929
+[sealed-correction] oracle-public-perfect-memory-ppo seed=953
+[sealed-correction] oracle-public-perfect-memory-ppo seed=977
+[sealed-correction] gru-ppo seed=503
+[sealed-correction] gru-ppo seed=521
+[sealed-correction] gru-ppo seed=547
+[sealed-correction] gru-ppo seed=569
+[sealed-correction] gru-ppo seed=601
+[sealed-correction] gru-ppo seed=619
+[sealed-correction] gru-ppo seed=647
+[sealed-correction] gru-ppo seed=673
+[sealed-correction] gru-ppo seed=701
+[sealed-correction] gru-ppo seed=727
+[sealed-correction] gru-ppo seed=751
+[sealed-correction] gru-ppo seed=773
+[sealed-correction] gru-ppo seed=809
+[sealed-correction] gru-ppo seed=827
+[sealed-correction] gru-ppo seed=853
+[sealed-correction] gru-ppo seed=877
+[sealed-correction] gru-ppo seed=907
+[sealed-correction] gru-ppo seed=929
+[sealed-correction] gru-ppo seed=953
+[sealed-correction] gru-ppo seed=977
+full_correction_scientific: 91268e5b847845d7698a182a9e9067afaa08d941387cb5d77cbb8ddf66e2c27d
+reproduction: PASS

@@ -1,0 +1,12 @@
+{
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "title": "From Certified Selection to Bounded State-Program Construction in Controlled Memory Tasks",
+  "creators": [{"name": "Michalek, Ben"}],
+  "description": "Research candidate for author review. Preserves TSASA v0.2 and adds bounded grammar construction with independently certified prediction and terminal-control probes. Includes a 20-seed nine-scenario controlled-fixture experiment, negative noisy-prediction result, audit, code, tests, reproducible evidence, manuscript and limitations. No general POMDP or unrestricted program-induction claim. AI-assisted implementation and analysis disclosed in manuscript.",
+  "version": "0.3.0-research-candidate",
+  "license": "MIT",
+  "keywords": ["partial observability", "state abstraction", "program enumeration", "sequential verification", "reproducible research"],
+  "related_identifiers": [{"identifier": "https://zenodo.org/records/21954123", "relation": "isSupplementTo", "scheme": "url"}],
+  "notes": "PROPOSED METADATA ONLY. Author must approve authorship, relationship, version and citations. Original Zenodo metadata and byte identity were not independently verified. No deposit or release has been created."
+}

@@ -1,0 +1,31 @@
+{
+  "base_commit": "2f961ef6a79a38578f23792bed169c0967818550",
+  "baseline_lock_sha256": "cab7ab6b49dd3acb6efd65582a243ecfa45940bdc243fb3c8d368eda2a648331",
+  "freeze_commit": "47eaa18e864e96813a6dcb9c70a371bcbdc2dc79",
+  "freeze_tracked_diff": "",
+  "inherited_source_sha256": {
+    "src/tsasa/__init__.py": "42debb44f7aac0a7f475b9a0373cb1d1362b9dd3293bd1d17361211a7194c6ae",
+    "src/tsasa/ablations.py": "eeb219ed889f008c5e3d809404099bf674d149f86cd1cbb8783e1ca22991d33b",
+    "src/tsasa/benchmark.py": "088b4f607d633e94cc17dd23a903638fe13d755279e12a86298dce1263b5f86b",
+    "src/tsasa/canonical.py": "1f72f84116e7cc0407aa98d711d0291bff68d18c8975a54e9d0d9296637a3223",
+    "src/tsasa/cli.py": "99f7dc71e1efdc33fec4fff77c08799d64a2421820ec2a825adc2e843eb3e980",
+    "src/tsasa/correction.py": "4a3076858395d2a7f3eaaf725d8e129671faec581e3bdf14e4475bb12d396afc",
+    "src/tsasa/episode_cs.py": "6f1fae83164bbce3b9d12d66dc1abeb96d59e9b97b841b709d9418fcd8c93046",
+    "src/tsasa/lifecycle.py": "9722ce14c1c882b0db69eb5aa9415a067217b6531ac98ede205c943db120c447",
+    "src/tsasa/pobax_envs.py": "630de2e8cc9a1d05aef813183052a6f0e7ddde02924d1a77b038ffa85d3c4b9c",
+    "src/tsasa/ppo_runner.py": "4f2af902b2c500f3f8468e4fa9868d2b5f0071cdef8de9267e83136e77366dd7",
+    "src/tsasa/programs.py": "910f336815de7c6d07cfe2fd54d066915571efc984dd2061a73c2fd91a024af9",
+    "src/tsasa/receipts.py": "048ff059aef2927874d989eac55f2eec93d3d508053df65583a16bd70e9f4957",
+    "src/tsasa/rocksample.py": "eade42070032629e8183049312072ffcf7ef1a445b658cfa9c27fd114160b8e1",
+    "src/tsasa/sealed.py": "f14287911a96185b23902e35a8c6b151df8961f3287d239ce7579651bc4b85a7",
+    "src/tsasa/simple_chain.py": "cf2ed2760001b76f7074ca03e3b6138e62bba52cb32ba5600b8719b89688f75e",
+    "src/tsasa/tmaze_verifier.py": "05414ee26199bef5c8a200c10838f57d326ef1a92a4e8b785d2f53bdf0bcad3f",
+    "src/tsasa/verify.py": "3db3982b65950990e6068b05cde0f442cf1285de9d72d01ad02e56bd1d559682"
+  },
+  "jax": "0.11.0",
+  "jaxlib": "0.11.0",
+  "numpy": "2.5.2",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "scipy": "1.18.0"
+}

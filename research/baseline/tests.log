@@ -1,0 +1,19 @@
+test_confidence_blocks_null_overfit (test_ablations.AblationTests.test_confidence_blocks_null_overfit) ... ok
+test_receipts_fail_closed (test_core.CoreTests.test_receipts_fail_closed) ... ok
+test_three_way_gate (test_core.CoreTests.test_three_way_gate) ... ok
+test_tmaze_codebook_is_prefix_affordable (test_core.CoreTests.test_tmaze_codebook_is_prefix_affordable) ... ok
+test_repair_retire_restore (test_lifecycle.LifecycleTests.test_repair_retire_restore) ... /workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/tensorflow_probability/python/internal/backend/jax/ops.py:684: DeprecationWarning: jax.core.pytype_aval_mappings is deprecated.
+  jax.core.pytype_aval_mappings[onp.ndarray])
+/workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/jaxopt/__init__.py:59: DeprecationWarning: JAXopt is no longer maintained. See https://docs.jax.dev/en/latest/ for alternatives.
+  warnings.warn(
+ok
+test_public_history_memory_is_certified (test_rocksample.RockSampleTests.test_public_history_memory_is_certified) ... ok
+test_clock_is_certified (test_simple_chain.SimpleChainTests.test_clock_is_certified) ... ok
+test_small_run_selects_persistent_cue (test_tmaze_verifier.TMazeVerifierTests.test_small_run_selects_persistent_cue) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 15.581s
+
+OK
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'

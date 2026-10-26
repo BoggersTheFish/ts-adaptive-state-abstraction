@@ -1,0 +1,17 @@
+test_missing_trial_fails_even_if_rehashed (test_evidence.EvidenceTests.test_missing_trial_fails_even_if_rehashed) ... ok
+test_rehashed_forged_summary_fails_semantic_check (test_evidence.EvidenceTests.test_rehashed_forged_summary_fails_semantic_check) ... ok
+test_rehashed_trial_with_stale_receipt_fails (test_evidence.EvidenceTests.test_rehashed_trial_with_stale_receipt_fails) ... FAIL
+test_valid_experiment_replays_exactly (test_evidence.EvidenceTests.test_valid_experiment_replays_exactly) ... ok
+
+======================================================================
+FAIL: test_rehashed_trial_with_stale_receipt_fails (test_evidence.EvidenceTests.test_rehashed_trial_with_stale_receipt_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/ts-adaptive-state-abstraction/research/tests/test_evidence.py", line 34, in test_rehashed_trial_with_stale_receipt_fails
+    self.assertIn('receipt_links', verify.verify_experiment(data, replay=False))
+AssertionError: 'receipt_links' not found in []
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.436s
+
+FAILED (failures=1)

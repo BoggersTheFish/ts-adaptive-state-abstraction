@@ -1,0 +1,53 @@
+{
+  "observed_checks": [
+    {
+      "check": "original unit suite",
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "count": 8
+    },
+    {
+      "check": "extension suite",
+      "command": "python -m unittest discover -s research/tests -v",
+      "exit_code": 0,
+      "count": 16
+    },
+    {
+      "check": "original inventory",
+      "command": "python scripts/release_manifest.py --verify",
+      "exit_code": 0,
+      "count": 62
+    },
+    {
+      "check": "original deterministic replay",
+      "command": "python scripts/reproduce.py",
+      "exit_code": 0,
+      "count": 4
+    },
+    {
+      "check": "original full correction",
+      "command": "python scripts/reproduce.py --full-correction",
+      "exit_code": 0,
+      "count": 80
+    },
+    {
+      "check": "construction full replay",
+      "command": "python -m research.verify --replay",
+      "exit_code": 0,
+      "count": 180
+    },
+    {
+      "check": "original tamper test",
+      "command": "python scripts/tamper_test.py",
+      "exit_code": 0,
+      "count": 2
+    },
+    {
+      "check": "construction semantic check",
+      "command": "python -m research.verify",
+      "exit_code": 0,
+      "count": 180
+    }
+  ],
+  "note": "Counts are tests/files/replayed components/runs as identified by check, not uniformly unit-test counts. Optional Warp/GPU import warnings do not prevent CPU tests. PDF built in two successful pdflatex passes."
+}

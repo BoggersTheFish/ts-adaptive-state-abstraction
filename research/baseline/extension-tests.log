@@ -1,0 +1,21 @@
+test_discovery_never_consumes_verification_data (test_construction.ConstructionTests.test_discovery_never_consumes_verification_data) ... ok
+test_frozen_head_handles_unseen_cells (test_construction.ConstructionTests.test_frozen_head_handles_unseen_cells) ... ok
+test_grammar_is_bounded_and_prefix_affordable (test_construction.ConstructionTests.test_grammar_is_bounded_and_prefix_affordable) ... ok
+test_null_never_repaired_on_deterministic_smoke_seed (test_construction.ConstructionTests.test_null_never_repaired_on_deterministic_smoke_seed) ... ok
+test_parity_certificate_improves_fresh_control (test_construction.ConstructionTests.test_parity_certificate_improves_fresh_control) ... ok
+test_real_history_semantics_and_composition (test_construction.ConstructionTests.test_real_history_semantics_and_composition) ... ok
+test_sample_streams_are_reproducible_and_distinct (test_construction.ConstructionTests.test_sample_streams_are_reproducible_and_distinct) ... ok
+test_small_budget_abstains_and_evidence_detects_tampering (test_construction.ConstructionTests.test_small_budget_abstains_and_evidence_detects_tampering) ... ok
+test_terminal_symbol_and_bounded_counter_task (test_construction.ConstructionTests.test_terminal_symbol_and_bounded_counter_task) ... ok
+test_missing_trial_fails_even_if_rehashed (test_evidence.EvidenceTests.test_missing_trial_fails_even_if_rehashed) ... ok
+test_rehashed_forged_summary_fails_semantic_check (test_evidence.EvidenceTests.test_rehashed_forged_summary_fails_semantic_check) ... ok
+test_rehashed_trial_with_stale_receipt_fails (test_evidence.EvidenceTests.test_rehashed_trial_with_stale_receipt_fails) ... ok
+test_valid_experiment_replays_exactly (test_evidence.EvidenceTests.test_valid_experiment_replays_exactly) ... ok
+test_duplicate_or_development_seeds_rejected (test_protocol.ProtocolTests.test_duplicate_or_development_seeds_rejected) ... ok
+test_protocol_hash_must_match_before_execution (test_protocol.ProtocolTests.test_protocol_hash_must_match_before_execution) ... ok
+test_sign_test_and_uncertainty (test_protocol.ProtocolTests.test_sign_test_and_uncertainty) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.389s
+
+OK

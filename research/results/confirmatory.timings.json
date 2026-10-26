@@ -1,0 +1,902 @@
+[
+  {
+    "seed": 30001,
+    "scenario": "initial",
+    "wall_seconds": 1.7285337060000074
+  },
+  {
+    "seed": 30001,
+    "scenario": "last",
+    "wall_seconds": 2.268976844000008
+  },
+  {
+    "seed": 30001,
+    "scenario": "parity",
+    "wall_seconds": 1.965370681999957
+  },
+  {
+    "seed": 30001,
+    "scenario": "xor",
+    "wall_seconds": 1.985085273999971
+  },
+  {
+    "seed": 30001,
+    "scenario": "noisy",
+    "wall_seconds": 1.474557505000007
+  },
+  {
+    "seed": 30001,
+    "scenario": "null",
+    "wall_seconds": 1.4980649379999704
+  },
+  {
+    "seed": 30001,
+    "scenario": "misleading",
+    "wall_seconds": 1.7615286139999853
+  },
+  {
+    "seed": 30001,
+    "scenario": "scarce",
+    "wall_seconds": 0.9512347380000392
+  },
+  {
+    "seed": 30001,
+    "scenario": "count2",
+    "wall_seconds": 1.658830615999932
+  },
+  {
+    "seed": 30002,
+    "scenario": "initial",
+    "wall_seconds": 1.2638332669999954
+  },
+  {
+    "seed": 30002,
+    "scenario": "last",
+    "wall_seconds": 1.5088145949999898
+  },
+  {
+    "seed": 30002,
+    "scenario": "parity",
+    "wall_seconds": 1.482973865999952
+  },
+  {
+    "seed": 30002,
+    "scenario": "xor",
+    "wall_seconds": 1.54394366300005
+  },
+  {
+    "seed": 30002,
+    "scenario": "noisy",
+    "wall_seconds": 2.0942561310000656
+  },
+  {
+    "seed": 30002,
+    "scenario": "null",
+    "wall_seconds": 1.4232669510000733
+  },
+  {
+    "seed": 30002,
+    "scenario": "misleading",
+    "wall_seconds": 1.4101017469999988
+  },
+  {
+    "seed": 30002,
+    "scenario": "scarce",
+    "wall_seconds": 0.7301078499999676
+  },
+  {
+    "seed": 30002,
+    "scenario": "count2",
+    "wall_seconds": 1.4969533699999147
+  },
+  {
+    "seed": 30003,
+    "scenario": "initial",
+    "wall_seconds": 1.3630530259999887
+  },
+  {
+    "seed": 30003,
+    "scenario": "last",
+    "wall_seconds": 1.7762016339999036
+  },
+  {
+    "seed": 30003,
+    "scenario": "parity",
+    "wall_seconds": 2.1374399139999696
+  },
+  {
+    "seed": 30003,
+    "scenario": "xor",
+    "wall_seconds": 2.061359748999962
+  },
+  {
+    "seed": 30003,
+    "scenario": "noisy",
+    "wall_seconds": 2.1007501760000196
+  },
+  {
+    "seed": 30003,
+    "scenario": "null",
+    "wall_seconds": 2.0271253009999555
+  },
+  {
+    "seed": 30003,
+    "scenario": "misleading",
+    "wall_seconds": 1.8534077350000189
+  },
+  {
+    "seed": 30003,
+    "scenario": "scarce",
+    "wall_seconds": 1.1542366529999981
+  },
+  {
+    "seed": 30003,
+    "scenario": "count2",
+    "wall_seconds": 1.6554646659999435
+  },
+  {
+    "seed": 30004,
+    "scenario": "initial",
+    "wall_seconds": 1.9903247910000346
+  },
+  {
+    "seed": 30004,
+    "scenario": "last",
+    "wall_seconds": 2.094498772999941
+  },
+  {
+    "seed": 30004,
+    "scenario": "parity",
+    "wall_seconds": 2.0050893059999453
+  },
+  {
+    "seed": 30004,
+    "scenario": "xor",
+    "wall_seconds": 1.907969718000004
+  },
+  {
+    "seed": 30004,
+    "scenario": "noisy",
+    "wall_seconds": 2.861415682000029
+  },
+  {
+    "seed": 30004,
+    "scenario": "null",
+    "wall_seconds": 2.373918781000043
+  },
+  {
+    "seed": 30004,
+    "scenario": "misleading",
+    "wall_seconds": 2.0614649360001067
+  },
+  {
+    "seed": 30004,
+    "scenario": "scarce",
+    "wall_seconds": 1.1254941370000324
+  },
+  {
+    "seed": 30004,
+    "scenario": "count2",
+    "wall_seconds": 2.0105386389999467
+  },
+  {
+    "seed": 30005,
+    "scenario": "initial",
+    "wall_seconds": 1.7163913800000046
+  },
+  {
+    "seed": 30005,
+    "scenario": "last",
+    "wall_seconds": 2.227346564999948
+  },
+  {
+    "seed": 30005,
+    "scenario": "parity",
+    "wall_seconds": 1.7863197169999694
+  },
+  {
+    "seed": 30005,
+    "scenario": "xor",
+    "wall_seconds": 1.573151691000021
+  },
+  {
+    "seed": 30005,
+    "scenario": "noisy",
+    "wall_seconds": 1.5250408219999372
+  },
+  {
+    "seed": 30005,
+    "scenario": "null",
+    "wall_seconds": 1.5499938689999908
+  },
+  {
+    "seed": 30005,
+    "scenario": "misleading",
+    "wall_seconds": 1.5486974809999765
+  },
+  {
+    "seed": 30005,
+    "scenario": "scarce",
+    "wall_seconds": 1.1360143340000377
+  },
+  {
+    "seed": 30005,
+    "scenario": "count2",
+    "wall_seconds": 1.7412719310000284
+  },
+  {
+    "seed": 30006,
+    "scenario": "initial",
+    "wall_seconds": 1.2521807239999134
+  },
+  {
+    "seed": 30006,
+    "scenario": "last",
+    "wall_seconds": 1.5285405429999628
+  },
+  {
+    "seed": 30006,
+    "scenario": "parity",
+    "wall_seconds": 1.5353376540000454
+  },
+  {
+    "seed": 30006,
+    "scenario": "xor",
+    "wall_seconds": 1.5636888380000755
+  },
+  {
+    "seed": 30006,
+    "scenario": "noisy",
+    "wall_seconds": 1.6351088579999669
+  },
+  {
+    "seed": 30006,
+    "scenario": "null",
+    "wall_seconds": 1.8738544699999693
+  },
+  {
+    "seed": 30006,
+    "scenario": "misleading",
+    "wall_seconds": 1.240205355999933
+  },
+  {
+    "seed": 30006,
+    "scenario": "scarce",
+    "wall_seconds": 0.8800527550000652
+  },
+  {
+    "seed": 30006,
+    "scenario": "count2",
+    "wall_seconds": 1.7806435709999278
+  },
+  {
+    "seed": 30007,
+    "scenario": "initial",
+    "wall_seconds": 1.541430719999994
+  },
+  {
+    "seed": 30007,
+    "scenario": "last",
+    "wall_seconds": 1.6344857750000301
+  },
+  {
+    "seed": 30007,
+    "scenario": "parity",
+    "wall_seconds": 2.184374872000035
+  },
+  {
+    "seed": 30007,
+    "scenario": "xor",
+    "wall_seconds": 1.8300311540000394
+  },
+  {
+    "seed": 30007,
+    "scenario": "noisy",
+    "wall_seconds": 1.7454695979999997
+  },
+  {
+    "seed": 30007,
+    "scenario": "null",
+    "wall_seconds": 1.7370989639999834
+  },
+  {
+    "seed": 30007,
+    "scenario": "misleading",
+    "wall_seconds": 1.5777204520001078
+  },
+  {
+    "seed": 30007,
+    "scenario": "scarce",
+    "wall_seconds": 0.7602990689999842
+  },
+  {
+    "seed": 30007,
+    "scenario": "count2",
+    "wall_seconds": 2.13924092700006
+  },
+  {
+    "seed": 30008,
+    "scenario": "initial",
+    "wall_seconds": 1.437246011999946
+  },
+  {
+    "seed": 30008,
+    "scenario": "last",
+    "wall_seconds": 1.3764780640000254
+  },
+  {
+    "seed": 30008,
+    "scenario": "parity",
+    "wall_seconds": 1.817080459000067
+  },
+  {
+    "seed": 30008,
+    "scenario": "xor",
+    "wall_seconds": 1.67842440000004
+  },
+  {
+    "seed": 30008,
+    "scenario": "noisy",
+    "wall_seconds": 1.805107745999976
+  },
+  {
+    "seed": 30008,
+    "scenario": "null",
+    "wall_seconds": 1.9504005610000377
+  },
+  {
+    "seed": 30008,
+    "scenario": "misleading",
+    "wall_seconds": 1.3142740879999337
+  },
+  {
+    "seed": 30008,
+    "scenario": "scarce",
+    "wall_seconds": 0.6578368980000278
+  },
+  {
+    "seed": 30008,
+    "scenario": "count2",
+    "wall_seconds": 1.3150635659999352
+  },
+  {
+    "seed": 30009,
+    "scenario": "initial",
+    "wall_seconds": 1.2581529900000987
+  },
+  {
+    "seed": 30009,
+    "scenario": "last",
+    "wall_seconds": 1.4976248829999577
+  },
+  {
+    "seed": 30009,
+    "scenario": "parity",
+    "wall_seconds": 1.8120723040000257
+  },
+  {
+    "seed": 30009,
+    "scenario": "xor",
+    "wall_seconds": 1.7801579790000233
+  },
+  {
+    "seed": 30009,
+    "scenario": "noisy",
+    "wall_seconds": 1.6263067200000023
+  },
+  {
+    "seed": 30009,
+    "scenario": "null",
+    "wall_seconds": 1.6346645739999985
+  },
+  {
+    "seed": 30009,
+    "scenario": "misleading",
+    "wall_seconds": 1.376106813999968
+  },
+  {
+    "seed": 30009,
+    "scenario": "scarce",
+    "wall_seconds": 0.7513768970000001
+  },
+  {
+    "seed": 30009,
+    "scenario": "count2",
+    "wall_seconds": 1.6480899889999137
+  },
+  {
+    "seed": 30010,
+    "scenario": "initial",
+    "wall_seconds": 1.7524385399999574
+  },
+  {
+    "seed": 30010,
+    "scenario": "last",
+    "wall_seconds": 1.5907403799999429
+  },
+  {
+    "seed": 30010,
+    "scenario": "parity",
+    "wall_seconds": 1.560293000999991
+  },
+  {
+    "seed": 30010,
+    "scenario": "xor",
+    "wall_seconds": 1.4306692440000006
+  },
+  {
+    "seed": 30010,
+    "scenario": "noisy",
+    "wall_seconds": 1.4209544469999855
+  },
+  {
+    "seed": 30010,
+    "scenario": "null",
+    "wall_seconds": 1.444720269999948
+  },
+  {
+    "seed": 30010,
+    "scenario": "misleading",
+    "wall_seconds": 1.7716406700000107
+  },
+  {
+    "seed": 30010,
+    "scenario": "scarce",
+    "wall_seconds": 0.9394203709999829
+  },
+  {
+    "seed": 30010,
+    "scenario": "count2",
+    "wall_seconds": 1.3819169340000599
+  },
+  {
+    "seed": 30011,
+    "scenario": "initial",
+    "wall_seconds": 1.1983098630000768
+  },
+  {
+    "seed": 30011,
+    "scenario": "last",
+    "wall_seconds": 1.3011260279999988
+  },
+  {
+    "seed": 30011,
+    "scenario": "parity",
+    "wall_seconds": 1.4354155099999844
+  },
+  {
+    "seed": 30011,
+    "scenario": "xor",
+    "wall_seconds": 1.434369869999955
+  },
+  {
+    "seed": 30011,
+    "scenario": "noisy",
+    "wall_seconds": 1.3302972700000737
+  },
+  {
+    "seed": 30011,
+    "scenario": "null",
+    "wall_seconds": 1.5682702570001084
+  },
+  {
+    "seed": 30011,
+    "scenario": "misleading",
+    "wall_seconds": 1.355163492000088
+  },
+  {
+    "seed": 30011,
+    "scenario": "scarce",
+    "wall_seconds": 0.7746621269999423
+  },
+  {
+    "seed": 30011,
+    "scenario": "count2",
+    "wall_seconds": 1.4944587700000511
+  },
+  {
+    "seed": 30012,
+    "scenario": "initial",
+    "wall_seconds": 1.309841462999998
+  },
+  {
+    "seed": 30012,
+    "scenario": "last",
+    "wall_seconds": 1.6189037880000114
+  },
+  {
+    "seed": 30012,
+    "scenario": "parity",
+    "wall_seconds": 1.8249321229999396
+  },
+  {
+    "seed": 30012,
+    "scenario": "xor",
+    "wall_seconds": 1.8215821860000005
+  },
+  {
+    "seed": 30012,
+    "scenario": "noisy",
+    "wall_seconds": 1.6350676759999487
+  },
+  {
+    "seed": 30012,
+    "scenario": "null",
+    "wall_seconds": 1.4557482200000322
+  },
+  {
+    "seed": 30012,
+    "scenario": "misleading",
+    "wall_seconds": 1.4109640630000513
+  },
+  {
+    "seed": 30012,
+    "scenario": "scarce",
+    "wall_seconds": 0.7997198189999608
+  },
+  {
+    "seed": 30012,
+    "scenario": "count2",
+    "wall_seconds": 1.5032538660000228
+  },
+  {
+    "seed": 30013,
+    "scenario": "initial",
+    "wall_seconds": 1.4013484769999422
+  },
+  {
+    "seed": 30013,
+    "scenario": "last",
+    "wall_seconds": 1.6926401160000069
+  },
+  {
+    "seed": 30013,
+    "scenario": "parity",
+    "wall_seconds": 1.5522323659999984
+  },
+  {
+    "seed": 30013,
+    "scenario": "xor",
+    "wall_seconds": 1.6705269970000245
+  },
+  {
+    "seed": 30013,
+    "scenario": "noisy",
+    "wall_seconds": 1.6121913040000209
+  },
+  {
+    "seed": 30013,
+    "scenario": "null",
+    "wall_seconds": 2.404597618999901
+  },
+  {
+    "seed": 30013,
+    "scenario": "misleading",
+    "wall_seconds": 1.47048149200009
+  },
+  {
+    "seed": 30013,
+    "scenario": "scarce",
+    "wall_seconds": 0.7279119789999413
+  },
+  {
+    "seed": 30013,
+    "scenario": "count2",
+    "wall_seconds": 1.535102027999983
+  },
+  {
+    "seed": 30014,
+    "scenario": "initial",
+    "wall_seconds": 1.4845014520000177
+  },
+  {
+    "seed": 30014,
+    "scenario": "last",
+    "wall_seconds": 1.550787420000006
+  },
+  {
+    "seed": 30014,
+    "scenario": "parity",
+    "wall_seconds": 1.66655931899993
+  },
+  {
+    "seed": 30014,
+    "scenario": "xor",
+    "wall_seconds": 1.6402497369999764
+  },
+  {
+    "seed": 30014,
+    "scenario": "noisy",
+    "wall_seconds": 1.5556873760000371
+  },
+  {
+    "seed": 30014,
+    "scenario": "null",
+    "wall_seconds": 1.8377645269999903
+  },
+  {
+    "seed": 30014,
+    "scenario": "misleading",
+    "wall_seconds": 1.4602726699999948
+  },
+  {
+    "seed": 30014,
+    "scenario": "scarce",
+    "wall_seconds": 0.7428107240000372
+  },
+  {
+    "seed": 30014,
+    "scenario": "count2",
+    "wall_seconds": 1.5678036040000052
+  },
+  {
+    "seed": 30015,
+    "scenario": "initial",
+    "wall_seconds": 1.5452338540000028
+  },
+  {
+    "seed": 30015,
+    "scenario": "last",
+    "wall_seconds": 1.6561358789999758
+  },
+  {
+    "seed": 30015,
+    "scenario": "parity",
+    "wall_seconds": 1.7126491029999897
+  },
+  {
+    "seed": 30015,
+    "scenario": "xor",
+    "wall_seconds": 1.4376152129999582
+  },
+  {
+    "seed": 30015,
+    "scenario": "noisy",
+    "wall_seconds": 1.4728555359999973
+  },
+  {
+    "seed": 30015,
+    "scenario": "null",
+    "wall_seconds": 1.7877074800001083
+  },
+  {
+    "seed": 30015,
+    "scenario": "misleading",
+    "wall_seconds": 1.467417189999992
+  },
+  {
+    "seed": 30015,
+    "scenario": "scarce",
+    "wall_seconds": 0.7509225790000755
+  },
+  {
+    "seed": 30015,
+    "scenario": "count2",
+    "wall_seconds": 1.530251743000008
+  },
+  {
+    "seed": 30016,
+    "scenario": "initial",
+    "wall_seconds": 1.512525328000038
+  },
+  {
+    "seed": 30016,
+    "scenario": "last",
+    "wall_seconds": 1.4687505489999921
+  },
+  {
+    "seed": 30016,
+    "scenario": "parity",
+    "wall_seconds": 1.5969937140000638
+  },
+  {
+    "seed": 30016,
+    "scenario": "xor",
+    "wall_seconds": 2.0309426970000004
+  },
+  {
+    "seed": 30016,
+    "scenario": "noisy",
+    "wall_seconds": 1.997608186999969
+  },
+  {
+    "seed": 30016,
+    "scenario": "null",
+    "wall_seconds": 1.4200409039999613
+  },
+  {
+    "seed": 30016,
+    "scenario": "misleading",
+    "wall_seconds": 1.454098949000013
+  },
+  {
+    "seed": 30016,
+    "scenario": "scarce",
+    "wall_seconds": 0.8040936969999848
+  },
+  {
+    "seed": 30016,
+    "scenario": "count2",
+    "wall_seconds": 1.6879865539999628
+  },
+  {
+    "seed": 30017,
+    "scenario": "initial",
+    "wall_seconds": 1.5657438470000216
+  },
+  {
+    "seed": 30017,
+    "scenario": "last",
+    "wall_seconds": 1.5689649239999426
+  },
+  {
+    "seed": 30017,
+    "scenario": "parity",
+    "wall_seconds": 1.542374797999969
+  },
+  {
+    "seed": 30017,
+    "scenario": "xor",
+    "wall_seconds": 1.6228199150000364
+  },
+  {
+    "seed": 30017,
+    "scenario": "noisy",
+    "wall_seconds": 1.790587792999986
+  },
+  {
+    "seed": 30017,
+    "scenario": "null",
+    "wall_seconds": 1.597945975000016
+  },
+  {
+    "seed": 30017,
+    "scenario": "misleading",
+    "wall_seconds": 1.4594265419999601
+  },
+  {
+    "seed": 30017,
+    "scenario": "scarce",
+    "wall_seconds": 0.7908427190000111
+  },
+  {
+    "seed": 30017,
+    "scenario": "count2",
+    "wall_seconds": 1.858833691999962
+  },
+  {
+    "seed": 30018,
+    "scenario": "initial",
+    "wall_seconds": 1.5199417070000436
+  },
+  {
+    "seed": 30018,
+    "scenario": "last",
+    "wall_seconds": 1.662635919999957
+  },
+  {
+    "seed": 30018,
+    "scenario": "parity",
+    "wall_seconds": 1.603691237000021
+  },
+  {
+    "seed": 30018,
+    "scenario": "xor",
+    "wall_seconds": 1.7774979910000184
+  },
+  {
+    "seed": 30018,
+    "scenario": "noisy",
+    "wall_seconds": 1.4277749230000154
+  },
+  {
+    "seed": 30018,
+    "scenario": "null",
+    "wall_seconds": 1.5878450349999866
+  },
+  {
+    "seed": 30018,
+    "scenario": "misleading",
+    "wall_seconds": 1.4139557649999688
+  },
+  {
+    "seed": 30018,
+    "scenario": "scarce",
+    "wall_seconds": 0.677313889000061
+  },
+  {
+    "seed": 30018,
+    "scenario": "count2",
+    "wall_seconds": 1.3830740370000285
+  },
+  {
+    "seed": 30019,
+    "scenario": "initial",
+    "wall_seconds": 1.4918924959999913
+  },
+  {
+    "seed": 30019,
+    "scenario": "last",
+    "wall_seconds": 1.5364663789999895
+  },
+  {
+    "seed": 30019,
+    "scenario": "parity",
+    "wall_seconds": 1.527209336999931
+  },
+  {
+    "seed": 30019,
+    "scenario": "xor",
+    "wall_seconds": 1.9465273800000205
+  },
+  {
+    "seed": 30019,
+    "scenario": "noisy",
+    "wall_seconds": 1.5447813719999886
+  },
+  {
+    "seed": 30019,
+    "scenario": "null",
+    "wall_seconds": 1.6666590709999127
+  },
+  {
+    "seed": 30019,
+    "scenario": "misleading",
+    "wall_seconds": 1.504834163000055
+  },
+  {
+    "seed": 30019,
+    "scenario": "scarce",
+    "wall_seconds": 0.7355156500000248
+  },
+  {
+    "seed": 30019,
+    "scenario": "count2",
+    "wall_seconds": 1.5705005209999854
+  },
+  {
+    "seed": 30020,
+    "scenario": "initial",
+    "wall_seconds": 1.430525897999928
+  },
+  {
+    "seed": 30020,
+    "scenario": "last",
+    "wall_seconds": 1.5136539840000296
+  },
+  {
+    "seed": 30020,
+    "scenario": "parity",
+    "wall_seconds": 1.476539473999992
+  },
+  {
+    "seed": 30020,
+    "scenario": "xor",
+    "wall_seconds": 1.580354586999988
+  },
+  {
+    "seed": 30020,
+    "scenario": "noisy",
+    "wall_seconds": 1.604300827999964
+  },
+  {
+    "seed": 30020,
+    "scenario": "null",
+    "wall_seconds": 1.6203662799999847
+  },
+  {
+    "seed": 30020,
+    "scenario": "misleading",
+    "wall_seconds": 1.6062839490000442
+  },
+  {
+    "seed": 30020,
+    "scenario": "scarce",
+    "wall_seconds": 1.1570080879999978
+  },
+  {
+    "seed": 30020,
+    "scenario": "count2",
+    "wall_seconds": 1.6159299989999454
+  }
+]

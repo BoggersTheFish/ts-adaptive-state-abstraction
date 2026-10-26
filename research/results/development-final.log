@@ -1,0 +1,19 @@
+20011 initial initial:0
+20011 last last:0
+20011 parity parity:0
+20011 xor xor(last:0,parity:1)
+20011 noisy None
+20011 null None
+20011 misleading last:0
+20011 scarce None
+20011 count2 None
+20012 initial initial:0
+20012 last last:0
+20012 parity parity:0
+20012 xor xor(last:0,parity:1)
+20012 noisy None
+20012 null None
+20012 misleading last:0
+20012 scarce None
+20012 count2 None
+experiment_sha256: 80c7bb9c21e6337779471c874498fd4309f562f1585fccaf4ff41eb99274e493

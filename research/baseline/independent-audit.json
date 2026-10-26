@@ -1,0 +1,108 @@
+{
+  "correction": {
+    "artifact_sha256": "5874d873c562a0c051efb02c48e8189bfc577a7f009c38f1bd1612a20daed517",
+    "methods": {
+      "current-observation-ppo": {
+        "good_seeds": 0,
+        "mean": 0.5019463362237544,
+        "sd": 0.010509932506864383,
+        "seeds": 20
+      },
+      "gru-ppo": {
+        "good_seeds": 17,
+        "mean": 0.9132638888888889,
+        "sd": 0.2433823930323261,
+        "seeds": 20
+      },
+      "oracle-public-perfect-memory-ppo": {
+        "good_seeds": 20,
+        "mean": 0.9999811746987952,
+        "sd": 8.418930638175783e-05,
+        "seeds": 20
+      },
+      "ts-certified-persistent-cue-ppo": {
+        "good_seeds": 20,
+        "mean": 0.9999811746987952,
+        "sd": 8.418930638175783e-05,
+        "seeds": 20
+      }
+    },
+    "protocol_file_sha256": "84c17054dd9712834df5c69de06bf3ee35ad4889f60477cc11ac2818d7492898",
+    "recomputed_policy_gates": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "scientific_sha256": "91268e5b847845d7698a182a9e9067afaa08d941387cb5d77cbb8ddf66e2c27d",
+    "verification": {
+      "claim_passed": true,
+      "failures": [],
+      "integrity_verified": true,
+      "verified": true
+    }
+  },
+  "parent": {
+    "artifact_sha256": "c5e0c4bf3aedb8a305db293009c4aed27e67296b35313fb8044c23f75ed84865",
+    "methods": {
+      "current-observation-ppo": {
+        "good_seeds": 0,
+        "mean": 0.5102842086775328,
+        "sd": 0.005946000572386647,
+        "seeds": 5
+      },
+      "fixed-frame-stack-12-ppo": {
+        "good_seeds": 1,
+        "mean": 0.4937084915970995,
+        "sd": 0.3539152708239774,
+        "seeds": 5
+      },
+      "fixed-lag-11-ppo": {
+        "good_seeds": 4,
+        "mean": 0.9018361581920904,
+        "sd": 0.2195010232150217,
+        "seeds": 5
+      },
+      "gru-ppo": {
+        "good_seeds": 5,
+        "mean": 1.0,
+        "sd": 0.0,
+        "seeds": 5
+      },
+      "oracle-public-perfect-memory-ppo": {
+        "good_seeds": 5,
+        "mean": 1.0,
+        "sd": 0.0,
+        "seeds": 5
+      },
+      "ts-certified-persistent-cue-ppo": {
+        "good_seeds": 3,
+        "mean": 0.797863188599847,
+        "sd": 0.2769139348754204,
+        "seeds": 5
+      }
+    },
+    "protocol_file_sha256": "556ac6eb3ce7992cf7989d3e0a59c4bc6281cb2e3649c49023f142781f6638c9",
+    "recomputed_policy_gates": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "scientific_sha256": "984935bf40d3665e1625e4a05259984b3dd0411d18362138f33ef2ba9c172fbe",
+    "verification": {
+      "claim_passed": false,
+      "failures": [],
+      "integrity_verified": true,
+      "verified": false
+    }
+  },
+  "semantic_forgery_diagnostic": {
+    "claim_passed": true,
+    "failures": [],
+    "integrity_verified": true,
+    "verified": true
+  }
+}
