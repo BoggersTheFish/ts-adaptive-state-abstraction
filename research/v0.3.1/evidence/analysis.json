@@ -1,0 +1,2097 @@
+{
+  "challenge": {
+    "last": {
+      "control_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.4979989852206771,
+          0.5058340225918229
+        ],
+        "mean": 0.50191650390625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.008370508753224025
+      },
+      "old_null_retains": 0,
+      "old_repairs": 20,
+      "old_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 0,
+      "sharp_repairs": 20,
+      "sharp_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      }
+    },
+    "noisy20": {
+      "control_success": {
+        "descriptive_t95": [
+          0.7964183753366858,
+          0.8029224449758141
+        ],
+        "mean": 0.79967041015625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.006948578451763006
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.4981352011320075,
+          0.5026948769929924
+        ],
+        "mean": 0.5004150390625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.00487129861649367
+      },
+      "old_null_retains": 0,
+      "old_repairs": 0,
+      "old_success": {
+        "descriptive_t95": [
+          0.4981352011320075,
+          0.5026948769929924
+        ],
+        "mean": 0.5004150390625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.00487129861649367
+      },
+      "primary_gate": true,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.29551229700236,
+          0.30299844518514
+        ],
+        "mean": 0.29925537109375,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.007997775367691551
+      },
+      "sharp_null_retains": 0,
+      "sharp_repairs": 20,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.7964183753366858,
+          0.8029224449758141
+        ],
+        "mean": 0.79967041015625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.006948578451763006
+      }
+    },
+    "noisy35": {
+      "control_success": {
+        "descriptive_t95": [
+          0.6448801228288896,
+          0.6532399943586105
+        ],
+        "mean": 0.64906005859375,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.00893121174802053
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.4963521638867606,
+          0.5019876798632393
+        ],
+        "mean": 0.499169921875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0060206650683977975
+      },
+      "old_null_retains": 0,
+      "old_repairs": 0,
+      "old_success": {
+        "descriptive_t95": [
+          0.4963521638867606,
+          0.5019876798632393
+        ],
+        "mean": 0.499169921875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0060206650683977975
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 13,
+      "sharp_repairs": 0,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.4963521638867606,
+          0.5019876798632393
+        ],
+        "mean": 0.499169921875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0060206650683977975
+      }
+    },
+    "null": {
+      "control_success": {
+        "descriptive_t95": [
+          0.4964646673490746,
+          0.5051466607759255
+        ],
+        "mean": 0.5008056640625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0092753484804708
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.4964646673490746,
+          0.5051466607759255
+        ],
+        "mean": 0.5008056640625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0092753484804708
+      },
+      "old_null_retains": 0,
+      "old_repairs": 0,
+      "old_success": {
+        "descriptive_t95": [
+          0.4964646673490746,
+          0.5051466607759255
+        ],
+        "mean": 0.5008056640625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0092753484804708
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 100,
+      "sharp_repairs": 0,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.4964646673490746,
+          0.5051466607759255
+        ],
+        "mean": 0.5008056640625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0092753484804708
+      }
+    },
+    "observed_noise": {
+      "control_success": {
+        "descriptive_t95": [
+          0.49408526883401427,
+          0.5049137546034858
+        ],
+        "mean": 0.49949951171875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.011568538939115275
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.49408526883401427,
+          0.5049137546034858
+        ],
+        "mean": 0.49949951171875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.011568538939115275
+      },
+      "old_null_retains": 0,
+      "old_repairs": 0,
+      "old_success": {
+        "descriptive_t95": [
+          0.49408526883401427,
+          0.5049137546034858
+        ],
+        "mean": 0.49949951171875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.011568538939115275
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 100,
+      "sharp_repairs": 0,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.49408526883401427,
+          0.5049137546034858
+        ],
+        "mean": 0.49949951171875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.011568538939115275
+      }
+    },
+    "parity": {
+      "control_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.49285349775172466,
+          0.5016533381857754
+        ],
+        "mean": 0.49725341796875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.009401249527087404
+      },
+      "old_null_retains": 0,
+      "old_repairs": 20,
+      "old_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 0,
+      "sharp_repairs": 20,
+      "sharp_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      }
+    },
+    "regime": {
+      "control_success": {
+        "descriptive_t95": [
+          0.49819583684618246,
+          0.5075658819038177
+        ],
+        "mean": 0.502880859375,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.010010423748823702
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.49819583684618246,
+          0.5075658819038177
+        ],
+        "mean": 0.502880859375,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.010010423748823702
+      },
+      "old_null_retains": 100,
+      "old_repairs": 0,
+      "old_success": {
+        "descriptive_t95": [
+          0.49819583684618246,
+          0.5075658819038177
+        ],
+        "mean": 0.502880859375,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.010010423748823702
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 100,
+      "sharp_repairs": 0,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.49819583684618246,
+          0.5075658819038177
+        ],
+        "mean": 0.502880859375,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.010010423748823702
+      }
+    },
+    "scarce": {
+      "control_success": {
+        "descriptive_t95": [
+          0.4976204050194695,
+          0.5046989309180305
+        ],
+        "mean": 0.50115966796875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0075622948796686025
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.4976204050194695,
+          0.5046989309180305
+        ],
+        "mean": 0.50115966796875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0075622948796686025
+      },
+      "old_null_retains": 0,
+      "old_repairs": 0,
+      "old_success": {
+        "descriptive_t95": [
+          0.4976204050194695,
+          0.5046989309180305
+        ],
+        "mean": 0.50115966796875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0075622948796686025
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 0,
+      "sharp_repairs": 0,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.4976204050194695,
+          0.5046989309180305
+        ],
+        "mean": 0.50115966796875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0075622948796686025
+      }
+    },
+    "shortlist1": {
+      "control_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.4978412541341966,
+          0.5034282771158033
+        ],
+        "mean": 0.500634765625,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.005968857907969877
+      },
+      "old_null_retains": 0,
+      "old_repairs": 20,
+      "old_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 0,
+      "sharp_repairs": 20,
+      "sharp_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      }
+    },
+    "shortlist20": {
+      "control_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.499573920361194,
+          0.5061633843263059
+        ],
+        "mean": 0.50286865234375,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.007039808897676979
+      },
+      "old_null_retains": 0,
+      "old_repairs": 20,
+      "old_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 8,
+      "sharp_repairs": 20,
+      "sharp_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      }
+    },
+    "triple": {
+      "control_success": {
+        "descriptive_t95": [
+          0.5003185871441306,
+          0.5061023112933695
+        ],
+        "mean": 0.50321044921875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0061790022592270654
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.5003185871441306,
+          0.5061023112933695
+        ],
+        "mean": 0.50321044921875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0061790022592270654
+      },
+      "old_null_retains": 0,
+      "old_repairs": 0,
+      "old_success": {
+        "descriptive_t95": [
+          0.5003185871441306,
+          0.5061023112933695
+        ],
+        "mean": 0.50321044921875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0061790022592270654
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 100,
+      "sharp_repairs": 0,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.5003185871441306,
+          0.5061023112933695
+        ],
+        "mean": 0.50321044921875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0061790022592270654
+      }
+    },
+    "within_switch": {
+      "control_success": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.49511271613276187,
+          0.5039107213672381
+        ],
+        "mean": 0.49951171875,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.009399288904135111
+      },
+      "old_null_retains": 0,
+      "old_repairs": 20,
+      "old_success": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 0,
+      "sharp_repairs": 20,
+      "sharp_success": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      }
+    },
+    "xor": {
+      "control_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "declared_sharp": {
+        "descriptive_t95": [
+          0.4948806196491064,
+          0.5034103959758937
+        ],
+        "mean": 0.4991455078125,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.009112728379491383
+      },
+      "old_null_retains": 0,
+      "old_repairs": 20,
+      "old_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      },
+      "primary_gate": null,
+      "sharp_minus_old": {
+        "descriptive_t95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 20,
+        "nonzero": 0,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 0.0
+      },
+      "sharp_null_retains": 80,
+      "sharp_repairs": 20,
+      "sharp_success": {
+        "descriptive_t95": [
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "n": 20,
+        "nonzero": 20,
+        "one_sided_sign_p": 9.5367431640625e-07,
+        "positive": 20,
+        "seed_sd": 0.0
+      }
+    }
+  },
+  "costs": {
+    "last": {
+      "control": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "old": {
+        "certificate_prefixes": [
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "sharp": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      }
+    },
+    "noisy20": {
+      "control": {
+        "certificate_prefixes": [
+          2048,
+          1024,
+          1024,
+          2048,
+          2048,
+          1024,
+          2048,
+          1024,
+          2048,
+          1024,
+          2048,
+          1024,
+          2048,
+          1024,
+          2048,
+          2048,
+          2048,
+          2048,
+          1024,
+          2048
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "old": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "sharp": {
+        "certificate_prefixes": [
+          4096,
+          4096,
+          4096,
+          8192,
+          8192,
+          8192,
+          4096,
+          4096,
+          8192,
+          8192,
+          8192,
+          4096,
+          4096,
+          4096,
+          4096,
+          8192,
+          8192,
+          8192,
+          4096,
+          8192
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 28
+      }
+    },
+    "noisy35": {
+      "control": {
+        "certificate_prefixes": [
+          8192,
+          8192,
+          8192,
+          16384,
+          8192,
+          16384,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          16384,
+          16384,
+          16384,
+          8192,
+          8192,
+          8192,
+          8192,
+          8192,
+          16384
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "old": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "sharp": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 13,
+        "waits": 87
+      }
+    },
+    "null": {
+      "control": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "old": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "sharp": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 100,
+        "waits": 0
+      }
+    },
+    "observed_noise": {
+      "control": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "old": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "sharp": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 100,
+        "waits": 0
+      }
+    },
+    "parity": {
+      "control": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "old": {
+        "certificate_prefixes": [
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "sharp": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      }
+    },
+    "regime": {
+      "control": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 100,
+        "waits": 0
+      },
+      "old": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 100,
+        "waits": 0
+      },
+      "sharp": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 100,
+        "waits": 0
+      }
+    },
+    "scarce": {
+      "control": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "old": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "sharp": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      }
+    },
+    "shortlist1": {
+      "control": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "old": {
+        "certificate_prefixes": [
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "sharp": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      }
+    },
+    "shortlist20": {
+      "control": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 20
+      },
+      "old": {
+        "certificate_prefixes": [
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 220
+      },
+      "sharp": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 8,
+        "waits": 12
+      }
+    },
+    "triple": {
+      "control": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "old": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 0,
+        "waits": 100
+      },
+      "sharp": {
+        "certificate_prefixes": [],
+        "logical_memory_bits": [],
+        "retains": 100,
+        "waits": 0
+      }
+    },
+    "within_switch": {
+      "control": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "old": {
+        "certificate_prefixes": [
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      },
+      "sharp": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "retains": 0,
+        "waits": 0
+      }
+    },
+    "xor": {
+      "control": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "retains": 0,
+        "waits": 80
+      },
+      "old": {
+        "certificate_prefixes": [
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048
+        ],
+        "logical_memory_bits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "retains": 0,
+        "waits": 80
+      },
+      "sharp": {
+        "certificate_prefixes": [
+          512,
+          512,
+          512,
+          1024,
+          512,
+          512,
+          1024,
+          1024,
+          512,
+          1024,
+          1024,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "logical_memory_bits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "retains": 80,
+        "waits": 0
+      }
+    }
+  },
+  "null_two_sided_95_upper_if_zero_of_20": 0.1684334709830853,
+  "tiger": {
+    "counter_minus_gru": {
+      "descriptive_t95": [
+        -21.960708938791523,
+        1.359634720041523
+      ],
+      "mean": -10.300537109375,
+      "n": 10,
+      "nonzero": 10,
+      "one_sided_sign_p": 0.828125,
+      "positive": 4,
+      "seed_sd": 16.299796272456316
+    },
+    "counter_minus_memoryless": {
+      "descriptive_t95": [
+        10.852264859568418,
+        35.397344515431584
+      ],
+      "mean": 23.1248046875,
+      "n": 10,
+      "nonzero": 10,
+      "one_sided_sign_p": 0.0009765625,
+      "positive": 10,
+      "seed_sd": 17.155827707120583
+    },
+    "methods": {
+      "counter": {
+        "descriptive_t95": [
+          -18.207582322063775,
+          5.190492478313775
+        ],
+        "mean": -6.508544921875,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 0.171875,
+        "positive": 7,
+        "seed_sd": 16.354126594073207
+      },
+      "gru": {
+        "descriptive_t95": [
+          3.59232406129684,
+          3.99166031370316
+        ],
+        "mean": 3.7919921875,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 0.0009765625,
+        "positive": 10,
+        "seed_sd": 0.2791167940599262
+      },
+      "memoryless": {
+        "descriptive_t95": [
+          -45.85002718421801,
+          -13.416672034531995
+        ],
+        "mean": -29.633349609375,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 22.66935209472629
+      },
+      "oracle": {
+        "descriptive_t95": [
+          -2.4696276117996803,
+          14.82460808054968
+        ],
+        "mean": 6.177490234375,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 0.0107421875,
+        "positive": 9,
+        "seed_sd": 12.087837237611405
+      }
+    },
+    "primary_gate": true
+  }
+}

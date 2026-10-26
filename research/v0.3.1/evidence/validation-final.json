@@ -1,0 +1,26 @@
+{
+  "test_suites": {
+    "inherited": {
+      "executed": 8,
+      "expected_failure": 0,
+      "unexpected_failures": 0
+    },
+    "v03": {
+      "executed": 16,
+      "expected_failure": 0,
+      "unexpected_failures": 0
+    },
+    "new": {
+      "executed": 18,
+      "expected_failure": 1,
+      "unexpected_failures": 0
+    }
+  },
+  "challenge_fresh_runs": 260,
+  "tiger_fresh_training_runs": 40,
+  "challenge_exact_replay_runs": 260,
+  "v03_exact_replay_runs": 180,
+  "tiger_exact_retraining_runs": 4,
+  "source_preservation": "All f1ae00c files unchanged; original manifests checked against trusted digests.",
+  "publication": "No release or deposit; conditional scientific verdict."
+}

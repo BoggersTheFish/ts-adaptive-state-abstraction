@@ -1,0 +1,24 @@
+test_all_policy_inputs_have_equal_width (test_tiger.TigerTests.test_all_policy_inputs_have_equal_width) ... /workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/tensorflow_probability/python/internal/backend/jax/ops.py:684: DeprecationWarning: jax.core.pytype_aval_mappings is deprecated.
+  jax.core.pytype_aval_mappings[onp.ndarray])
+/workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/jaxopt/__init__.py:59: DeprecationWarning: JAXopt is no longer maintained. See https://docs.jax.dev/en/latest/ for alternatives.
+  warnings.warn(
+ok
+test_counter_consumes_public_observation_and_resets (test_tiger.TigerTests.test_counter_consumes_public_observation_and_resets) ... ok
+test_native_transition_accepts_traced_policy_action (test_tiger.TigerTests.test_native_transition_accepts_traced_policy_action) ... ok
+test_training_reward_scale_is_explicit_and_evaluation_raw (test_tiger.TigerTests.test_training_reward_scale_is_explicit_and_evaluation_raw) ... ERROR
+
+======================================================================
+ERROR: test_training_reward_scale_is_explicit_and_evaluation_raw (test_tiger.TigerTests.test_training_reward_scale_is_explicit_and_evaluation_raw)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/ts-adaptive-state-abstraction/research/v0.3.1/tests/test_tiger.py", line 28, in test_training_reward_scale_is_explicit_and_evaluation_raw
+    self.assertEqual(tiger.scale_training_reward(-100.,.01),-1.)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'audit031.tiger' has no attribute 'scale_training_reward'
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.338s
+
+FAILED (errors=1)
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'

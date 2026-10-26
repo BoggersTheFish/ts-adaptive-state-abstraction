@@ -1,0 +1,265 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\title{Auditing Certified Memory Selection:\\Frozen-Head Bounds, Regime Failures and Tiger Validation}
+\author{TSASA research candidate\\AI-assisted audit and experiments; author review pending}
+\date{v0.3.1 candidate --- 26 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We adversarially audit an executable finite-family state-abstraction artifact
+and test a small correction to its predictive certification procedure. The audit
+finds a semantic verification defect: derived deployment selections can be
+forged after rehashing even when their underlying rows are uncertified. We
+preserve the original records and add selection reconstruction. For frozen
+Bernoulli heads, enumerating all binary outcomes gives a conditional score range
+that is often substantially narrower than the generic paired-loss range.
+A locally frozen challenge uses twenty new seeds across thirteen
+conditions, with independently implemented targets and unseen memory horizons.
+On20\% goal noise, refined predictive deployment improves from50.04\% to
+79.97\% success. Three-parity remains near chance, while a post-certificate
+regime inversion reduces success to zero. A separate ten-seed, four-method full-action Tiger study
+finds that a public evidence counter improves on a trained memoryless baseline
+but is unreliable: mean undiscounted capped return is $-6.51$, versus $3.79$ for
+a GRU. The result is a bounded methodology and reproducibility case study,
+not a new general theory of state construction or robust POMDP learning.
+\end{abstract}
+
+\section{Question and audit stance}
+TSASA v0.3 enumerates three hundred small history programs, fits reward tables
+on proposal episodes, certifies prediction or control gains on fresh episodes,
+and evaluates selected policies on a third stream. Its strong terminal-fixture
+results require scrutiny: labels were defined by grammar primitives, fixed-lag
+controls lacked parity expressivity, and binary complementary rewards effectively
+supply supervised terminal goals. Those features are explicit scaffolding, not
+latent simulator inputs to the encoder. Nevertheless, success within a planted
+dictionary is weaker than general representation discovery.
+
+We ask whether a smaller, valid score range reduces abstention, whether
+held-out task variants reveal failure boundaries, and whether compact public
+memory is robust in an untouched external POMDP. We freeze these tests before
+confirmation and preserve every earlier artifact. No publication is performed.
+
+\section{Preservation, source audit and falsification}
+The starting commit is \texttt{f1ae00c}. Downloaded Zenodo record 21954123 is
+v0.2.0, published 15 August 2026, DOI10.5281/zenodo.21954123. Its archive and PDF
+match published checksums; all sixty-two inherited inventory entries match the
+checkout. This establishes publication byte identity, not scientific correctness.
+All 180 original v0.3 trials also regenerate exactly in this cycle. Original
+v0.1 failure and v0.2 success remain separate. The earlier eighty-job correction
+replay is inspected through preserved logs and independently recomputed stored
+scientific hashes; it is not represented as a new eighty-job retraining here.
+
+The fast v0.3 checker validates outer hashes, receipt links and summaries but
+fails to derive deployment selections from certified rows. Copying a null wait
+row into the prediction selection, setting its success to one, and recomputing
+outer hashes produces a false fast-check acceptance. The original full replay
+rejects this forgery. The correction reconstructs membership, repair status,
+price/register/name tie-breaking and aliases. All genuine original selections
+pass. A finite-value guard also rejects NaN, infinite or out-of-range scores.
+
+A second counterexample removes regeneration: repeat one fair Rademacher
+variable over 32,768 alleged episodes. On the positive realization, the gate
+repairs despite zero marginal mean, so false certification occurs with probability
+one half. This violates the assumption rather than refuting its theorem. An
+expected-failure test explicitly rejects the unsafe coverage assertion; a
+separate passing test catches known duplicate identities. IDs cannot prove
+independence when dependence is concealed.
+
+\section{Frozen-head range correction}
+Condition on proposal data $D$. The finite family, scoring rules and fitted
+heads are frozen before verification. For baseline and candidate probabilities
+$p$ and $q$, binary outcome $y$ gives paired Brier gain
+\[
+ Z=(p-y)^2-(q-y)^2.
+\]
+Enumerate both outcomes, each common action and every baseline/candidate
+probability-table row pair. Let $a_D$ and $b_D$ be the minimum and maximum,
+with outward numerical padding. Every possible verification score lies in this
+range, including scores from unseen or unreachable state pairs. Because the
+range depends only on $D$, conditional bounded-score concentration may use
+width $b_D-a_D$ rather than two. No verification extrema determine the bounds.
+This is a standard conditional Hoeffding refinement, not a new concentration
+theorem. The gate handles an explicitly declared singleton range; fitted-head ranges
+retain the outward numerical padding, including for constant fitted scores.
+
+There are 24 unary atoms and 276 pairwise XOR combinations over three public
+features, plus 17 adapted initial-vector/lag controls. Atom and control code
+lengths are eight; compositions receive seventeen. Kraft mass is
+$5317/32768<1$. For $R=260$ challenge runs we allocate
+\[
+\delta_r=\frac{.01}{2R},\qquad
+\alpha(h,c,n)=\frac{\delta_r2^{-L(h)}}{2n(n+1)}.
+\]
+Old and refined gate families each have two probe slots: four slots cover old
+prediction, refined prediction and shared control. Union over candidates,
+probes, times and runs bounds false historical-prefix certification by .01 under
+the stated contract. Both gates retain original repair .05 and retain .02
+thresholds, minimum support 512, and fixed checkpoints. This isolates the range
+correction rather than changing the acceptance target.
+
+A fixed-law interpretation additionally requires stable episode laws. Independent
+nonidentically distributed episodes can still concentrate around their prefix
+average conditional means. That statement cannot guarantee a different future
+regime, and the switching condition is expressly excluded from future-stability
+claims.
+
+\section{Fresh challenge and statistical protocol}
+Protocol digest \texttt{3aab0c15...fee3c77} was committed in \texttt{8041cc3}
+before confirmation. Source/dependency/runtime hashes and the POBAX model identity
+are retained. Development outcome runs used horizon17 and disjoint seeds.
+Twenty new seed instances draw horizons31,53 or89, permute signal features and
+increase distractor density. Targets are generated procedurally without calling
+the searched interpreter. A separate streaming implementation matches all300
+programs in tests; this is independent component validation, not a full-system
+independent implementation replication.
+
+Conditions include last-event memory, parity, two-parity composition, three-parity
+composition beyond the grammar, goal noise .20 or .35, observed symbol flips .08,
+proposal-to-verification relation reversal, a switch after75\% of verification,
+null outcomes, scarce support and shortlist sizes1 or20. Standard runs use2048
+proposal,32768 verification and4096 final episodes; scarce verification uses64.
+All runs execute once. Final evaluation never ranks or refits candidates.
+
+Two primary paired sign-direction tests use Bonferroni .025: refined-minus-old
+noisy20 success with observed mean at least .20, and Tiger counter-minus-trained-
+memoryless return with observed mean at least two. The thresholds apply to
+observed means; sign tests do not establish population mean margins. Seed-level
+$t$ intervals are descriptive. Secondary conditions, GRU differences and
+known-model references are never promoted to confirmatory tests.
+
+\section{External full-action Tiger study}
+We use pinned POBAX \cite{pobax} \texttt{tiger-alt-start}, which was absent from
+the original Simple Chain/T-Maze/RockSample suite. It has noisy listening and
+two doors, with rewards $-1$, $-100$ and $10$. Native transition, reward and
+observation tensors remain unchanged. A declared64-step cap bounds episodes.
+Two upstream compatibility defects are addressed locally: the factory selects
+the wrong class, and the native JAX decorator marks the action static. The
+adapter instantiates the supplied JAX class and calls its unchanged transition
+body without that annotation. The upstream Git checkout remains clean.
+
+Ten new seeds compare memoryless PPO, a public clipped signed-evidence counter
+plus the same MLP, native GRU PPO, and a learned latent-observation oracle.
+All use500736 actual steps,16 environments, rollout64, hidden width32,
+learning rate .00025, GAE .95, discount .95 and entropy .01. A common positive
+reward scale .01 during training was selected after poor unscaled development;
+its causal effect was not isolated, and evaluation uses raw rewards. Earlier unscaled development failures remain recorded. MLP inputs
+are padded equally; the counter is hand engineered, not discovered by the
+terminal grammar. GRU parameter count and privileged oracle information differ.
+
+Evaluation resets2048 independent episodes with a fresh seed, records the first
+complete episode for each reset, includes terminal reward and masks all later
+autoreset episodes. The metric is undiscounted capped episodic return, not a
+success probability or formal lower bound. A one-listen reactive controller and
+fixed $\pm3$ evidence-threshold controller provide known-model diagnostics;
+the latter is not a demonstrated Bayes-optimal finite-horizon solver. They are
+not equal-training-budget learned competitors.
+
+\section{Results}
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Condition & Old prediction & Refined prediction & Control\\
+\midrule
+\input{research/v0.3.1/paper/challenge-table.tex}
+\end{tabular}
+\caption{Mean terminal success over20 independent seed instances. No certified
+repair means fallback to the frozen current-observation policy.}
+\end{table}
+
+\input{research/v0.3.1/paper/primary-results.tex}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Tiger method & Mean return & Seed SD & Parameters\\
+\midrule
+\input{research/v0.3.1/paper/tiger-table.tex}
+\end{tabular}
+\caption{Native undiscounted capped return over ten training seeds. Per-seed
+means use2048 first-complete evaluation episodes.}
+\end{table}
+
+The counter's improvement over the trained memoryless baseline is insufficient
+to establish robust control: its mean is negative and its seed variance is large.
+The GRU is substantially steadier. A learned oracle also has one major training
+failure, distinguishing information access from optimization success. The
+known-model threshold controller reaches about5.21, whereas the reactive
+controller reaches about$-7.76$ and the analytic latent oracle10. These expose
+optimizer limitations; beating an underperforming learned memoryless baseline
+is not general POMDP superiority.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{research/v0.3.1/paper/results.pdf}
+\caption{Fresh challenge means and all external training-seed returns.
+External bars are descriptive seed-level95\% intervals.}
+\end{figure}
+
+At35\% goal noise, ideal Brier gain $.25-.35\cdot.65=.0225$ is below the
+fixed .05 repair target, whereas ideal control gain is .15. The differing
+certificates reflect score units and thresholds, not proof that memory is
+useless. Refined ranges can also rule out material gain for nearly constant frozen null
+heads. A retain result refers to that fitted predictor, not every possible use
+of its memory. Zero null repairs in only20 seeds would still have a two-sided
+95\% binomial upper bound about .168; this small diagnostic does not empirically
+validate a .01 global error guarantee. The guarantee rests on the conditional
+score assumptions. Certificate-prefix counts are logical evidence costs; all
+physical verification episodes were generated.
+
+\section{Prior work and surviving contribution}
+Predictive state representations \cite{psr}, finite-memory controller search
+\cite{hansen}, abstraction selection \cite{jiang}, program induction
+\cite{dreamcoder}, sequential confidence sequences \cite{howard} and
+control-relevant latent models \cite{deepmdp} all precede this artifact.
+Primary-source retrieval corrects Hansen's venue from AAAI to UAI and distinguishes
+preprint deposit from original publication dates. The retrieved DreamCoder
+preprint title differs from the earlier conference citation; an inaccessible
+publisher DOI is not described as verified.
+
+The surviving contribution is an auditable finite-family methodology case study:
+a concrete semantic verifier defect and repair, an elementary valid range
+refinement, independent-instance falsification, and external negative/positive
+evidence. We do not claim first-ever program induction, a new concentration
+theorem, unrestricted construction, or competitive recurrent learning.
+
+\section{Limitations and publication assessment}
+The grammar remains finite and investigator designed. Independent targets reduce
+implementation coupling but do not constitute broad benchmark generalization.
+The external counter is selected by the investigator rather than constructed
+and certified by the terminal grammar. PPO budget and common hyperparameters
+are comparable but do not ensure equally optimized methods. The sign tests
+assess direction, not a large population margin. Local commits and hashes do
+not authenticate external preregistration. Exact replay is not fresh statistical
+replication, and neither is full independent implementation replication.
+
+The candidate supports an audit/methodology report with a conditional publication
+verdict. Stronger representation-discovery or competitive-control claims are
+not ready. An independently tuned external benchmark with new holdouts, and
+actual constructed/certified external controllers, would most change confidence.
+Author and independent scientific review remain necessary; no deposit, final
+release or merge has been performed. Reproduction instructions, raw outputs,
+source hashes, falsification tests and a separate inventory accompany the paper.
+
+\begin{thebibliography}{9}
+\bibitem{psr} M. L. Littman, R. S. Sutton, S. Singh. Predictive representations of
+state. NeurIPS,2001.
+\bibitem{hansen} E. A. Hansen. Solving POMDPs by searching in policy space.
+UAI,211--219,1998. Author archive arXiv:1301.7380.
+\bibitem{jiang} N. Jiang, A. Kulesza, S. Singh. Abstraction selection in model-based
+reinforcement learning. PMLR37:179--188,2015.
+\bibitem{dreamcoder} K. Ellis et al. DreamCoder: Growing generalizable,
+interpretable knowledge with wake-sleep Bayesian program learning.
+arXiv:2006.08381,2020.
+\bibitem{howard} S. R. Howard et al. Time-uniform, nonparametric, nonasymptotic
+confidence sequences. Annals of Statistics49(2):1055--1080,2021.
+DOI:10.1214/20-AOS1991.
+\bibitem{deepmdp} C. Gelada et al. DeepMDP: Learning continuous latent space models
+for representation learning. PMLR97:2170--2179,2019.
+\bibitem{pobax} R. Y. Tao et al. Benchmarking partial observability in reinforcement
+learning with a suite of memory-improvable domains. arXiv:2508.00046,2025.
+\end{thebibliography}
+\end{document}

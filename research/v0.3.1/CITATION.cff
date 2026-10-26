@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Research candidate only. Author review of citation and contribution statements is pending; no new DOI or publication is asserted."
+type: software
+title: "Auditing Certified Memory Selection: Frozen-Head Bounds, Regime Failures and Tiger Validation"
+version: "0.3.1-audit-candidate"
+authors:
+  - family-names: Michalek
+    given-names: Ben
+repository-code: "https://github.com/BoggersTheFish/ts-adaptive-state-abstraction"
+license: MIT
+keywords:
+  - reproducibility audit
+  - partial observability
+  - bounded score certification
+  - negative results

@@ -1,0 +1,2 @@
+9f81f5ee677d16765c45ab3d5da277ede33779d677494a7c5f2000c33d88090c  ts-adaptive-state-abstraction-v0.2.0.tar.gz
+2a5abfec1e1b5133d4acd6e5fc45007f8504b663be5a8f5c237c336e9892e714  TSASA_paper_v0.2.0.pdf

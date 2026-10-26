@@ -1,0 +1,22 @@
+{
+  "observed_utc": "2026-10-26T11:19:27.184211+00:00",
+  "cgroup_cpu_max": "400000 100000",
+  "cgroup_memory_max": "34359738368",
+  "processes": [
+    {
+      "pid": 4797,
+      "module": "audit031.run",
+      "VmRSS": "380068 kB",
+      "VmHWM": "531504 kB",
+      "threads": "9"
+    },
+    {
+      "pid": 4798,
+      "module": "audit031.run",
+      "VmRSS": "1060736 kB",
+      "VmHWM": "1073936 kB",
+      "threads": "35"
+    }
+  ],
+  "note": "In-flight snapshots, not final per-job peaks. Per-run wall times and exact budgets are separately recorded."
+}

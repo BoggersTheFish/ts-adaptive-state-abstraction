@@ -1,0 +1,101 @@
+{
+  "retrieved_utc": "2026-10-26T10:55:08.900396+00:00",
+  "sources": [
+    {
+      "name": "jiang2015",
+      "url": "https://proceedings.mlr.press/v37/jiang15.html",
+      "exit": 0,
+      "error": "",
+      "bytes": 16215,
+      "sha256": "2345e2d254aab71c39d79ee1862f1c9f78a57bc0428335c47211c13472430681"
+    },
+    {
+      "name": "abel2016",
+      "url": "https://proceedings.mlr.press/v48/abel16.html",
+      "exit": 0,
+      "error": "",
+      "bytes": 16368,
+      "sha256": "23002b1133adbbe0e864fd33d345be66098ddc20bacaf8b20a11a76155032582"
+    },
+    {
+      "name": "howard2021",
+      "url": "https://arxiv.org/abs/1810.08240",
+      "exit": 0,
+      "error": "",
+      "bytes": 44547,
+      "sha256": "9096955bf4c9bc0df429795ae4c3e6db215448351e82a6e72626c8bda3c5c1b9"
+    },
+    {
+      "name": "dreamcoder",
+      "url": "https://arxiv.org/abs/2006.08381",
+      "exit": 0,
+      "error": "",
+      "bytes": 44145,
+      "sha256": "8b0d7997beaca58f76d4ade1a38d41a1bf32416015b03a7f7d24c884f4264d8c"
+    },
+    {
+      "name": "pobax",
+      "url": "https://arxiv.org/abs/2508.00046",
+      "exit": 0,
+      "error": "",
+      "bytes": 45341,
+      "sha256": "8dd9e5f8a1f748d9cb07f3e279866bf09253de57e7e1f7fdad11b19e0f7e6661"
+    },
+    {
+      "name": "control_deepmdp",
+      "url": "https://proceedings.mlr.press/v97/gelada19a.html",
+      "exit": 0,
+      "error": "",
+      "bytes": 15439,
+      "sha256": "08cb39e1970a31bab9641a857b62d30c6bbbadce85a330b34103684246d76f4a"
+    },
+    {
+      "name": "psr2001",
+      "url": "https://proceedings.neurips.cc/paper/2001/hash/1e6e0a04d20f50967c64dac2d639a577-Abstract.html",
+      "exit": 22,
+      "error": "curl: (22) The requested URL returned error: 404",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "hansen1998",
+      "url": "https://arxiv.org/abs/1301.7380",
+      "exit": 0,
+      "error": "",
+      "bytes": 39986,
+      "sha256": "5e9521bd881550c3f7c245b147d6396f3626df342cae9f4ff116ec4a0c463b50"
+    },
+    {
+      "name": "bisimulation2004",
+      "url": "https://arxiv.org/abs/1207.4114",
+      "exit": 0,
+      "error": "",
+      "bytes": 40051,
+      "sha256": "ed0fbb41eae587e2b6ae3eb3c50052a95cf630fdfcfb9ccb5d821e7be6e7c002"
+    },
+    {
+      "name": "ts-adaptive-state-abstraction-v0.2.0.tar.gz",
+      "url": "https://zenodo.org/api/records/21954123/files/ts-adaptive-state-abstraction-v0.2.0.tar.gz/content",
+      "exit": 0,
+      "error": "",
+      "bytes": 4168006,
+      "sha256": "9f81f5ee677d16765c45ab3d5da277ede33779d677494a7c5f2000c33d88090c"
+    },
+    {
+      "name": "TSASA-v0.2.0-SHA256SUMS.txt",
+      "url": "https://zenodo.org/api/records/21954123/files/TSASA-v0.2.0-SHA256SUMS.txt/content",
+      "exit": 0,
+      "error": "",
+      "bytes": 199,
+      "sha256": "05132976a5122dbe24d1015f68769f988b2e5363c94c62cdef42be7ba142a531"
+    },
+    {
+      "name": "TSASA_paper_v0.2.0.pdf",
+      "url": "https://zenodo.org/api/records/21954123/files/TSASA_paper_v0.2.0.pdf/content",
+      "exit": 0,
+      "error": "",
+      "bytes": 271759,
+      "sha256": "2a5abfec1e1b5133d4acd6e5fc45007f8504b663be5a8f5c237c336e9892e714"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "title": "Auditing Certified Memory Selection: Frozen-Head Bounds, Regime Failures and Tiger Validation",
+  "creators": [
+    {
+      "name": "Michalek, Ben"
+    }
+  ],
+  "version": "0.3.1-audit-candidate",
+  "license": "mit",
+  "description": "Proposed audit/methodology update for author review. Preserves original TSASA publication and v0.3 evidence, demonstrates a semantic verification defect and correction, tests conditional finite-head Brier bounds on 260 fresh challenge instances, and reports 40 full-action external Tiger PPO runs with important expressivity, regime-transfer and optimizer failures. No new general state-discovery, concentration theorem, competitive POMDP learning or external automatic construction claim. AI-assisted audit, engineering and independent-context automated review disclosed.",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21954123",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "reproducibility audit",
+    "partial observability",
+    "bounded score certification",
+    "negative results",
+    "finite memory"
+  ],
+  "notes": "PROPOSED METADATA ONLY. Original record identity verified. New authorship, version relationship, novelty and scope require author/human scientific review. No deposit, public release or publication has been created. CONDITIONAL publication verdict."
+}

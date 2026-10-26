@@ -1,0 +1,250 @@
+{
+  "files": [
+    {
+      "path": "70001-memoryless.json",
+      "sha256": "2d326bbfe7a96085acbfc0b66e3e76f7e5d472fe1b2053b90900f0fa7e5dc806"
+    },
+    {
+      "path": "70001-counter.json",
+      "sha256": "81e8b252aa0640d497610c47c32cfa6f416d86b3c4a71c595e8eff3a76b8db7a"
+    },
+    {
+      "path": "70001-gru.json",
+      "sha256": "fc309ebdcc209f3e1d5f5c5c7d8fd39dbd28715febb327eccd77fba49d4d557c"
+    },
+    {
+      "path": "70001-oracle.json",
+      "sha256": "e034353b163d37701c788b3c4d295e350d3dfff7f70be9e51eb48d615f65466f"
+    },
+    {
+      "path": "70002-memoryless.json",
+      "sha256": "3d5983cdc3bfc854eb386532f1fe7327713d14ef97589511ca3ac511161a21b2"
+    },
+    {
+      "path": "70002-counter.json",
+      "sha256": "a2260ba263d66f9f5a765179f732835d3d71352bea3a5e74c48c9e74249e1d74"
+    },
+    {
+      "path": "70002-gru.json",
+      "sha256": "d089d77e5f8a7de5af7f65385c67bdc49f5d73a1b58075b555309e66bb698464"
+    },
+    {
+      "path": "70002-oracle.json",
+      "sha256": "f8961dabb347d00acf9f04b5615499404c07a22c194b324239278c247df5913f"
+    },
+    {
+      "path": "70003-memoryless.json",
+      "sha256": "b9d90ba778b71c557cf56e140c84f71b0b5130fb8cbfac3625c29eb6f312cb7a"
+    },
+    {
+      "path": "70003-counter.json",
+      "sha256": "7237be587db2f12405c01053566a3df7fe89ecfa7a58a52cb93286049c5319b0"
+    },
+    {
+      "path": "70003-gru.json",
+      "sha256": "8dbd89bdb5d1cc97a0ead6bc79eaa1961eeaa4cbee68597ecca6f61917ac56c4"
+    },
+    {
+      "path": "70003-oracle.json",
+      "sha256": "88d9b2560939af744bfb0950394826699dc3d4c9fa94f421155ab41b89e893ee"
+    },
+    {
+      "path": "70004-memoryless.json",
+      "sha256": "88447b2d02924c11b7d179a1c2d537961a1a62083b524e7839fcf375333d3dc0"
+    },
+    {
+      "path": "70004-counter.json",
+      "sha256": "8f6f38276e395086ac7dbca3e7c1a7d45b7ae38a185783c860fa14fc9f6850c7"
+    },
+    {
+      "path": "70004-gru.json",
+      "sha256": "f62ed0c6ffbfdbac4d9f3536d65cd05cfcec83b90f2b3ac15b27e23d5161b17b"
+    },
+    {
+      "path": "70004-oracle.json",
+      "sha256": "9c9d9a697cd5778237d129906794989ba7bcb7cf4bfb996207b31090d1226b76"
+    },
+    {
+      "path": "70005-memoryless.json",
+      "sha256": "ce65c4cb034a0a18d982fe4a112cbca7f544a7d70c6e94c7f1b6e9ab9b5d8cec"
+    },
+    {
+      "path": "70005-counter.json",
+      "sha256": "03eab26dab662d3b81289d6a04a7a8a99ec99a2e18b3c84e9c3bda09a0befa26"
+    },
+    {
+      "path": "70005-gru.json",
+      "sha256": "0bd2434353c85d046180c803c3e0087eaad37e265ec9e44fefe9ab8ec0719c47"
+    },
+    {
+      "path": "70005-oracle.json",
+      "sha256": "3d52a6a85a0f761a5729699986cc81482140f6578f427a7b5aa7a32419b4d8e7"
+    },
+    {
+      "path": "70006-memoryless.json",
+      "sha256": "c703e91ab137831152dd45368ac7d40c9374b3d27074881ac83a15c9d3bdb612"
+    },
+    {
+      "path": "70006-counter.json",
+      "sha256": "44f21ea9e71f2a743e36e130761dcd20246cabdab742b0451f52765421106be6"
+    },
+    {
+      "path": "70006-gru.json",
+      "sha256": "f0d0fdfef7d26a627ab5b26215d3a35afef7d8f978e477a37f334fe0e0d20815"
+    },
+    {
+      "path": "70006-oracle.json",
+      "sha256": "3771c32f6dc8313efc38f4c9721f1f39bf369b2fef697d9cdf5bbdebb8aae759"
+    },
+    {
+      "path": "70007-memoryless.json",
+      "sha256": "b1f6a87675ec0ab540b89911058b3992e6ac5b2aab7b15dc9fae8fada2151fbf"
+    },
+    {
+      "path": "70007-counter.json",
+      "sha256": "7898c621737ed0035eb079ad144e3a5cb0df1ba0bbb939e6df6564329a7f98f3"
+    },
+    {
+      "path": "70007-gru.json",
+      "sha256": "04dcd43106b3111c6466935677170d0f6601965139b8572564949e754ef0dda4"
+    },
+    {
+      "path": "70007-oracle.json",
+      "sha256": "ae899878c4488b25184aeb53e5cac37988a736b4199118995c37a1ff61dbaf3b"
+    },
+    {
+      "path": "70008-memoryless.json",
+      "sha256": "839f3d01b8bbea0c651a0911af894b4164e4bd4438ea83c23c58973edc629525"
+    },
+    {
+      "path": "70008-counter.json",
+      "sha256": "972284c27ff95495aadcd76b3fb33668d6263738bc221dbfbeeb86a7055393bb"
+    },
+    {
+      "path": "70008-gru.json",
+      "sha256": "aecc45d85f832350e1b9335482abf5c0267eda03fb81108da063405b2aaf6cf4"
+    },
+    {
+      "path": "70008-oracle.json",
+      "sha256": "48dd800f3bf6c8e6731d1a4eb59cf8b62d098a8cae2af2e0001ae14abcf1dbfe"
+    },
+    {
+      "path": "70009-memoryless.json",
+      "sha256": "85de42fe463d2e919708f726a6382c2045e40133b8c859e928ff8a2c4fc1ddd0"
+    },
+    {
+      "path": "70009-counter.json",
+      "sha256": "307752b013edb07c12016e286e3fbcb752703c3f388c6541e34aed0f3eac48b1"
+    },
+    {
+      "path": "70009-gru.json",
+      "sha256": "0e02827a6359c6feca5ec1954886fbc3c6a498abf0dce0fb39e2decdb988392a"
+    },
+    {
+      "path": "70009-oracle.json",
+      "sha256": "f85f372b6cc6c1428e78d1a02748ce710329a45f26dbefa55050974f3bbdcab3"
+    },
+    {
+      "path": "70010-memoryless.json",
+      "sha256": "2118024d4cba130777dd5515b87363ef2a7d943515d246f0eb3a736d251c46af"
+    },
+    {
+      "path": "70010-counter.json",
+      "sha256": "a7f58862c8c824a66c288a66d363b22b0b6a1c1a1547d89445be81af23d93e61"
+    },
+    {
+      "path": "70010-gru.json",
+      "sha256": "130dd825808e275c98d17b76141773c703d61d2afd5d16d6b7c9401290122cc1"
+    },
+    {
+      "path": "70010-oracle.json",
+      "sha256": "1a50231f1165f005cb7c59b6dfd62929ce7ac103e0ba1c6a248092ee66c8e770"
+    },
+    {
+      "path": "references.json",
+      "sha256": "61845b5fdf4e36c945db67a81343143c6adc7f5ad50a8a19d2f8c0a20a7329af"
+    }
+  ],
+  "part": "tiger",
+  "protocol_sha256": "3aab0c15bdd2d8466459fa38d5be2a3a441cd71b6f6236f646a002f68fee3c77",
+  "run_count": 40,
+  "schema": "tsasa-audit031-experiment",
+  "sha256": "d769be4aae4aa13d4c3270bee1c0629e03b6171d99262520eaacb1f2370ccdbf",
+  "summary": {
+    "counter_minus_gru": {
+      "descriptive_t95": [
+        -21.960708938791523,
+        1.359634720041523
+      ],
+      "mean": -10.300537109375,
+      "n": 10,
+      "nonzero": 10,
+      "one_sided_sign_p": 0.828125,
+      "positive": 4,
+      "seed_sd": 16.299796272456316
+    },
+    "counter_minus_memoryless": {
+      "descriptive_t95": [
+        10.852264859568418,
+        35.397344515431584
+      ],
+      "mean": 23.1248046875,
+      "n": 10,
+      "nonzero": 10,
+      "one_sided_sign_p": 0.0009765625,
+      "positive": 10,
+      "seed_sd": 17.155827707120583
+    },
+    "methods": {
+      "counter": {
+        "descriptive_t95": [
+          -18.207582322063775,
+          5.190492478313775
+        ],
+        "mean": -6.508544921875,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 0.171875,
+        "positive": 7,
+        "seed_sd": 16.354126594073207
+      },
+      "gru": {
+        "descriptive_t95": [
+          3.59232406129684,
+          3.99166031370316
+        ],
+        "mean": 3.7919921875,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 0.0009765625,
+        "positive": 10,
+        "seed_sd": 0.2791167940599262
+      },
+      "memoryless": {
+        "descriptive_t95": [
+          -45.85002718421801,
+          -13.416672034531995
+        ],
+        "mean": -29.633349609375,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 1.0,
+        "positive": 0,
+        "seed_sd": 22.66935209472629
+      },
+      "oracle": {
+        "descriptive_t95": [
+          -2.4696276117996803,
+          14.82460808054968
+        ],
+        "mean": 6.177490234375,
+        "n": 10,
+        "nonzero": 10,
+        "one_sided_sign_p": 0.0107421875,
+        "positive": 9,
+        "seed_sd": 12.087837237611405
+      }
+    },
+    "primary_gate": true
+  }
+}

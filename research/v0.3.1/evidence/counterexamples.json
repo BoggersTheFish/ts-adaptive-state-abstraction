@@ -1,0 +1,27 @@
+{
+  "duplicated_episode_counterexample": {
+    "boundary": "This violates episode regeneration; it is not a counterexample under the actual original sampler.",
+    "claimed_delta_if_independence_wrongly_assumed": 0.01,
+    "conditional_on_X_plus1": {
+      "decision": "repair",
+      "estimate": {
+        "code_length_bits": 8,
+        "empirical_gain": 1.0,
+        "episode_count": 32768,
+        "lower_confidence_bound": 0.9555777870512366,
+        "pointwise_alpha_spend": 1.8189338940886394e-14,
+        "prior_weight": 0.00390625,
+        "radius": 0.04442221294876339,
+        "upper_confidence_bound": 1.0
+      },
+      "reason": "held_out_episode_gain_certified"
+    },
+    "construction": "One fair Rademacher X repeated32768 times; marginal mean0",
+    "duplicate_identity_guard_rejects": true,
+    "false_certification_probability": 0.5
+  },
+  "semantic_forgery": {
+    "corrected_rejects": true,
+    "original_accepts": true
+  }
+}

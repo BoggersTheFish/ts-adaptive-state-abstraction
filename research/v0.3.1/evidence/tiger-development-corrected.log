@@ -1,0 +1,40 @@
+DEVELOPMENT memoryless
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/workspace/ts-adaptive-state-abstraction/research/v0.3.1/audit031/tiger.py", line 104, in train
+    output=jax.jit(function)(_hparams(budget),jax.random.PRNGKey(seed))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/external/pobax/pobax/algos/ppo.py", line 416, in train
+    runner_state, metric = jax.lax.scan(
+                           ^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/external/pobax/pobax/algos/ppo.py", line 295, in _update_step
+    runner_state, traj_batch = jax.lax.scan(
+                               ^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/external/pobax/pobax/algos/ppo.py", line 130, in env_step
+    obsv, env_state, reward, done, info = env.step(rng_step, env_state, action, env_params)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/external/pobax/pobax/envs/wrappers/observation.py", line 17, in step
+    obs, env_state, reward, done, info = self._env.step(
+                                         ^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/external/pobax/pobax/envs/wrappers/gymnax.py", line 154, in step
+    obs, env_state, reward, done, info = self._env.step(
+                                         ^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/external/pobax/pobax/envs/wrappers/gymnax.py", line 215, in step
+    obs_st, env_state_st, reward, done_env, info = self._env.step(
+                                                   ^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/external/pobax/pobax/envs/wrappers/gymnax.py", line 615, in step
+    obs, state, reward, done, info = self._env.step(
+                                     ^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/research/v0.3.1/audit031/tiger.py", line 45, in step
+    obs,raw,reward,done,info=self._env.step(key,state.raw,action,params)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/gymnax/environments/environment.py", line 49, in step
+    obs_st, state_st, reward, done, info = self.step_env(
+                                           ^^^^^^^^^^^^^^
+ValueError: Non-hashable static arguments are not supported. An error occurred while trying to hash an object of type <class 'jax._src.interpreters.partial_eval.DynamicJaxprTracer'>, JitTracer(int32[]). The error was:
+TypeError: unhashable type: 'DynamicJaxprTracer'
+
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

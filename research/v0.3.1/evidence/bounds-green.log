@@ -1,0 +1,10 @@
+test_constant_score_is_handled_without_invalid_radius (test_bounds.BoundsTests.test_constant_score_is_handled_without_invalid_radius) ... ok
+test_frozen_head_bounds_cover_every_binary_outcome (test_bounds.BoundsTests.test_frozen_head_bounds_cover_every_binary_outcome) ... ok
+test_nonfinite_scores_and_duplicate_episode_ids_rejected (test_bounds.BoundsTests.test_nonfinite_scores_and_duplicate_episode_ids_rejected) ... ok
+test_selecting_uncertified_row_is_rejected_even_after_rehash (test_bounds.BoundsTests.test_selecting_uncertified_row_is_rejected_even_after_rehash) ... ok
+test_small_known_score_range_reduces_conservative_abstention (test_bounds.BoundsTests.test_small_known_score_range_reduces_conservative_abstention) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.122s
+
+OK

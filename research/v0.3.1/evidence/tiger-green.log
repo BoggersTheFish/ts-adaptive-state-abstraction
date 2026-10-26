@@ -1,0 +1,15 @@
+test_all_policy_inputs_have_equal_width (test_tiger.TigerTests.test_all_policy_inputs_have_equal_width) ... /workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/tensorflow_probability/python/internal/backend/jax/ops.py:684: DeprecationWarning: jax.core.pytype_aval_mappings is deprecated.
+  jax.core.pytype_aval_mappings[onp.ndarray])
+/workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/jaxopt/__init__.py:59: DeprecationWarning: JAXopt is no longer maintained. See https://docs.jax.dev/en/latest/ for alternatives.
+  warnings.warn(
+ok
+test_counter_consumes_public_observation_and_resets (test_tiger.TigerTests.test_counter_consumes_public_observation_and_resets) ... ok
+test_native_transition_accepts_traced_policy_action (test_tiger.TigerTests.test_native_transition_accepts_traced_policy_action) ... ok
+test_training_reward_scale_is_explicit_and_evaluation_raw (test_tiger.TigerTests.test_training_reward_scale_is_explicit_and_evaluation_raw) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.969s
+
+OK
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'

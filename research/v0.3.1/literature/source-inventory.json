@@ -1,0 +1,82 @@
+[
+  {
+    "path": "sources/TSASA-v0.2.0-SHA256SUMS.txt",
+    "bytes": 199,
+    "sha256": "05132976a5122dbe24d1015f68769f988b2e5363c94c62cdef42be7ba142a531"
+  },
+  {
+    "path": "sources/TSASA_paper_v0.2.0.pdf",
+    "bytes": 271759,
+    "sha256": "2a5abfec1e1b5133d4acd6e5fc45007f8504b663be5a8f5c237c336e9892e714"
+  },
+  {
+    "path": "sources/abel2016.html",
+    "bytes": 16368,
+    "sha256": "23002b1133adbbe0e864fd33d345be66098ddc20bacaf8b20a11a76155032582"
+  },
+  {
+    "path": "sources/bisimulation2004.html",
+    "bytes": 40051,
+    "sha256": "ed0fbb41eae587e2b6ae3eb3c50052a95cf630fdfcfb9ccb5d821e7be6e7c002"
+  },
+  {
+    "path": "sources/control_deepmdp.html",
+    "bytes": 15439,
+    "sha256": "08cb39e1970a31bab9641a857b62d30c6bbbadce85a330b34103684246d76f4a"
+  },
+  {
+    "path": "sources/dreamcoder.html",
+    "bytes": 44145,
+    "sha256": "8b0d7997beaca58f76d4ade1a38d41a1bf32416015b03a7f7d24c884f4264d8c"
+  },
+  {
+    "path": "sources/hansen1998.html",
+    "bytes": 39986,
+    "sha256": "5e9521bd881550c3f7c245b147d6396f3626df342cae9f4ff116ec4a0c463b50"
+  },
+  {
+    "path": "sources/howard2021.html",
+    "bytes": 44547,
+    "sha256": "9096955bf4c9bc0df429795ae4c3e6db215448351e82a6e72626c8bda3c5c1b9"
+  },
+  {
+    "path": "sources/jiang2015.html",
+    "bytes": 16215,
+    "sha256": "2345e2d254aab71c39d79ee1862f1c9f78a57bc0428335c47211c13472430681"
+  },
+  {
+    "path": "sources/neurips2001-index.html",
+    "bytes": 106920,
+    "sha256": "87a5ce6ed1e16b857a66a7ebafe86f2defd847421fad3b7ea4c6447c4e47cff0"
+  },
+  {
+    "path": "sources/pobax.html",
+    "bytes": 45341,
+    "sha256": "8dd9e5f8a1f748d9cb07f3e279866bf09253de57e7e1f7fdad11b19e0f7e6661"
+  },
+  {
+    "path": "sources/psr2001.html",
+    "bytes": 10263,
+    "sha256": "71da733c97c3e4d8ea8c63cc15c843161e3c806b00e4225397cbf39dde410ecb"
+  },
+  {
+    "path": "sources/psr2001.pdf",
+    "bytes": 797664,
+    "sha256": "0d9199d40bab3dc468fb95e52d5e4bf9a78e07c6a63250397d336bda215d17b8"
+  },
+  {
+    "path": "sources/psr2001.txt",
+    "bytes": 21883,
+    "sha256": "6f213159968219eb602b23090efba57764b3e41da10ffac2aded9472374614a3"
+  },
+  {
+    "path": "sources/ts-adaptive-state-abstraction-v0.2.0.tar.gz",
+    "bytes": 4168006,
+    "sha256": "9f81f5ee677d16765c45ab3d5da277ede33779d677494a7c5f2000c33d88090c"
+  },
+  {
+    "path": "sources/zenodo-record-21954123.json",
+    "bytes": 6514,
+    "sha256": "9d64ebb874b47837697de36da46a4a4ba89b8a316ace3b08c1975037a81f1a7d"
+  }
+]

@@ -1,0 +1,585 @@
+{
+  "archive_sha256": "9f81f5ee677d16765c45ab3d5da277ede33779d677494a7c5f2000c33d88090c",
+  "published_checksums": "9f81f5ee677d16765c45ab3d5da277ede33779d677494a7c5f2000c33d88090c  ts-adaptive-state-abstraction-v0.2.0.tar.gz\n2a5abfec1e1b5133d4acd6e5fc45007f8504b663be5a8f5c237c336e9892e714  TSASA_paper_v0.2.0.pdf\n",
+  "zenodo_md5_checks": [
+    {
+      "name": "ts-adaptive-state-abstraction-v0.2.0.tar.gz",
+      "matches": true
+    },
+    {
+      "name": "TSASA-v0.2.0-SHA256SUMS.txt",
+      "matches": true
+    },
+    {
+      "name": "TSASA_paper_v0.2.0.pdf",
+      "matches": true
+    }
+  ],
+  "extracted_directory": "/tmp/tsasa-zenodo-audit-e1u_vlky",
+  "manifests": [
+    "ts-adaptive-state-abstraction-v0.2.0/release/manifest.json"
+  ],
+  "archive_manifest_checks": [
+    {
+      "path": "CITATION.cff",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "CLAIM.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "LICENSE",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "README.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "REPRODUCE.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "RESULTS.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "artifacts/development/tmaze-policy-matrix.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "artifacts/posthoc/tmaze-optimizer-diagnostic.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "artifacts/sealed-correction/result.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "artifacts/sealed/result.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "external/pobax-a5e1d62.bundle",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "figures/rocksample-feasibility.pdf",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "figures/rocksample-feasibility.png",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "figures/sealed-parent-and-correction.pdf",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "figures/sealed-parent-and-correction.png",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "figures/tmaze-correction-success.pdf",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "figures/tmaze-correction-success.png",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "output/pdf/TSASA_paper_v0.2.0.pdf",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "paper/episode_regeneration_theorem.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "paper/main.tex",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "paper/novelty_matrix.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "protocol/AMENDMENT_001.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "protocol/CORRECTION_V0_2.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "protocol/DEVELOPMENT_PROTOCOL.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "protocol/EVALUATION_PROTOCOL.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "protocol/correction_v0_2.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "protocol/development.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "protocol/evaluation.json",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "pyproject.toml",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "release/REPRODUCTION_REPORT.md",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "requirements-pobax-lock.txt",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/make_archive.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/make_figures.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/release_manifest.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/run_correction.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/run_development.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/run_sealed.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "scripts/tamper_test.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/__init__.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/ablations.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/benchmark.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/canonical.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/cli.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/correction.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/episode_cs.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/lifecycle.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/pobax_envs.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/ppo_runner.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/programs.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/receipts.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/rocksample.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/sealed.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/simple_chain.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/tmaze_verifier.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "src/tsasa/verify.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "tests/test_ablations.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "tests/test_core.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "tests/test_lifecycle.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "tests/test_rocksample.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "tests/test_simple_chain.py",
+      "exists": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "tests/test_tmaze_verifier.py",
+      "exists": true,
+      "sha256_matches": true
+    }
+  ],
+  "archive_manifest_byte_identical_to_checkout": true,
+  "checkout_vs_original": [
+    {
+      "path": "CITATION.cff",
+      "matches_original": true
+    },
+    {
+      "path": "CLAIM.md",
+      "matches_original": true
+    },
+    {
+      "path": "LICENSE",
+      "matches_original": true
+    },
+    {
+      "path": "README.md",
+      "matches_original": true
+    },
+    {
+      "path": "REPRODUCE.md",
+      "matches_original": true
+    },
+    {
+      "path": "RESULTS.md",
+      "matches_original": true
+    },
+    {
+      "path": "artifacts/development/tmaze-policy-matrix.json",
+      "matches_original": true
+    },
+    {
+      "path": "artifacts/posthoc/tmaze-optimizer-diagnostic.json",
+      "matches_original": true
+    },
+    {
+      "path": "artifacts/sealed-correction/result.json",
+      "matches_original": true
+    },
+    {
+      "path": "artifacts/sealed/result.json",
+      "matches_original": true
+    },
+    {
+      "path": "external/pobax-a5e1d62.bundle",
+      "matches_original": true
+    },
+    {
+      "path": "figures/rocksample-feasibility.pdf",
+      "matches_original": true
+    },
+    {
+      "path": "figures/rocksample-feasibility.png",
+      "matches_original": true
+    },
+    {
+      "path": "figures/sealed-parent-and-correction.pdf",
+      "matches_original": true
+    },
+    {
+      "path": "figures/sealed-parent-and-correction.png",
+      "matches_original": true
+    },
+    {
+      "path": "figures/tmaze-correction-success.pdf",
+      "matches_original": true
+    },
+    {
+      "path": "figures/tmaze-correction-success.png",
+      "matches_original": true
+    },
+    {
+      "path": "output/pdf/TSASA_paper_v0.2.0.pdf",
+      "matches_original": true
+    },
+    {
+      "path": "paper/episode_regeneration_theorem.md",
+      "matches_original": true
+    },
+    {
+      "path": "paper/main.tex",
+      "matches_original": true
+    },
+    {
+      "path": "paper/novelty_matrix.md",
+      "matches_original": true
+    },
+    {
+      "path": "protocol/AMENDMENT_001.md",
+      "matches_original": true
+    },
+    {
+      "path": "protocol/CORRECTION_V0_2.md",
+      "matches_original": true
+    },
+    {
+      "path": "protocol/DEVELOPMENT_PROTOCOL.md",
+      "matches_original": true
+    },
+    {
+      "path": "protocol/EVALUATION_PROTOCOL.md",
+      "matches_original": true
+    },
+    {
+      "path": "protocol/correction_v0_2.json",
+      "matches_original": true
+    },
+    {
+      "path": "protocol/development.json",
+      "matches_original": true
+    },
+    {
+      "path": "protocol/evaluation.json",
+      "matches_original": true
+    },
+    {
+      "path": "pyproject.toml",
+      "matches_original": true
+    },
+    {
+      "path": "release/REPRODUCTION_REPORT.md",
+      "matches_original": true
+    },
+    {
+      "path": "requirements-pobax-lock.txt",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/make_archive.py",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/make_figures.py",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/release_manifest.py",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/run_correction.py",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/run_development.py",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/run_sealed.py",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/tamper_test.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/__init__.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/ablations.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/benchmark.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/canonical.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/cli.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/correction.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/episode_cs.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/lifecycle.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/pobax_envs.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/ppo_runner.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/programs.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/receipts.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/rocksample.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/sealed.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/simple_chain.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/tmaze_verifier.py",
+      "matches_original": true
+    },
+    {
+      "path": "src/tsasa/verify.py",
+      "matches_original": true
+    },
+    {
+      "path": "tests/test_ablations.py",
+      "matches_original": true
+    },
+    {
+      "path": "tests/test_core.py",
+      "matches_original": true
+    },
+    {
+      "path": "tests/test_lifecycle.py",
+      "matches_original": true
+    },
+    {
+      "path": "tests/test_rocksample.py",
+      "matches_original": true
+    },
+    {
+      "path": "tests/test_simple_chain.py",
+      "matches_original": true
+    },
+    {
+      "path": "tests/test_tmaze_verifier.py",
+      "matches_original": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+test_all_policy_inputs_have_equal_width (test_tiger.TigerTests.test_all_policy_inputs_have_equal_width) ... /workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/tensorflow_probability/python/internal/backend/jax/ops.py:684: DeprecationWarning: jax.core.pytype_aval_mappings is deprecated.
+  jax.core.pytype_aval_mappings[onp.ndarray])
+/workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/jaxopt/__init__.py:59: DeprecationWarning: JAXopt is no longer maintained. See https://docs.jax.dev/en/latest/ for alternatives.
+  warnings.warn(
+ok
+test_counter_consumes_public_observation_and_resets (test_tiger.TigerTests.test_counter_consumes_public_observation_and_resets) ... ok
+test_native_transition_accepts_traced_policy_action (test_tiger.TigerTests.test_native_transition_accepts_traced_policy_action) ... ERROR
+
+======================================================================
+ERROR: test_native_transition_accepts_traced_policy_action (test_tiger.TigerTests.test_native_transition_accepts_traced_policy_action)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/ts-adaptive-state-abstraction/research/v0.3.1/tests/test_tiger.py", line 23, in test_native_transition_accepts_traced_policy_action
+    out=jax.jit(lambda key,state,action:env.step(key,state,action,params))(jax.random.PRNGKey(5),state,jax.numpy.array(0))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/research/v0.3.1/tests/test_tiger.py", line 23, in <lambda>
+    out=jax.jit(lambda key,state,action:env.step(key,state,action,params))(jax.random.PRNGKey(5),state,jax.numpy.array(0))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/research/v0.3.1/audit031/tiger.py", line 45, in step
+    obs,raw,reward,done,info=self._env.step(key,state.raw,action,params)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/gymnax/environments/environment.py", line 49, in step
+    obs_st, state_st, reward, done, info = self.step_env(
+                                           ^^^^^^^^^^^^^^
+ValueError: Non-hashable static arguments are not supported. An error occurred while trying to hash an object of type <class 'jax._src.interpreters.partial_eval.DynamicJaxprTracer'>, JitTracer(~int32[]). The error was:
+TypeError: unhashable type: 'DynamicJaxprTracer'
+
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.264s
+
+FAILED (errors=1)
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'

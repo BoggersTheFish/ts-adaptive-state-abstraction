@@ -1,0 +1,29 @@
+test_constant_score_is_handled_without_invalid_radius (test_bounds.BoundsTests.test_constant_score_is_handled_without_invalid_radius) ... ok
+test_frozen_head_bounds_cover_every_binary_outcome (test_bounds.BoundsTests.test_frozen_head_bounds_cover_every_binary_outcome) ... ok
+test_nonfinite_scores_and_duplicate_episode_ids_rejected (test_bounds.BoundsTests.test_nonfinite_scores_and_duplicate_episode_ids_rejected) ... ok
+test_selecting_uncertified_row_is_rejected_even_after_rehash (test_bounds.BoundsTests.test_selecting_uncertified_row_is_rejected_even_after_rehash) ... ok
+test_small_known_score_range_reduces_conservative_abstention (test_bounds.BoundsTests.test_small_known_score_range_reduces_conservative_abstention) ... ok
+test_generator_independent_streams_and_terminal_symbol (test_challenge.ChallengeTests.test_generator_independent_streams_and_terminal_symbol) ... ok
+test_independent_streaming_interpreter_matches_all_programs (test_challenge.ChallengeTests.test_independent_streaming_interpreter_matches_all_programs) ... ok
+test_regime_reversal_is_public_data_shift_not_encoder_input (test_challenge.ChallengeTests.test_regime_reversal_is_public_data_shift_not_encoder_input) ... ok
+test_sharp_and_old_views_are_separate_certified_selections (test_challenge.ChallengeTests.test_sharp_and_old_views_are_separate_certified_selections) ... ok
+test_claim_without_regeneration_should_fail (test_falsification.FalsificationTests.test_claim_without_regeneration_should_fail) ... expected failure
+test_guard_rejects_explicit_episode_reuse (test_falsification.FalsificationTests.test_guard_rejects_explicit_episode_reuse) ... ok
+test_all_policy_inputs_have_equal_width (test_tiger.TigerTests.test_all_policy_inputs_have_equal_width) ... /workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/tensorflow_probability/python/internal/backend/jax/ops.py:684: DeprecationWarning: jax.core.pytype_aval_mappings is deprecated.
+  jax.core.pytype_aval_mappings[onp.ndarray])
+/workspace/ts-adaptive-state-abstraction/.repro-venv/lib/python3.12/site-packages/jaxopt/__init__.py:59: DeprecationWarning: JAXopt is no longer maintained. See https://docs.jax.dev/en/latest/ for alternatives.
+  warnings.warn(
+ok
+test_counter_consumes_public_observation_and_resets (test_tiger.TigerTests.test_counter_consumes_public_observation_and_resets) ... ok
+test_native_transition_accepts_traced_policy_action (test_tiger.TigerTests.test_native_transition_accepts_traced_policy_action) ... ok
+test_oracle_reference_gets_native_safe_reward (test_tiger.TigerTests.test_oracle_reference_gets_native_safe_reward) ... ok
+test_training_reward_scale_is_explicit_and_evaluation_raw (test_tiger.TigerTests.test_training_reward_scale_is_explicit_and_evaluation_raw) ... ok
+test_all_inherited_inventoried_bytes_are_unchanged (test_verify.VerifyTests.test_all_inherited_inventoried_bytes_are_unchanged) ... ok
+test_parent_path_not_accepted_in_evidence_inventory (test_verify.VerifyTests.test_parent_path_not_accepted_in_evidence_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 5.305s
+
+OK (expected failures=1)
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'

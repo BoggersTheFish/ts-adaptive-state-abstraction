@@ -1,0 +1,9 @@
+test_generator_independent_streams_and_terminal_symbol (test_challenge.ChallengeTests.test_generator_independent_streams_and_terminal_symbol) ... ok
+test_independent_streaming_interpreter_matches_all_programs (test_challenge.ChallengeTests.test_independent_streaming_interpreter_matches_all_programs) ... ok
+test_regime_reversal_is_public_data_shift_not_encoder_input (test_challenge.ChallengeTests.test_regime_reversal_is_public_data_shift_not_encoder_input) ... ok
+test_sharp_and_old_views_are_separate_certified_selections (test_challenge.ChallengeTests.test_sharp_and_old_views_are_separate_certified_selections) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.200s
+
+OK

@@ -1,0 +1,421 @@
+{
+  "psr2001.html": [
+    {
+      "name": "citation_title",
+      "content": "Predictive Representations of State"
+    },
+    {
+      "name": "citation_author",
+      "content": "Littman, Michael"
+    },
+    {
+      "name": "citation_author",
+      "content": "Sutton, Richard S."
+    },
+    {
+      "name": "citation_journal_title",
+      "content": "Advances in Neural Information Processing Systems"
+    },
+    {
+      "name": "citation_volume",
+      "content": "14"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://proceedings.neurips.cc/paper_files/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2001"
+    }
+  ],
+  "hansen1998.html": [
+    {
+      "name": "citation_title",
+      "content": "Solving POMDPs by Searching in Policy Space"
+    },
+    {
+      "name": "citation_author",
+      "content": "Hansen, Eric A."
+    },
+    {
+      "name": "citation_date",
+      "content": "2013/01/30"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2013/01/30"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://arxiv.org/pdf/1301.7380"
+    },
+    {
+      "name": "citation_arxiv_id",
+      "content": "1301.7380"
+    }
+  ],
+  "bisimulation2004.html": [
+    {
+      "name": "citation_title",
+      "content": "Metrics for Finite Markov Decision Processes"
+    },
+    {
+      "name": "citation_author",
+      "content": "Ferns, Norman"
+    },
+    {
+      "name": "citation_author",
+      "content": "Panangaden, Prakash"
+    },
+    {
+      "name": "citation_author",
+      "content": "Precup, Doina"
+    },
+    {
+      "name": "citation_date",
+      "content": "2012/07/11"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2012/07/11"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://arxiv.org/pdf/1207.4114"
+    },
+    {
+      "name": "citation_arxiv_id",
+      "content": "1207.4114"
+    }
+  ],
+  "neurips2001-index.html": [],
+  "howard2021.html": [
+    {
+      "name": "citation_title",
+      "content": "Time-uniform, nonparametric, nonasymptotic confidence sequences"
+    },
+    {
+      "name": "citation_author",
+      "content": "Howard, Steven R."
+    },
+    {
+      "name": "citation_author",
+      "content": "Ramdas, Aaditya"
+    },
+    {
+      "name": "citation_author",
+      "content": "McAuliffe, Jon"
+    },
+    {
+      "name": "citation_author",
+      "content": "Sekhon, Jasjeet"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.1214/20-AOS1991"
+    },
+    {
+      "name": "citation_date",
+      "content": "2018/10/18"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2022/08/06"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://arxiv.org/pdf/1810.08240"
+    },
+    {
+      "name": "citation_arxiv_id",
+      "content": "1810.08240"
+    }
+  ],
+  "dreamcoder.html": [
+    {
+      "name": "citation_title",
+      "content": "DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning"
+    },
+    {
+      "name": "citation_author",
+      "content": "Ellis, Kevin"
+    },
+    {
+      "name": "citation_author",
+      "content": "Wong, Catherine"
+    },
+    {
+      "name": "citation_author",
+      "content": "Nye, Maxwell"
+    },
+    {
+      "name": "citation_author",
+      "content": "Sable-Meyer, Mathias"
+    },
+    {
+      "name": "citation_author",
+      "content": "Cary, Luc"
+    },
+    {
+      "name": "citation_author",
+      "content": "Morales, Lucas"
+    },
+    {
+      "name": "citation_author",
+      "content": "Hewitt, Luke"
+    },
+    {
+      "name": "citation_author",
+      "content": "Solar-Lezama, Armando"
+    },
+    {
+      "name": "citation_author",
+      "content": "Tenenbaum, Joshua B."
+    },
+    {
+      "name": "citation_date",
+      "content": "2020/06/15"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2020/06/15"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://arxiv.org/pdf/2006.08381"
+    },
+    {
+      "name": "citation_arxiv_id",
+      "content": "2006.08381"
+    }
+  ],
+  "abel2016.html": [
+    {
+      "name": "citation_publisher",
+      "content": "PMLR"
+    },
+    {
+      "name": "citation_title",
+      "content": "Near Optimal Behavior via Approximate State Abstraction"
+    },
+    {
+      "name": "citation_language",
+      "content": "en"
+    },
+    {
+      "name": "citation_abstract_html_url",
+      "content": "https://proceedings.mlr.press/v48/abel16.html"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "http://proceedings.mlr.press/v48/abel16.pdf"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "2915"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "2923"
+    },
+    {
+      "name": "citation_author",
+      "content": "David Abel"
+    },
+    {
+      "name": "citation_author",
+      "content": "David Hershkowitz"
+    },
+    {
+      "name": "citation_author",
+      "content": "Michael Littman"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2016/06/11"
+    },
+    {
+      "name": "citation_inbook_title",
+      "content": "International Conference on Machine Learning"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "International Conference on Machine Learning"
+    },
+    {
+      "name": "citation_conference_sequence_num",
+      "content": "33"
+    },
+    {
+      "name": "citation_issn",
+      "content": "1938-7228"
+    }
+  ],
+  "jiang2015.html": [
+    {
+      "name": "citation_publisher",
+      "content": "PMLR"
+    },
+    {
+      "name": "citation_title",
+      "content": "Abstraction Selection in Model-based Reinforcement Learning"
+    },
+    {
+      "name": "citation_language",
+      "content": "en"
+    },
+    {
+      "name": "citation_abstract_html_url",
+      "content": "https://proceedings.mlr.press/v37/jiang15.html"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "http://proceedings.mlr.press/v37/jiang15.pdf"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "179"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "188"
+    },
+    {
+      "name": "citation_author",
+      "content": "Nan Jiang"
+    },
+    {
+      "name": "citation_author",
+      "content": "Alex Kulesza"
+    },
+    {
+      "name": "citation_author",
+      "content": "Satinder Singh"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2015/06/01"
+    },
+    {
+      "name": "citation_inbook_title",
+      "content": "International Conference on Machine Learning"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "International Conference on Machine Learning"
+    },
+    {
+      "name": "citation_conference_sequence_num",
+      "content": "32"
+    },
+    {
+      "name": "citation_issn",
+      "content": "1938-7228"
+    }
+  ],
+  "control_deepmdp.html": [
+    {
+      "name": "citation_publisher",
+      "content": "PMLR"
+    },
+    {
+      "name": "citation_title",
+      "content": "DeepMDP: Learning Continuous Latent Space Models for Representation Learning"
+    },
+    {
+      "name": "citation_language",
+      "content": "en"
+    },
+    {
+      "name": "citation_abstract_html_url",
+      "content": "https://proceedings.mlr.press/v97/gelada19a.html"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "http://proceedings.mlr.press/v97/gelada19a/gelada19a.pdf"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "2170"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "2179"
+    },
+    {
+      "name": "citation_author",
+      "content": "Carles Gelada"
+    },
+    {
+      "name": "citation_author",
+      "content": "Saurabh Kumar"
+    },
+    {
+      "name": "citation_author",
+      "content": "Jacob Buckman"
+    },
+    {
+      "name": "citation_author",
+      "content": "Ofir Nachum"
+    },
+    {
+      "name": "citation_author",
+      "content": "Marc G. Bellemare"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2019/05/24"
+    },
+    {
+      "name": "citation_inbook_title",
+      "content": "International Conference on Machine Learning"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "International Conference on Machine Learning"
+    },
+    {
+      "name": "citation_issn",
+      "content": "2640-3498"
+    }
+  ],
+  "pobax.html": [
+    {
+      "name": "citation_title",
+      "content": "Benchmarking Partial Observability in Reinforcement Learning with a Suite of Memory-Improvable Domains"
+    },
+    {
+      "name": "citation_author",
+      "content": "Tao, Ruo Yu"
+    },
+    {
+      "name": "citation_author",
+      "content": "Guo, Kaicheng"
+    },
+    {
+      "name": "citation_author",
+      "content": "Allen, Cameron"
+    },
+    {
+      "name": "citation_author",
+      "content": "Konidaris, George"
+    },
+    {
+      "name": "citation_date",
+      "content": "2025/07/31"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2025/07/31"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://arxiv.org/pdf/2508.00046"
+    },
+    {
+      "name": "citation_arxiv_id",
+      "content": "2508.00046"
+    }
+  ]
+}
