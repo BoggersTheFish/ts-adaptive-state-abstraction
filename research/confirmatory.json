@@ -1,0 +1,62 @@
+{
+  "ablation": "prediction vs separately certified control probe; compare atoms and XOR in stored shortlist; scarce-budget and proposal-shortcut conditions. No unrestricted search or neural baseline.",
+  "acceptance": "Both primary gates must pass for the primary conjunction. Report each failure unchanged.",
+  "baseline": "current table; prediction-selected certified initial-vector or lags1..16. Adapted declared family, not original PPO.",
+  "date_frozen": "2026-10-26",
+  "development_seeds": [
+    20001,
+    20002,
+    20011,
+    20012
+  ],
+  "evaluation_n": 8192,
+  "global_delta": 0.01,
+  "implementation_sha256": {
+    "research/construction.py": "b2d55bbe418901f43a56e393c003fa002b8a4da4ca3fc1f1f9534df1c76c5796",
+    "research/run.py": "ca304098d09b55c30c88b1fbe60c330220c0a8ff60242be25c8c5e4faf0255a7"
+  },
+  "primary_hypotheses": {
+    "parity": "constructed minus declared prediction-selected terminal success mean >= .20 and one-sided paired sign p <= .025",
+    "xor": "constructed minus declared prediction-selected terminal success mean >= .20 and one-sided paired sign p <= .025"
+  },
+  "proposal_n": 2048,
+  "scarce_n": 64,
+  "scenarios": [
+    "initial",
+    "last",
+    "parity",
+    "xor",
+    "noisy",
+    "null",
+    "misleading",
+    "scarce",
+    "count2"
+  ],
+  "schema": "tsasa-construction-protocol-v1",
+  "seeds": [
+    30001,
+    30002,
+    30003,
+    30004,
+    30005,
+    30006,
+    30007,
+    30008,
+    30009,
+    30010,
+    30011,
+    30012,
+    30013,
+    30014,
+    30015,
+    30016,
+    30017,
+    30018,
+    30019,
+    30020
+  ],
+  "selection": "5 proposal-loss-ranked grammar heads; minimum code, then memory, then lexical among independently certified candidates. Final evaluation never selects.",
+  "statistics": "Two sign tests Bonferroni .05/2. Nonzero paired seed differences test median direction; t95 intervals descriptive, not distribution-free mean guarantees. No p-value promotion for secondary scenarios.",
+  "stopping": "All 180 runs once; no seed retry/replacement, no early experiment stopping. Per-candidate stopping at fixed 512,1024,2048,4096,8192,16384,32768 checkpoints. Scarce budget 64 returns wait.",
+  "verify_n": 32768
+}

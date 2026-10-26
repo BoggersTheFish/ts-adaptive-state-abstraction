@@ -1,0 +1,6 @@
+{
+ "seeds": [20011, 20012], "development_seeds": [20001, 20002],
+ "scenarios": ["initial", "last", "parity", "xor", "noisy", "null", "misleading", "scarce", "count2"],
+ "proposal_n": 512, "verify_n": 2048, "evaluation_n": 1024,
+ "scarce_n": 64, "global_delta": 0.01
+}
